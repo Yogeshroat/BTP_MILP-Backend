@@ -1,0 +1,262 @@
+[
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_001",
+    "cmo_stockyard_id":"CMO_SY_001",
+    "product_id":"PROD_HRP_001",
+    "product_name":"HR Plate",
+    "loading_cost":1500,
+    "quantity_available_tonnes":1380,
+    "quantity_per_wagon_tonnes":54.79,
+    "wagon_type_required":"BOY"
+  },
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_001",
+    "cmo_stockyard_id":"CMO_SY_001",
+    "product_id":"PROD_HRC_001",
+    "product_name":"Hot Rolled Coil",
+    "loading_cost":1200,
+    "quantity_available_tonnes":3035,
+    "quantity_per_wagon_tonnes":51.69,
+    "wagon_type_required":"BOXN"
+  },
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_002",
+    "cmo_stockyard_id":"CMO_SY_002",
+    "product_id":"PROD_HRC_001",
+    "product_name":"Hot Rolled Coil",
+    "loading_cost":1200,
+    "quantity_available_tonnes":3786,
+    "quantity_per_wagon_tonnes":54.17,
+    "wagon_type_required":"BOY"
+  },
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_002",
+    "cmo_stockyard_id":"CMO_SY_002",
+    "product_id":"PROD_CRS_001",
+    "product_name":"Cold Rolled Sheet",
+    "loading_cost":1300,
+    "quantity_available_tonnes":3079,
+    "quantity_per_wagon_tonnes":51.68,
+    "wagon_type_required":"BOXN"
+  },
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_002",
+    "cmo_stockyard_id":"CMO_SY_002",
+    "product_id":"PROD_SLB_001",
+    "product_name":"Steel Slab",
+    "loading_cost":1600,
+    "quantity_available_tonnes":3846,
+    "quantity_per_wagon_tonnes":54.7,
+    "wagon_type_required":"BOST"
+  },
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_002",
+    "cmo_stockyard_id":"CMO_SY_002",
+    "product_id":"PROD_HRP_001",
+    "product_name":"HR Plate",
+    "loading_cost":1500,
+    "quantity_available_tonnes":1037,
+    "quantity_per_wagon_tonnes":56.59,
+    "wagon_type_required":"BCN"
+  },
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_003",
+    "cmo_stockyard_id":"CMO_SY_003",
+    "product_id":"PROD_CRS_001",
+    "product_name":"Cold Rolled Sheet",
+    "loading_cost":1300,
+    "quantity_available_tonnes":2831,
+    "quantity_per_wagon_tonnes":48.44,
+    "wagon_type_required":"BOXN"
+  },
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_003",
+    "cmo_stockyard_id":"CMO_SY_003",
+    "product_id":"PROD_SLB_001",
+    "product_name":"Steel Slab",
+    "loading_cost":1600,
+    "quantity_available_tonnes":3094,
+    "quantity_per_wagon_tonnes":44.95,
+    "wagon_type_required":"BRH"
+  },
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_003",
+    "cmo_stockyard_id":"CMO_SY_003",
+    "product_id":"PROD_GI_001",
+    "product_name":"Galvanized Sheet",
+    "loading_cost":1400,
+    "quantity_available_tonnes":1801,
+    "quantity_per_wagon_tonnes":46.68,
+    "wagon_type_required":"BOXN"
+  },
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_003",
+    "cmo_stockyard_id":"CMO_SY_003",
+    "product_id":"PROD_HRP_001",
+    "product_name":"HR Plate",
+    "loading_cost":1500,
+    "quantity_available_tonnes":2986,
+    "quantity_per_wagon_tonnes":51.68,
+    "wagon_type_required":"BOY"
+  },
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_004",
+    "cmo_stockyard_id":"CMO_SY_004",
+    "product_id":"PROD_GI_001",
+    "product_name":"Galvanized Sheet",
+    "loading_cost":1400,
+    "quantity_available_tonnes":3881,
+    "quantity_per_wagon_tonnes":51.31,
+    "wagon_type_required":"BOY"
+  },
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_004",
+    "cmo_stockyard_id":"CMO_SY_004",
+    "product_id":"PROD_CRS_001",
+    "product_name":"Cold Rolled Sheet",
+    "loading_cost":1300,
+    "quantity_available_tonnes":3591,
+    "quantity_per_wagon_tonnes":51.71,
+    "wagon_type_required":"BOY"
+  },
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_004",
+    "cmo_stockyard_id":"CMO_SY_004",
+    "product_id":"PROD_SLB_001",
+    "product_name":"Steel Slab",
+    "loading_cost":1600,
+    "quantity_available_tonnes":2684,
+    "quantity_per_wagon_tonnes":56.97,
+    "wagon_type_required":"BOST"
+  },
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_004",
+    "cmo_stockyard_id":"CMO_SY_004",
+    "product_id":"PROD_HRP_001",
+    "product_name":"HR Plate",
+    "loading_cost":1500,
+    "quantity_available_tonnes":3096,
+    "quantity_per_wagon_tonnes":50.04,
+    "wagon_type_required":"BCN"
+  },
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_005",
+    "cmo_stockyard_id":"CMO_SY_005",
+    "product_id":"PROD_GI_001",
+    "product_name":"Galvanized Sheet",
+    "loading_cost":1400,
+    "quantity_available_tonnes":2805,
+    "quantity_per_wagon_tonnes":46.95,
+    "wagon_type_required":"BOXN"
+  },
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_005",
+    "cmo_stockyard_id":"CMO_SY_005",
+    "product_id":"PROD_SLB_001",
+    "product_name":"Steel Slab",
+    "loading_cost":1600,
+    "quantity_available_tonnes":3173,
+    "quantity_per_wagon_tonnes":45.27,
+    "wagon_type_required":"BRH"
+  },
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_006",
+    "cmo_stockyard_id":"CMO_SY_006",
+    "product_id":"PROD_CRS_001",
+    "product_name":"Cold Rolled Sheet",
+    "loading_cost":1300,
+    "quantity_available_tonnes":332,
+    "quantity_per_wagon_tonnes":51.07,
+    "wagon_type_required":"BOXN"
+  },
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_006",
+    "cmo_stockyard_id":"CMO_SY_006",
+    "product_id":"PROD_HRC_001",
+    "product_name":"Hot Rolled Coil",
+    "loading_cost":1200,
+    "quantity_available_tonnes":4195,
+    "quantity_per_wagon_tonnes":49.84,
+    "wagon_type_required":"BOY"
+  },
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_006",
+    "cmo_stockyard_id":"CMO_SY_006",
+    "product_id":"PROD_HRP_001",
+    "product_name":"HR Plate",
+    "loading_cost":1500,
+    "quantity_available_tonnes":1425,
+    "quantity_per_wagon_tonnes":44.89,
+    "wagon_type_required":"BRH"
+  },
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_007",
+    "cmo_stockyard_id":"CMO_SY_007",
+    "product_id":"PROD_HRC_001",
+    "product_name":"Hot Rolled Coil",
+    "loading_cost":1200,
+    "quantity_available_tonnes":3109,
+    "quantity_per_wagon_tonnes":53.31,
+    "wagon_type_required":"BOY"
+  },
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_007",
+    "cmo_stockyard_id":"CMO_SY_007",
+    "product_id":"PROD_GI_001",
+    "product_name":"Galvanized Sheet",
+    "loading_cost":1400,
+    "quantity_available_tonnes":2882,
+    "quantity_per_wagon_tonnes":51.7,
+    "wagon_type_required":"BOXN"
+  },
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_007",
+    "cmo_stockyard_id":"CMO_SY_007",
+    "product_id":"PROD_HRP_001",
+    "product_name":"HR Plate",
+    "loading_cost":1500,
+    "quantity_available_tonnes":1300,
+    "quantity_per_wagon_tonnes":55.64,
+    "wagon_type_required":"BOY"
+  },
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_008",
+    "cmo_stockyard_id":"CMO_SY_008",
+    "product_id":"PROD_CRS_001",
+    "product_name":"Cold Rolled Sheet",
+    "loading_cost":1300,
+    "quantity_available_tonnes":4929,
+    "quantity_per_wagon_tonnes":53.79,
+    "wagon_type_required":"BOXN"
+  },
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_008",
+    "cmo_stockyard_id":"CMO_SY_008",
+    "product_id":"PROD_HRP_001",
+    "product_name":"HR Plate",
+    "loading_cost":1500,
+    "quantity_available_tonnes":4355,
+    "quantity_per_wagon_tonnes":48.91,
+    "wagon_type_required":"BCN"
+  },
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_008",
+    "cmo_stockyard_id":"CMO_SY_008",
+    "product_id":"PROD_SLB_001",
+    "product_name":"Steel Slab",
+    "loading_cost":1600,
+    "quantity_available_tonnes":2710,
+    "quantity_per_wagon_tonnes":55.71,
+    "wagon_type_required":"BOST"
+  },
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_008",
+    "cmo_stockyard_id":"CMO_SY_008",
+    "product_id":"PROD_GI_001",
+    "product_name":"Galvanized Sheet",
+    "loading_cost":1400,
+    "quantity_available_tonnes":382,
+    "quantity_per_wagon_tonnes":50.84,
+    "wagon_type_required":"BOY"
+  }
+]

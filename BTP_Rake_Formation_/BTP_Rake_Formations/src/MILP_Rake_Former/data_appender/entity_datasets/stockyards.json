@@ -1,0 +1,58 @@
+[
+  {
+    "cmo_stockyard_id":"CMO_SY_001",
+    "stockyard_name":"CMO Stockyard Mumbai",
+    "city":"Mumbai",
+    "state":"Maharashtra",
+    "pincode":"400001"
+  },
+  {
+    "cmo_stockyard_id":"CMO_SY_002",
+    "stockyard_name":"CMO Stockyard Delhi",
+    "city":"Delhi",
+    "state":"Delhi",
+    "pincode":"110001"
+  },
+  {
+    "cmo_stockyard_id":"CMO_SY_003",
+    "stockyard_name":"CMO Stockyard Chennai",
+    "city":"Chennai",
+    "state":"Tamil Nadu",
+    "pincode":"600001"
+  },
+  {
+    "cmo_stockyard_id":"CMO_SY_004",
+    "stockyard_name":"CMO Stockyard Kolkata",
+    "city":"Kolkata",
+    "state":"West Bengal",
+    "pincode":"700001"
+  },
+  {
+    "cmo_stockyard_id":"CMO_SY_005",
+    "stockyard_name":"CMO Stockyard Bangalore",
+    "city":"Bangalore",
+    "state":"Karnataka",
+    "pincode":"560001"
+  },
+  {
+    "cmo_stockyard_id":"CMO_SY_006",
+    "stockyard_name":"CMO Stockyard Hyderabad",
+    "city":"Hyderabad",
+    "state":"Telangana",
+    "pincode":"500001"
+  },
+  {
+    "cmo_stockyard_id":"CMO_SY_007",
+    "stockyard_name":"CMO Stockyard Ahmedabad",
+    "city":"Ahmedabad",
+    "state":"Gujarat",
+    "pincode":"380001"
+  },
+  {
+    "cmo_stockyard_id":"CMO_SY_008",
+    "stockyard_name":"CMO Stockyard Pune",
+    "city":"Pune",
+    "state":"Maharashtra",
+    "pincode":"411001"
+  }
+]

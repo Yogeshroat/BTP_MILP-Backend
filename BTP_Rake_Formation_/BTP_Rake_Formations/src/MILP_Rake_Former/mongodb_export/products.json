@@ -1,0 +1,142 @@
+[
+  {
+    "_id": "PROD_HRC_001",
+    "product_id": "PROD_HRC_001",
+    "product_name": "Hot Rolled Coil",
+    "product_category": "HRC",
+    "grade": "IS2062_E250",
+    "specifications": {
+      "thickness_mm": 3.0,
+      "width_mm": 1250.0,
+      "weight_per_unit_tonnes": 25.0
+    },
+    "pricing": {
+      "price_per_tonne": 45000.0,
+      "currency": "INR"
+    },
+    "metadata": {
+      "created_at": "2025-11-09T23:28:34.365894",
+      "is_active": true
+    }
+  },
+  {
+    "_id": "PROD_HRC_002",
+    "product_id": "PROD_HRC_002",
+    "product_name": "Hot Rolled Coil",
+    "product_category": "HRC",
+    "grade": "IS2062_E350",
+    "specifications": {
+      "thickness_mm": 4.0,
+      "width_mm": 1500.0,
+      "weight_per_unit_tonnes": 25.0
+    },
+    "pricing": {
+      "price_per_tonne": 47000.0,
+      "currency": "INR"
+    },
+    "metadata": {
+      "created_at": "2025-11-09T23:28:34.365916",
+      "is_active": true
+    }
+  },
+  {
+    "_id": "PROD_CRS_001",
+    "product_id": "PROD_CRS_001",
+    "product_name": "Cold Rolled Sheet",
+    "product_category": "CRS",
+    "grade": "IS513_CR4",
+    "specifications": {
+      "thickness_mm": 1.0,
+      "width_mm": 1000.0,
+      "weight_per_unit_tonnes": 20.0
+    },
+    "pricing": {
+      "price_per_tonne": 52000.0,
+      "currency": "INR"
+    },
+    "metadata": {
+      "created_at": "2025-11-09T23:28:34.365936",
+      "is_active": true
+    }
+  },
+  {
+    "_id": "PROD_CRS_002",
+    "product_id": "PROD_CRS_002",
+    "product_name": "Cold Rolled Sheet",
+    "product_category": "CRS",
+    "grade": "IS513_CR3",
+    "specifications": {
+      "thickness_mm": 0.8,
+      "width_mm": 1200.0,
+      "weight_per_unit_tonnes": 20.0
+    },
+    "pricing": {
+      "price_per_tonne": 54000.0,
+      "currency": "INR"
+    },
+    "metadata": {
+      "created_at": "2025-11-09T23:28:34.365955",
+      "is_active": true
+    }
+  },
+  {
+    "_id": "PROD_GI_001",
+    "product_id": "PROD_GI_001",
+    "product_name": "Galvanized Sheet",
+    "product_category": "GI",
+    "grade": "IS277_G550",
+    "specifications": {
+      "thickness_mm": 1.2,
+      "width_mm": 1000.0,
+      "weight_per_unit_tonnes": 22.0
+    },
+    "pricing": {
+      "price_per_tonne": 58000.0,
+      "currency": "INR"
+    },
+    "metadata": {
+      "created_at": "2025-11-09T23:28:34.365975",
+      "is_active": true
+    }
+  },
+  {
+    "_id": "PROD_HRP_001",
+    "product_id": "PROD_HRP_001",
+    "product_name": "HR Plate",
+    "product_category": "HRP",
+    "grade": "IS2062_E450",
+    "specifications": {
+      "thickness_mm": 20.0,
+      "width_mm": 2000.0,
+      "weight_per_unit_tonnes": NaN
+    },
+    "pricing": {
+      "price_per_tonne": 48000.0,
+      "currency": "INR"
+    },
+    "metadata": {
+      "created_at": "2025-11-09T23:28:34.365994",
+      "is_active": true
+    }
+  },
+  {
+    "_id": "PROD_SLB_001",
+    "product_id": "PROD_SLB_001",
+    "product_name": "Steel Slab",
+    "product_category": "SLB",
+    "grade": "Mild_Steel",
+    "specifications": {
+      "thickness_mm": 250.0,
+      "width_mm": 1500.0,
+      "weight_per_unit_tonnes": NaN
+    },
+    "pricing": {
+      "price_per_tonne": 42000.0,
+      "currency": "INR"
+    },
+    "metadata": {
+      "created_at": "2025-11-09T23:28:34.366015",
+      "is_active": true
+    }
+  }
+]

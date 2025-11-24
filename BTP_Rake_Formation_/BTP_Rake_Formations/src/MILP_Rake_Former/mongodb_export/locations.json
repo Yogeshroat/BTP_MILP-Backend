@@ -1,0 +1,282 @@
+[
+  {
+    "_id": "LOC_001",
+    "location_id": "LOC_001",
+    "location_name": "SAIL Bokaro Steel Plant",
+    "location_type": "Plant",
+    "address": {
+      "pincode": "827001",
+      "city": "Bokaro",
+      "state": "Jharkhand"
+    },
+    "railway_zone": "ER",
+    "coordinates": {
+      "latitude": 23.6693,
+      "longitude": 86.1511
+    },
+    "metadata": {
+      "created_at": "2025-11-09T23:28:34.365570",
+      "is_active": true
+    }
+  },
+  {
+    "_id": "WH_001",
+    "location_id": "WH_001",
+    "location_name": "SAIL Warehouse Mumbai",
+    "location_type": "Warehouse",
+    "address": {
+      "pincode": "400001",
+      "city": "Mumbai",
+      "state": "Maharashtra"
+    },
+    "railway_zone": "WR",
+    "coordinates": {
+      "latitude": 18.9388,
+      "longitude": 72.8354
+    },
+    "metadata": {
+      "created_at": "2025-11-09T23:28:34.365602",
+      "is_active": true
+    }
+  },
+  {
+    "_id": "WH_002",
+    "location_id": "WH_002",
+    "location_name": "SAIL Warehouse Delhi",
+    "location_type": "Warehouse",
+    "address": {
+      "pincode": "110001",
+      "city": "Delhi",
+      "state": "Delhi"
+    },
+    "railway_zone": "NR",
+    "coordinates": {
+      "latitude": 28.6139,
+      "longitude": 77.209
+    },
+    "metadata": {
+      "created_at": "2025-11-09T23:28:34.365624",
+      "is_active": true
+    }
+  },
+  {
+    "_id": "WH_003",
+    "location_id": "WH_003",
+    "location_name": "SAIL Warehouse Chennai",
+    "location_type": "Warehouse",
+    "address": {
+      "pincode": "600001",
+      "city": "Chennai",
+      "state": "Tamil Nadu"
+    },
+    "railway_zone": "SR",
+    "coordinates": {
+      "latitude": 13.0827,
+      "longitude": 80.2707
+    },
+    "metadata": {
+      "created_at": "2025-11-09T23:28:34.365644",
+      "is_active": true
+    }
+  },
+  {
+    "_id": "WH_004",
+    "location_id": "WH_004",
+    "location_name": "SAIL Warehouse Kolkata",
+    "location_type": "Warehouse",
+    "address": {
+      "pincode": "700001",
+      "city": "Kolkata",
+      "state": "West Bengal"
+    },
+    "railway_zone": "ER",
+    "coordinates": {
+      "latitude": 22.5726,
+      "longitude": 88.3639
+    },
+    "metadata": {
+      "created_at": "2025-11-09T23:28:34.365663",
+      "is_active": true
+    }
+  },
+  {
+    "_id": "WH_005",
+    "location_id": "WH_005",
+    "location_name": "SAIL Warehouse Bangalore",
+    "location_type": "Warehouse",
+    "address": {
+      "pincode": "560001",
+      "city": "Bangalore",
+      "state": "Karnataka"
+    },
+    "railway_zone": "SWR",
+    "coordinates": {
+      "latitude": 12.9716,
+      "longitude": 77.5946
+    },
+    "metadata": {
+      "created_at": "2025-11-09T23:28:34.365682",
+      "is_active": true
+    }
+  },
+  {
+    "_id": "WH_006",
+    "location_id": "WH_006",
+    "location_name": "SAIL Warehouse Hyderabad",
+    "location_type": "Warehouse",
+    "address": {
+      "pincode": "500001",
+      "city": "Hyderabad",
+      "state": "Telangana"
+    },
+    "railway_zone": "SCR",
+    "coordinates": {
+      "latitude": 17.385,
+      "longitude": 78.4867
+    },
+    "metadata": {
+      "created_at": "2025-11-09T23:28:34.365701",
+      "is_active": true
+    }
+  },
+  {
+    "_id": "WH_007",
+    "location_id": "WH_007",
+    "location_name": "SAIL Warehouse Ahmedabad",
+    "location_type": "Warehouse",
+    "address": {
+      "pincode": "380001",
+      "city": "Ahmedabad",
+      "state": "Gujarat"
+    },
+    "railway_zone": "WR",
+    "coordinates": {
+      "latitude": 23.0225,
+      "longitude": 72.5714
+    },
+    "metadata": {
+      "created_at": "2025-11-09T23:28:34.365721",
+      "is_active": true
+    }
+  },
+  {
+    "_id": "WH_008",
+    "location_id": "WH_008",
+    "location_name": "SAIL Warehouse Pune",
+    "location_type": "Warehouse",
+    "address": {
+      "pincode": "411001",
+      "city": "Pune",
+      "state": "Maharashtra"
+    },
+    "railway_zone": "CR",
+    "coordinates": {
+      "latitude": 18.5204,
+      "longitude": 73.8567
+    },
+    "metadata": {
+      "created_at": "2025-11-09T23:28:34.365739",
+      "is_active": true
+    }
+  },
+  {
+    "_id": "CUST_001",
+    "location_id": "CUST_001",
+    "location_name": "Customer Mumbai Central",
+    "location_type": "Customer",
+    "address": {
+      "pincode": "400008",
+      "city": "Mumbai",
+      "state": "Maharashtra"
+    },
+    "railway_zone": "WR",
+    "coordinates": {
+      "latitude": 18.969,
+      "longitude": 72.8205
+    },
+    "metadata": {
+      "created_at": "2025-11-09T23:28:34.365757",
+      "is_active": true
+    }
+  },
+  {
+    "_id": "CUST_002",
+    "location_id": "CUST_002",
+    "location_name": "Customer Delhi Industrial Area",
+    "location_type": "Customer",
+    "address": {
+      "pincode": "110020",
+      "city": "Delhi",
+      "state": "Delhi"
+    },
+    "railway_zone": "NR",
+    "coordinates": {
+      "latitude": 28.6304,
+      "longitude": 77.2177
+    },
+    "metadata": {
+      "created_at": "2025-11-09T23:28:34.365775",
+      "is_active": true
+    }
+  },
+  {
+    "_id": "CUST_003",
+    "location_id": "CUST_003",
+    "location_name": "Customer Chennai Port",
+    "location_type": "Customer",
+    "address": {
+      "pincode": "600013",
+      "city": "Chennai",
+      "state": "Tamil Nadu"
+    },
+    "railway_zone": "SR",
+    "coordinates": {
+      "latitude": 13.0569,
+      "longitude": 80.2848
+    },
+    "metadata": {
+      "created_at": "2025-11-09T23:28:34.365794",
+      "is_active": true
+    }
+  },
+  {
+    "_id": "CUST_004",
+    "location_id": "CUST_004",
+    "location_name": "Customer Kolkata Docks",
+    "location_type": "Customer",
+    "address": {
+      "pincode": "700043",
+      "city": "Kolkata",
+      "state": "West Bengal"
+    },
+    "railway_zone": "ER",
+    "coordinates": {
+      "latitude": 22.5558,
+      "longitude": 88.3085
+    },
+    "metadata": {
+      "created_at": "2025-11-09T23:28:34.365812",
+      "is_active": true
+    }
+  },
+  {
+    "_id": "CUST_005",
+    "location_id": "CUST_005",
+    "location_name": "Customer Bangalore Electronics City",
+    "location_type": "Customer",
+    "address": {
+      "pincode": "560100",
+      "city": "Bangalore",
+      "state": "Karnataka"
+    },
+    "railway_zone": "SWR",
+    "coordinates": {
+      "latitude": 12.8456,
+      "longitude": 77.6603
+    },
+    "metadata": {
+      "created_at": "2025-11-09T23:28:34.365835",
+      "is_active": true
+    }
+  }
+]

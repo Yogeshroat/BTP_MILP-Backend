@@ -1,0 +1,18 @@
+customer_id,priority,total_demand,fulfilled,unfulfilled,reason
+CUST_0001,5,2317.0,1385.0,932.0,Insufficient stockyard availability or distance constraints
+CUST_0002,3,5879.0,0.0,5879.0,Insufficient stockyard availability or distance constraints
+CUST_0003,1,3394.0,2595.0,799.0,Insufficient stockyard availability or distance constraints
+CUST_0004,4,3359.0,0.0,3359.0,Insufficient stockyard availability or distance constraints
+CUST_0005,3,2266.0,0.0,2266.0,Insufficient stockyard availability or distance constraints
+CUST_0007,4,1407.0,0.0,1407.0,Insufficient stockyard availability or distance constraints
+CUST_0008,3,1585.0,531.0,1054.0,Insufficient stockyard availability or distance constraints
+CUST_0009,3,6430.0,2999.0,3431.0,Insufficient stockyard availability or distance constraints
+CUST_0012,1,8151.0,7292.0,859.0,Insufficient stockyard availability or distance constraints
+CUST_0013,5,1891.0,0.0,1891.0,Insufficient stockyard availability or distance constraints
+CUST_0014,4,568.0,0.0,568.0,Insufficient stockyard availability or distance constraints
+CUST_0015,4,3710.0,0.0,3710.0,Insufficient stockyard availability or distance constraints
+CUST_0016,4,3078.0,0.0,3078.0,Insufficient stockyard availability or distance constraints
+CUST_0017,2,8632.0,3959.0,4673.0,Insufficient stockyard availability or distance constraints
+CUST_0018,5,2860.0,0.0,2860.0,Insufficient stockyard availability or distance constraints
+CUST_0019,4,744.0,0.0,744.0,Insufficient stockyard availability or distance constraints
+CUST_0020,3,2193.0,0.0,2193.0,Insufficient stockyard availability or distance constraints

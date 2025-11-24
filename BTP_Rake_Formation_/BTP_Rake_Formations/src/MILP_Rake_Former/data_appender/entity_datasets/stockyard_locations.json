@@ -1,0 +1,66 @@
+[
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_001",
+    "cmo_stockyard_id":"CMO_SY_001",
+    "location_name":"Mumbai Location",
+    "city":"Mumbai",
+    "state":"Maharashtra",
+    "pincode":"400001"
+  },
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_002",
+    "cmo_stockyard_id":"CMO_SY_002",
+    "location_name":"Delhi Location",
+    "city":"Delhi",
+    "state":"Delhi",
+    "pincode":"110001"
+  },
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_003",
+    "cmo_stockyard_id":"CMO_SY_003",
+    "location_name":"Chennai Location",
+    "city":"Chennai",
+    "state":"Tamil Nadu",
+    "pincode":"600001"
+  },
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_004",
+    "cmo_stockyard_id":"CMO_SY_004",
+    "location_name":"Kolkata Location",
+    "city":"Kolkata",
+    "state":"West Bengal",
+    "pincode":"700001"
+  },
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_005",
+    "cmo_stockyard_id":"CMO_SY_005",
+    "location_name":"Bangalore Location",
+    "city":"Bangalore",
+    "state":"Karnataka",
+    "pincode":"560001"
+  },
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_006",
+    "cmo_stockyard_id":"CMO_SY_006",
+    "location_name":"Hyderabad Location",
+    "city":"Hyderabad",
+    "state":"Telangana",
+    "pincode":"500001"
+  },
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_007",
+    "cmo_stockyard_id":"CMO_SY_007",
+    "location_name":"Ahmedabad Location",
+    "city":"Ahmedabad",
+    "state":"Gujarat",
+    "pincode":"380001"
+  },
+  {
+    "cmo_stockyard_location_id":"CMO_LOC_008",
+    "cmo_stockyard_id":"CMO_SY_008",
+    "location_name":"Pune Location",
+    "city":"Pune",
+    "state":"Maharashtra",
+    "pincode":"411001"
+  }
+]

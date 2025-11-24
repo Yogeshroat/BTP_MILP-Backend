@@ -1,0 +1,142 @@
+[
+  {
+    "customer_id":"CUST_0001",
+    "customer_location_id":"CUST_LOC_0001",
+    "product_list":"[\"PROD_GI_001\", \"PROD_HRC_001\"]",
+    "quantity_list":"[402, 1891]",
+    "priority_weight":2
+  },
+  {
+    "customer_id":"CUST_0002",
+    "customer_location_id":"CUST_LOC_0002",
+    "product_list":"[\"PROD_HRC_001\", \"PROD_CRS_001\", \"PROD_HRP_001\", \"PROD_SLB_001\"]",
+    "quantity_list":"[852, 183, 1793, 287]",
+    "priority_weight":4
+  },
+  {
+    "customer_id":"CUST_0003",
+    "customer_location_id":"CUST_LOC_0003",
+    "product_list":"[\"PROD_HRP_001\", \"PROD_GI_001\"]",
+    "quantity_list":"[1868, 1937]",
+    "priority_weight":3
+  },
+  {
+    "customer_id":"CUST_0004",
+    "customer_location_id":"CUST_LOC_0004",
+    "product_list":"[\"PROD_HRC_001\", \"PROD_GI_001\"]",
+    "quantity_list":"[230, 1817]",
+    "priority_weight":4
+  },
+  {
+    "customer_id":"CUST_0005",
+    "customer_location_id":"CUST_LOC_0005",
+    "product_list":"[\"PROD_SLB_001\", \"PROD_CRS_001\", \"PROD_HRC_001\"]",
+    "quantity_list":"[2372, 1979, 659]",
+    "priority_weight":3
+  },
+  {
+    "customer_id":"CUST_0006",
+    "customer_location_id":"CUST_LOC_0006",
+    "product_list":"[\"PROD_HRP_001\", \"PROD_HRC_001\", \"PROD_GI_001\"]",
+    "quantity_list":"[703, 2459, 1774]",
+    "priority_weight":3
+  },
+  {
+    "customer_id":"CUST_0007",
+    "customer_location_id":"CUST_LOC_0007",
+    "product_list":"[\"PROD_HRP_001\", \"PROD_SLB_001\", \"PROD_CRS_001\", \"PROD_HRC_001\"]",
+    "quantity_list":"[2353, 319, 668, 1766]",
+    "priority_weight":3
+  },
+  {
+    "customer_id":"CUST_0008",
+    "customer_location_id":"CUST_LOC_0008",
+    "product_list":"[\"PROD_SLB_001\", \"PROD_HRP_001\"]",
+    "quantity_list":"[812, 296]",
+    "priority_weight":3
+  },
+  {
+    "customer_id":"CUST_0009",
+    "customer_location_id":"CUST_LOC_0009",
+    "product_list":"[\"PROD_CRS_001\", \"PROD_HRC_001\", \"PROD_HRP_001\", \"PROD_GI_001\"]",
+    "quantity_list":"[921, 2017, 612, 2120]",
+    "priority_weight":3
+  },
+  {
+    "customer_id":"CUST_0010",
+    "customer_location_id":"CUST_LOC_0010",
+    "product_list":"[\"PROD_GI_001\", \"PROD_HRP_001\", \"PROD_CRS_001\"]",
+    "quantity_list":"[1603, 3932, 1297]",
+    "priority_weight":2
+  },
+  {
+    "customer_id":"CUST_0011",
+    "customer_location_id":"CUST_LOC_0011",
+    "product_list":"[\"PROD_HRC_001\", \"PROD_GI_001\", \"PROD_SLB_001\", \"PROD_HRP_001\"]",
+    "quantity_list":"[705, 2704, 2921, 459]",
+    "priority_weight":3
+  },
+  {
+    "customer_id":"CUST_0012",
+    "customer_location_id":"CUST_LOC_0012",
+    "product_list":"[\"PROD_CRS_001\"]",
+    "quantity_list":"[1505]",
+    "priority_weight":4
+  },
+  {
+    "customer_id":"CUST_0013",
+    "customer_location_id":"CUST_LOC_0013",
+    "product_list":"[\"PROD_CRS_001\"]",
+    "quantity_list":"[3307]",
+    "priority_weight":2
+  },
+  {
+    "customer_id":"CUST_0014",
+    "customer_location_id":"CUST_LOC_0014",
+    "product_list":"[\"PROD_CRS_001\", \"PROD_HRP_001\", \"PROD_GI_001\"]",
+    "quantity_list":"[2078, 658, 1145]",
+    "priority_weight":3
+  },
+  {
+    "customer_id":"CUST_0015",
+    "customer_location_id":"CUST_LOC_0015",
+    "product_list":"[\"PROD_GI_001\", \"PROD_SLB_001\"]",
+    "quantity_list":"[278, 1250]",
+    "priority_weight":3
+  },
+  {
+    "customer_id":"CUST_0016",
+    "customer_location_id":"CUST_LOC_0016",
+    "product_list":"[\"PROD_GI_001\", \"PROD_HRC_001\"]",
+    "quantity_list":"[1116, 2460]",
+    "priority_weight":3
+  },
+  {
+    "customer_id":"CUST_0017",
+    "customer_location_id":"CUST_LOC_0017",
+    "product_list":"[\"PROD_SLB_001\", \"PROD_GI_001\"]",
+    "quantity_list":"[4237, 3872]",
+    "priority_weight":1
+  },
+  {
+    "customer_id":"CUST_0018",
+    "customer_location_id":"CUST_LOC_0018",
+    "product_list":"[\"PROD_HRP_001\", \"PROD_GI_001\", \"PROD_HRC_001\"]",
+    "quantity_list":"[2126, 2126, 2848]",
+    "priority_weight":3
+  },
+  {
+    "customer_id":"CUST_0019",
+    "customer_location_id":"CUST_LOC_0019",
+    "product_list":"[\"PROD_HRC_001\", \"PROD_SLB_001\"]",
+    "quantity_list":"[2340, 1041]",
+    "priority_weight":3
+  },
+  {
+    "customer_id":"CUST_0020",
+    "customer_location_id":"CUST_LOC_0020",
+    "product_list":"[\"PROD_HRC_001\", \"PROD_GI_001\", \"PROD_HRP_001\"]",
+    "quantity_list":"[2146, 802, 2747]",
+    "priority_weight":3
+  }
+]

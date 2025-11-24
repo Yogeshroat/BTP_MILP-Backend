@@ -1,0 +1,84 @@
+{
+  "generated_at": "2025-11-09T23:28:34.458281",
+  "data_overview": {
+    "total_locations": 14,
+    "total_warehouses": 8,
+    "total_customers": 5,
+    "total_products": 7,
+    "total_wagon_types": 5,
+    "total_inventory_records": 101,
+    "total_orders": 100,
+    "total_routes": 545,
+    "total_order_route_options": 702
+  },
+  "order_statistics": {
+    "total_orders": 89,
+    "high_priority_orders": 26,
+    "medium_priority_orders": 40,
+    "low_priority_orders": 23,
+    "total_quantity_tonnes": 67881.0,
+    "total_order_value": 3262386000.0,
+    "avg_order_value": 36656022.47191011,
+    "total_wagons_needed": 1186
+  },
+  "logistics_statistics": {
+    "total_distance_km": 45536.5,
+    "avg_distance_km": 511.64606741573033,
+    "total_transit_hours": 1235,
+    "avg_transit_hours": 13.876404494382022,
+    "wagon_types_used": [
+      "BOY",
+      "BRH",
+      "BCN",
+      "BOXN",
+      "BOST"
+    ]
+  },
+  "cost_statistics": {
+    "total_fulfillment_cost": 12055856.659999998,
+    "avg_fulfillment_cost": 135459.0635955056,
+    "total_transport_cost": 8805456.66,
+    "total_loading_cost": 1447300.0,
+    "total_unloading_cost": 1803100.0,
+    "total_profit": 3250330143.34,
+    "avg_profit_percentage": 99.64640449438201
+  },
+  "warehouse_statistics": {
+    "warehouses_utilized": 8,
+    "warehouse_distribution": {
+      "SAIL Warehouse Mumbai": 26,
+      "SAIL Warehouse Bangalore": 19,
+      "SAIL Warehouse Delhi": 18,
+      "SAIL Warehouse Chennai": 7,
+      "SAIL Warehouse Kolkata": 6,
+      "SAIL Warehouse Hyderabad": 6,
+      "SAIL Warehouse Pune": 5,
+      "SAIL Warehouse Ahmedabad": 2
+    }
+  },
+  "product_statistics": {
+    "product_categories": [
+      "GI",
+      "SLB",
+      "CRS",
+      "HRC",
+      "HRP"
+    ],
+    "category_distribution": {
+      "HRC": 29,
+      "HRP": 21,
+      "SLB": 15,
+      "GI": 13,
+      "CRS": 11
+    },
+    "grade_distribution": {
+      "IS2062_E450": 21,
+      "IS2062_E350": 18,
+      "Mild_Steel": 15,
+      "IS277_G550": 13,
+      "IS2062_E250": 11,
+      "IS513_CR3": 7,
+      "IS513_CR4": 4
+    }
+  }
+}

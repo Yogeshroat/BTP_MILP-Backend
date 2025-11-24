@@ -1,0 +1,486 @@
+{
+  "generation_timestamp": "2025-11-18T14:56:54.887109",
+  "datasets_generated": 13,
+  "summary": {
+    "stockyards": {
+      "records": 8,
+      "columns": [
+        "cmo_stockyard_id",
+        "stockyard_name",
+        "city",
+        "state",
+        "pincode"
+      ],
+      "sample_data": [
+        {
+          "cmo_stockyard_id": "CMO_SY_001",
+          "stockyard_name": "CMO Stockyard Mumbai",
+          "city": "Mumbai",
+          "state": "Maharashtra",
+          "pincode": "400001"
+        },
+        {
+          "cmo_stockyard_id": "CMO_SY_002",
+          "stockyard_name": "CMO Stockyard Delhi",
+          "city": "Delhi",
+          "state": "Delhi",
+          "pincode": "110001"
+        },
+        {
+          "cmo_stockyard_id": "CMO_SY_003",
+          "stockyard_name": "CMO Stockyard Chennai",
+          "city": "Chennai",
+          "state": "Tamil Nadu",
+          "pincode": "600001"
+        }
+      ]
+    },
+    "stockyard_locations": {
+      "records": 8,
+      "columns": [
+        "cmo_stockyard_location_id",
+        "cmo_stockyard_id",
+        "location_name",
+        "city",
+        "state",
+        "pincode"
+      ],
+      "sample_data": [
+        {
+          "cmo_stockyard_location_id": "CMO_LOC_001",
+          "cmo_stockyard_id": "CMO_SY_001",
+          "location_name": "Mumbai Location",
+          "city": "Mumbai",
+          "state": "Maharashtra",
+          "pincode": "400001"
+        },
+        {
+          "cmo_stockyard_location_id": "CMO_LOC_002",
+          "cmo_stockyard_id": "CMO_SY_002",
+          "location_name": "Delhi Location",
+          "city": "Delhi",
+          "state": "Delhi",
+          "pincode": "110001"
+        },
+        {
+          "cmo_stockyard_location_id": "CMO_LOC_003",
+          "cmo_stockyard_id": "CMO_SY_003",
+          "location_name": "Chennai Location",
+          "city": "Chennai",
+          "state": "Tamil Nadu",
+          "pincode": "600001"
+        }
+      ]
+    },
+    "stockyard_products": {
+      "records": 26,
+      "columns": [
+        "cmo_stockyard_location_id",
+        "cmo_stockyard_id",
+        "product_id",
+        "product_name",
+        "loading_cost",
+        "quantity_available_tonnes",
+        "quantity_per_wagon_tonnes",
+        "wagon_type_required"
+      ],
+      "sample_data": [
+        {
+          "cmo_stockyard_location_id": "CMO_LOC_001",
+          "cmo_stockyard_id": "CMO_SY_001",
+          "product_id": "PROD_HRP_001",
+          "product_name": "HR Plate",
+          "loading_cost": 1500,
+          "quantity_available_tonnes": 1380,
+          "quantity_per_wagon_tonnes": 54.79,
+          "wagon_type_required": "BOY"
+        },
+        {
+          "cmo_stockyard_location_id": "CMO_LOC_001",
+          "cmo_stockyard_id": "CMO_SY_001",
+          "product_id": "PROD_HRC_001",
+          "product_name": "Hot Rolled Coil",
+          "loading_cost": 1200,
+          "quantity_available_tonnes": 3035,
+          "quantity_per_wagon_tonnes": 51.69,
+          "wagon_type_required": "BOXN"
+        },
+        {
+          "cmo_stockyard_location_id": "CMO_LOC_002",
+          "cmo_stockyard_id": "CMO_SY_002",
+          "product_id": "PROD_HRC_001",
+          "product_name": "Hot Rolled Coil",
+          "loading_cost": 1200,
+          "quantity_available_tonnes": 3786,
+          "quantity_per_wagon_tonnes": 54.17,
+          "wagon_type_required": "BOY"
+        }
+      ]
+    },
+    "stockyard_rakes": {
+      "records": 26,
+      "columns": [
+        "cmo_stockyard_location_id",
+        "cmo_stockyard_id",
+        "rake_id",
+        "rake_capacity_wagons",
+        "rake_status",
+        "available_from_date"
+      ],
+      "sample_data": [
+        {
+          "cmo_stockyard_location_id": "CMO_LOC_001",
+          "cmo_stockyard_id": "CMO_SY_001",
+          "rake_id": "CMO_SY_001_RAKE_01",
+          "rake_capacity_wagons": 44,
+          "rake_status": "Available",
+          "available_from_date": "2025-11-18"
+        },
+        {
+          "cmo_stockyard_location_id": "CMO_LOC_001",
+          "cmo_stockyard_id": "CMO_SY_001",
+          "rake_id": "CMO_SY_001_RAKE_02",
+          "rake_capacity_wagons": 47,
+          "rake_status": "Available",
+          "available_from_date": "2025-11-18"
+        },
+        {
+          "cmo_stockyard_location_id": "CMO_LOC_001",
+          "cmo_stockyard_id": "CMO_SY_001",
+          "rake_id": "CMO_SY_001_RAKE_03",
+          "rake_capacity_wagons": 42,
+          "rake_status": "Available",
+          "available_from_date": "2025-11-18"
+        }
+      ]
+    },
+    "stockyard_wagons": {
+      "records": 1094,
+      "columns": [
+        "cmo_stockyard_location_id",
+        "cmo_stockyard_id",
+        "wagon_id",
+        "wagon_type",
+        "wagon_size_tonnes",
+        "wagon_status",
+        "available_from_date"
+      ],
+      "sample_data": [
+        {
+          "cmo_stockyard_location_id": "CMO_LOC_001",
+          "cmo_stockyard_id": "CMO_SY_001",
+          "wagon_id": "CMO_SY_001_BOXN_001",
+          "wagon_type": "BOXN",
+          "wagon_size_tonnes": 58,
+          "wagon_status": "Available",
+          "available_from_date": "2025-11-18"
+        },
+        {
+          "cmo_stockyard_location_id": "CMO_LOC_001",
+          "cmo_stockyard_id": "CMO_SY_001",
+          "wagon_id": "CMO_SY_001_BOXN_002",
+          "wagon_type": "BOXN",
+          "wagon_size_tonnes": 58,
+          "wagon_status": "Available",
+          "available_from_date": "2025-11-18"
+        },
+        {
+          "cmo_stockyard_location_id": "CMO_LOC_001",
+          "cmo_stockyard_id": "CMO_SY_001",
+          "wagon_id": "CMO_SY_001_BOXN_003",
+          "wagon_type": "BOXN",
+          "wagon_size_tonnes": 58,
+          "wagon_status": "Available",
+          "available_from_date": "2025-11-18"
+        }
+      ]
+    },
+    "customers": {
+      "records": 20,
+      "columns": [
+        "customer_id",
+        "customer_location_id",
+        "customer_name",
+        "city",
+        "state",
+        "pincode",
+        "priority_weight"
+      ],
+      "sample_data": [
+        {
+          "customer_id": "CUST_0001",
+          "customer_location_id": "CUST_LOC_0001",
+          "customer_name": "Customer Mumbai",
+          "city": "Mumbai",
+          "state": "Maharashtra",
+          "pincode": "400008",
+          "priority_weight": 2
+        },
+        {
+          "customer_id": "CUST_0002",
+          "customer_location_id": "CUST_LOC_0002",
+          "customer_name": "Customer Delhi",
+          "city": "Delhi",
+          "state": "Delhi",
+          "pincode": "110020",
+          "priority_weight": 4
+        },
+        {
+          "customer_id": "CUST_0003",
+          "customer_location_id": "CUST_LOC_0003",
+          "customer_name": "Customer Chennai",
+          "city": "Chennai",
+          "state": "Tamil Nadu",
+          "pincode": "600013",
+          "priority_weight": 3
+        }
+      ]
+    },
+    "customer_locations": {
+      "records": 20,
+      "columns": [
+        "customer_location_id",
+        "customer_id",
+        "location_name",
+        "city",
+        "state",
+        "pincode"
+      ],
+      "sample_data": [
+        {
+          "customer_location_id": "CUST_LOC_0001",
+          "customer_id": "CUST_0001",
+          "location_name": "Customer Location Mumbai",
+          "city": "Mumbai",
+          "state": "Maharashtra",
+          "pincode": "400008"
+        },
+        {
+          "customer_location_id": "CUST_LOC_0002",
+          "customer_id": "CUST_0002",
+          "location_name": "Customer Location Delhi",
+          "city": "Delhi",
+          "state": "Delhi",
+          "pincode": "110020"
+        },
+        {
+          "customer_location_id": "CUST_LOC_0003",
+          "customer_id": "CUST_0003",
+          "location_name": "Customer Location Chennai",
+          "city": "Chennai",
+          "state": "Tamil Nadu",
+          "pincode": "600013"
+        }
+      ]
+    },
+    "customer_products": {
+      "records": 20,
+      "columns": [
+        "customer_id",
+        "customer_location_id",
+        "product_list",
+        "quantity_list",
+        "priority_weight"
+      ],
+      "sample_data": [
+        {
+          "customer_id": "CUST_0001",
+          "customer_location_id": "CUST_LOC_0001",
+          "product_list": "[\"PROD_GI_001\", \"PROD_HRC_001\"]",
+          "quantity_list": "[402, 1891]",
+          "priority_weight": 2
+        },
+        {
+          "customer_id": "CUST_0002",
+          "customer_location_id": "CUST_LOC_0002",
+          "product_list": "[\"PROD_HRC_001\", \"PROD_CRS_001\", \"PROD_HRP_001\", \"PROD_SLB_001\"]",
+          "quantity_list": "[852, 183, 1793, 287]",
+          "priority_weight": 4
+        },
+        {
+          "customer_id": "CUST_0003",
+          "customer_location_id": "CUST_LOC_0003",
+          "product_list": "[\"PROD_HRP_001\", \"PROD_GI_001\"]",
+          "quantity_list": "[1868, 1937]",
+          "priority_weight": 3
+        }
+      ]
+    },
+    "customer_priority": {
+      "records": 20,
+      "columns": [
+        "customer_id",
+        "priority_weight",
+        "special_requirements",
+        "max_accepted_distance_km",
+        "preferred_stockyards"
+      ],
+      "sample_data": [
+        {
+          "customer_id": "CUST_0001",
+          "priority_weight": 2,
+          "special_requirements": "HIGH_PRIORITY",
+          "max_accepted_distance_km": 700,
+          "preferred_stockyards": 1
+        },
+        {
+          "customer_id": "CUST_0002",
+          "priority_weight": 4,
+          "special_requirements": "LOW_PRIORITY",
+          "max_accepted_distance_km": 400,
+          "preferred_stockyards": 1
+        },
+        {
+          "customer_id": "CUST_0003",
+          "priority_weight": 3,
+          "special_requirements": "STANDARD",
+          "max_accepted_distance_km": 550,
+          "preferred_stockyards": 1
+        }
+      ]
+    },
+    "stockyard_customer_distances": {
+      "records": 160,
+      "columns": [
+        "cmo_stockyard_location_id",
+        "cmo_stockyard_id",
+        "customer_location_id",
+        "customer_id",
+        "distance_km"
+      ],
+      "sample_data": [
+        {
+          "cmo_stockyard_location_id": "CMO_LOC_001",
+          "cmo_stockyard_id": "CMO_SY_001",
+          "customer_location_id": "CUST_LOC_0001",
+          "customer_id": "CUST_0001",
+          "distance_km": 11.48
+        },
+        {
+          "cmo_stockyard_location_id": "CMO_LOC_001",
+          "cmo_stockyard_id": "CMO_SY_001",
+          "customer_location_id": "CUST_LOC_0002",
+          "customer_id": "CUST_0002",
+          "distance_km": 1290.66
+        },
+        {
+          "cmo_stockyard_location_id": "CMO_LOC_001",
+          "cmo_stockyard_id": "CMO_SY_001",
+          "customer_location_id": "CUST_LOC_0003",
+          "customer_id": "CUST_0003",
+          "distance_km": 1270.35
+        }
+      ]
+    },
+    "bokaro_stockyard_distances": {
+      "records": 8,
+      "columns": [
+        "bokaro_plant_id",
+        "bokaro_plant_name",
+        "cmo_stockyard_location_id",
+        "cmo_stockyard_id",
+        "distance_km"
+      ],
+      "sample_data": [
+        {
+          "bokaro_plant_id": "BOKARO_PLANT_001",
+          "bokaro_plant_name": "SAIL Bokaro Steel Plant",
+          "cmo_stockyard_location_id": "CMO_LOC_001",
+          "cmo_stockyard_id": "CMO_SY_001",
+          "distance_km": 1617.27
+        },
+        {
+          "bokaro_plant_id": "BOKARO_PLANT_001",
+          "bokaro_plant_name": "SAIL Bokaro Steel Plant",
+          "cmo_stockyard_location_id": "CMO_LOC_002",
+          "cmo_stockyard_id": "CMO_SY_002",
+          "distance_km": 1239.28
+        },
+        {
+          "bokaro_plant_id": "BOKARO_PLANT_001",
+          "bokaro_plant_name": "SAIL Bokaro Steel Plant",
+          "cmo_stockyard_location_id": "CMO_LOC_003",
+          "cmo_stockyard_id": "CMO_SY_003",
+          "distance_km": 1623.27
+        }
+      ]
+    },
+    "stockyard_replenishment": {
+      "records": 44,
+      "columns": [
+        "cmo_stockyard_location_id",
+        "product_id",
+        "time_index",
+        "quantity_tonnes",
+        "source",
+        "expected_arrival_days"
+      ],
+      "sample_data": [
+        {
+          "cmo_stockyard_location_id": "CMO_LOC_001",
+          "product_id": "PROD_HRP_001",
+          "time_index": 4,
+          "quantity_tonnes": 1127,
+          "source": "TRANSFER",
+          "expected_arrival_days": 28
+        },
+        {
+          "cmo_stockyard_location_id": "CMO_LOC_001",
+          "product_id": "PROD_HRP_001",
+          "time_index": 5,
+          "quantity_tonnes": 3000,
+          "source": "BOKARO_PLANT",
+          "expected_arrival_days": 35
+        },
+        {
+          "cmo_stockyard_location_id": "CMO_LOC_001",
+          "product_id": "PROD_HRP_001",
+          "time_index": 4,
+          "quantity_tonnes": 2007,
+          "source": "OTHER_PLANT",
+          "expected_arrival_days": 28
+        }
+      ]
+    },
+    "product_wagon_compatibility": {
+      "records": 25,
+      "columns": [
+        "product_id",
+        "wagon_type",
+        "is_compatible",
+        "preference_score"
+      ],
+      "sample_data": [
+        {
+          "product_id": "PROD_HRC_001",
+          "wagon_type": "BOXN",
+          "is_compatible": 1,
+          "preference_score": 2
+        },
+        {
+          "product_id": "PROD_HRC_001",
+          "wagon_type": "BCN",
+          "is_compatible": 0,
+          "preference_score": 0
+        },
+        {
+          "product_id": "PROD_HRC_001",
+          "wagon_type": "BOST",
+          "is_compatible": 0,
+          "preference_score": 0
+        }
+      ]
+    }
+  },
+  "priority_distribution": {
+    "3": 13,
+    "2": 3,
+    "4": 3,
+    "1": 1
+  },
+  "stockyard_coverage": {
+    "avg_products_per_stockyard": 3.25,
+    "min_products": 2,
+    "max_products": 4
+  }
+}

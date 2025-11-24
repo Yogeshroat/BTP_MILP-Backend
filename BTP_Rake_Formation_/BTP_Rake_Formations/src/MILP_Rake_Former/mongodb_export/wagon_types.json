@@ -1,0 +1,119 @@
+[
+  {
+    "_id": "BOXN",
+    "wagon_type": "BOXN",
+    "capacity_tonnes": 58.0,
+    "dimensions": {
+      "length_m": 13.5
+    },
+    "suitable_for": [
+      "HRC",
+      "CRS",
+      "GI"
+    ],
+    "costs": {
+      "base_cost_per_km": 8.0,
+      "loading_cost_per_wagon": 1200.0,
+      "unloading_cost_per_wagon": 1500.0,
+      "daily_rental": 800.0,
+      "maintenance_cost_per_km": 0.5
+    },
+    "metadata": {
+      "created_at": "2025-11-09T23:28:34.366064",
+      "is_active": true
+    }
+  },
+  {
+    "_id": "BCN",
+    "wagon_type": "BCN",
+    "capacity_tonnes": 61.0,
+    "dimensions": {
+      "length_m": 12.8
+    },
+    "suitable_for": [
+      "HRC",
+      "HRP"
+    ],
+    "costs": {
+      "base_cost_per_km": 8.5,
+      "loading_cost_per_wagon": 1300.0,
+      "unloading_cost_per_wagon": 1600.0,
+      "daily_rental": 850.0,
+      "maintenance_cost_per_km": 0.55
+    },
+    "metadata": {
+      "created_at": "2025-11-09T23:28:34.366085",
+      "is_active": true
+    }
+  },
+  {
+    "_id": "BOST",
+    "wagon_type": "BOST",
+    "capacity_tonnes": 65.0,
+    "dimensions": {
+      "length_m": 13.2
+    },
+    "suitable_for": [
+      "SLB"
+    ],
+    "costs": {
+      "base_cost_per_km": 9.0,
+      "loading_cost_per_wagon": 1500.0,
+      "unloading_cost_per_wagon": 1800.0,
+      "daily_rental": 900.0,
+      "maintenance_cost_per_km": 0.6
+    },
+    "metadata": {
+      "created_at": "2025-11-09T23:28:34.366105",
+      "is_active": true
+    }
+  },
+  {
+    "_id": "BRH",
+    "wagon_type": "BRH",
+    "capacity_tonnes": 55.0,
+    "dimensions": {
+      "length_m": 13.0
+    },
+    "suitable_for": [
+      "HRP",
+      "SLB"
+    ],
+    "costs": {
+      "base_cost_per_km": 8.2,
+      "loading_cost_per_wagon": 1250.0,
+      "unloading_cost_per_wagon": 1550.0,
+      "daily_rental": 820.0,
+      "maintenance_cost_per_km": 0.52
+    },
+    "metadata": {
+      "created_at": "2025-11-09T23:28:34.366124",
+      "is_active": true
+    }
+  },
+  {
+    "_id": "BOY",
+    "wagon_type": "BOY",
+    "capacity_tonnes": 60.0,
+    "dimensions": {
+      "length_m": 12.9
+    },
+    "suitable_for": [
+      "HRC",
+      "CRS",
+      "GI",
+      "HRP"
+    ],
+    "costs": {
+      "base_cost_per_km": 7.8,
+      "loading_cost_per_wagon": 1150.0,
+      "unloading_cost_per_wagon": 1450.0,
+      "daily_rental": 780.0,
+      "maintenance_cost_per_km": 0.48
+    },
+    "metadata": {
+      "created_at": "2025-11-09T23:28:34.366143",
+      "is_active": true
+    }
+  }
+]

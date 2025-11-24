@@ -1,0 +1,13 @@
+stockyard_id,customer_id,rakes_allocated,total_wagons,wagon_breakdown,rake_utilization_percent,products_delivered,customer_priority
+CMO_LOC_001,CUST_0001,1,25,"{""BOXN"": 4, ""BRH"": 10, ""BOY"": 11}",43.1,"['PROD_HRC_001', 'PROD_GI_001', 'PROD_HRP_001']",5
+CMO_LOC_001,CUST_0008,1,10,"{""BOXN"": 10}",17.24,['PROD_GI_001'],3
+CMO_LOC_001,CUST_0017,1,29,"{""BRH"": 29}",50.0,['PROD_HRP_001'],2
+CMO_LOC_002,CUST_0009,1,53,"{""BCN"": 8, ""BOST"": 1, ""BRH"": 27, ""BOY"": 17}",91.38,"['PROD_SLB_001', 'PROD_HRP_001']",3
+CMO_LOC_002,CUST_0010,1,16,"{""BOXN"": 16}",27.59,['PROD_CRS_001'],3
+CMO_LOC_003,CUST_0003,1,41,"{""BOST"": 34, ""BRH"": 7}",70.69,['PROD_SLB_001'],1
+CMO_LOC_003,CUST_0012,1,58,"{""BOXN"": 22, ""BOY"": 36}",100.0,['PROD_HRC_001'],1
+CMO_LOC_004,CUST_0012,1,53,"{""BOXN"": 16, ""BRH"": 21, ""BOY"": 16}",91.38,"['PROD_GI_001', 'PROD_HRP_001']",1
+CMO_LOC_005,CUST_0012,1,15,"{""BOXN"": 15}",25.86,['PROD_CRS_001'],1
+CMO_LOC_006,CUST_0006,1,14,"{""BOXN"": 13, ""BOY"": 1}",24.14,['PROD_HRC_001'],5
+CMO_LOC_007,CUST_0011,1,49,"{""BOXN"": 27, ""BOY"": 22}",84.48,['PROD_GI_001'],3
+CMO_LOC_008,CUST_0017,1,41,"{""BOXN"": 33, ""BOY"": 8}",70.69,['PROD_CRS_001'],2

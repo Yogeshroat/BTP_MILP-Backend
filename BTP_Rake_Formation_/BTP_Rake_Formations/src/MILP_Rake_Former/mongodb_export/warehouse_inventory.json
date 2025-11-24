@@ -1,0 +1,3032 @@
+[
+  {
+    "_id": "INV_WH_001_PROD_HRC_002_BOXN",
+    "inventory_id": "INV_WH_001_PROD_HRC_002_BOXN",
+    "warehouse": {
+      "location_id": "WH_001",
+      "name": "SAIL Warehouse Mumbai",
+      "pincode": "400001",
+      "city": "Mumbai",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD_HRC_002",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E350"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1738.0,
+      "reorder_level_tonnes": 347.6,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOXN",
+      "wagons_available": 23
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366206"
+    }
+  },
+  {
+    "_id": "INV_WH_001_PROD_HRC_002_BCN",
+    "inventory_id": "INV_WH_001_PROD_HRC_002_BCN",
+    "warehouse": {
+      "location_id": "WH_001",
+      "name": "SAIL Warehouse Mumbai",
+      "pincode": "400001",
+      "city": "Mumbai",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD_HRC_002",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E350"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1738.0,
+      "reorder_level_tonnes": 347.6,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BCN",
+      "wagons_available": 27
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366234"
+    }
+  },
+  {
+    "_id": "INV_WH_001_PROD_HRC_002_BOY",
+    "inventory_id": "INV_WH_001_PROD_HRC_002_BOY",
+    "warehouse": {
+      "location_id": "WH_001",
+      "name": "SAIL Warehouse Mumbai",
+      "pincode": "400001",
+      "city": "Mumbai",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD_HRC_002",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E350"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1738.0,
+      "reorder_level_tonnes": 347.6,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 15
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366259"
+    }
+  },
+  {
+    "_id": "INV_WH_001_PROD_HRP_001_BCN",
+    "inventory_id": "INV_WH_001_PROD_HRP_001_BCN",
+    "warehouse": {
+      "location_id": "WH_001",
+      "name": "SAIL Warehouse Mumbai",
+      "pincode": "400001",
+      "city": "Mumbai",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD_HRP_001",
+      "product_name": "HR Plate",
+      "product_category": "HRP",
+      "grade": "IS2062_E450"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1582.0,
+      "reorder_level_tonnes": 316.40000000000003,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BCN",
+      "wagons_available": 28
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366282"
+    }
+  },
+  {
+    "_id": "INV_WH_001_PROD_HRP_001_BRH",
+    "inventory_id": "INV_WH_001_PROD_HRP_001_BRH",
+    "warehouse": {
+      "location_id": "WH_001",
+      "name": "SAIL Warehouse Mumbai",
+      "pincode": "400001",
+      "city": "Mumbai",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD_HRP_001",
+      "product_name": "HR Plate",
+      "product_category": "HRP",
+      "grade": "IS2062_E450"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1582.0,
+      "reorder_level_tonnes": 316.40000000000003,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BRH",
+      "wagons_available": 25
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366306"
+    }
+  },
+  {
+    "_id": "INV_WH_001_PROD_HRP_001_BOY",
+    "inventory_id": "INV_WH_001_PROD_HRP_001_BOY",
+    "warehouse": {
+      "location_id": "WH_001",
+      "name": "SAIL Warehouse Mumbai",
+      "pincode": "400001",
+      "city": "Mumbai",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD_HRP_001",
+      "product_name": "HR Plate",
+      "product_category": "HRP",
+      "grade": "IS2062_E450"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1582.0,
+      "reorder_level_tonnes": 316.40000000000003,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 8
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366329"
+    }
+  },
+  {
+    "_id": "INV_WH_001_PROD_HRC_001_BOXN",
+    "inventory_id": "INV_WH_001_PROD_HRC_001_BOXN",
+    "warehouse": {
+      "location_id": "WH_001",
+      "name": "SAIL Warehouse Mumbai",
+      "pincode": "400001",
+      "city": "Mumbai",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD_HRC_001",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E250"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 971.0,
+      "reorder_level_tonnes": 194.2,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOXN",
+      "wagons_available": 28
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366354"
+    }
+  },
+  {
+    "_id": "INV_WH_001_PROD_HRC_001_BCN",
+    "inventory_id": "INV_WH_001_PROD_HRC_001_BCN",
+    "warehouse": {
+      "location_id": "WH_001",
+      "name": "SAIL Warehouse Mumbai",
+      "pincode": "400001",
+      "city": "Mumbai",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD_HRC_001",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E250"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 971.0,
+      "reorder_level_tonnes": 194.2,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BCN",
+      "wagons_available": 7
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366378"
+    }
+  },
+  {
+    "_id": "INV_WH_001_PROD_HRC_001_BOY",
+    "inventory_id": "INV_WH_001_PROD_HRC_001_BOY",
+    "warehouse": {
+      "location_id": "WH_001",
+      "name": "SAIL Warehouse Mumbai",
+      "pincode": "400001",
+      "city": "Mumbai",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD_HRC_001",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E250"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 971.0,
+      "reorder_level_tonnes": 194.2,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 26
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366401"
+    }
+  },
+  {
+    "_id": "INV_WH_001_PROD_SLB_001_BOST",
+    "inventory_id": "INV_WH_001_PROD_SLB_001_BOST",
+    "warehouse": {
+      "location_id": "WH_001",
+      "name": "SAIL Warehouse Mumbai",
+      "pincode": "400001",
+      "city": "Mumbai",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD_SLB_001",
+      "product_name": "Steel Slab",
+      "product_category": "SLB",
+      "grade": "Mild_Steel"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1432.0,
+      "reorder_level_tonnes": 286.40000000000003,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOST",
+      "wagons_available": 6
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366424"
+    }
+  },
+  {
+    "_id": "INV_WH_001_PROD_SLB_001_BRH",
+    "inventory_id": "INV_WH_001_PROD_SLB_001_BRH",
+    "warehouse": {
+      "location_id": "WH_001",
+      "name": "SAIL Warehouse Mumbai",
+      "pincode": "400001",
+      "city": "Mumbai",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD_SLB_001",
+      "product_name": "Steel Slab",
+      "product_category": "SLB",
+      "grade": "Mild_Steel"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1432.0,
+      "reorder_level_tonnes": 286.40000000000003,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BRH",
+      "wagons_available": 28
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366447"
+    }
+  },
+  {
+    "_id": "INV_WH_001_PROD_CRS_001_BOXN",
+    "inventory_id": "INV_WH_001_PROD_CRS_001_BOXN",
+    "warehouse": {
+      "location_id": "WH_001",
+      "name": "SAIL Warehouse Mumbai",
+      "pincode": "400001",
+      "city": "Mumbai",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD_CRS_001",
+      "product_name": "Cold Rolled Sheet",
+      "product_category": "CRS",
+      "grade": "IS513_CR4"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1615.0,
+      "reorder_level_tonnes": 323.0,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOXN",
+      "wagons_available": 10
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366471"
+    }
+  },
+  {
+    "_id": "INV_WH_001_PROD_CRS_001_BOY",
+    "inventory_id": "INV_WH_001_PROD_CRS_001_BOY",
+    "warehouse": {
+      "location_id": "WH_001",
+      "name": "SAIL Warehouse Mumbai",
+      "pincode": "400001",
+      "city": "Mumbai",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD_CRS_001",
+      "product_name": "Cold Rolled Sheet",
+      "product_category": "CRS",
+      "grade": "IS513_CR4"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1615.0,
+      "reorder_level_tonnes": 323.0,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 6
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366494"
+    }
+  },
+  {
+    "_id": "INV_WH_002_PROD_HRP_001_BCN",
+    "inventory_id": "INV_WH_002_PROD_HRP_001_BCN",
+    "warehouse": {
+      "location_id": "WH_002",
+      "name": "SAIL Warehouse Delhi",
+      "pincode": "110001",
+      "city": "Delhi",
+      "state": "Delhi"
+    },
+    "product": {
+      "product_id": "PROD_HRP_001",
+      "product_name": "HR Plate",
+      "product_category": "HRP",
+      "grade": "IS2062_E450"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 352.0,
+      "reorder_level_tonnes": 70.4,
+      "stock_status": "Low_Stock"
+    },
+    "wagon_availability": {
+      "wagon_type": "BCN",
+      "wagons_available": 16
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366517"
+    }
+  },
+  {
+    "_id": "INV_WH_002_PROD_HRP_001_BRH",
+    "inventory_id": "INV_WH_002_PROD_HRP_001_BRH",
+    "warehouse": {
+      "location_id": "WH_002",
+      "name": "SAIL Warehouse Delhi",
+      "pincode": "110001",
+      "city": "Delhi",
+      "state": "Delhi"
+    },
+    "product": {
+      "product_id": "PROD_HRP_001",
+      "product_name": "HR Plate",
+      "product_category": "HRP",
+      "grade": "IS2062_E450"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 352.0,
+      "reorder_level_tonnes": 70.4,
+      "stock_status": "Low_Stock"
+    },
+    "wagon_availability": {
+      "wagon_type": "BRH",
+      "wagons_available": 29
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366541"
+    }
+  },
+  {
+    "_id": "INV_WH_002_PROD_HRP_001_BOY",
+    "inventory_id": "INV_WH_002_PROD_HRP_001_BOY",
+    "warehouse": {
+      "location_id": "WH_002",
+      "name": "SAIL Warehouse Delhi",
+      "pincode": "110001",
+      "city": "Delhi",
+      "state": "Delhi"
+    },
+    "product": {
+      "product_id": "PROD_HRP_001",
+      "product_name": "HR Plate",
+      "product_category": "HRP",
+      "grade": "IS2062_E450"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 352.0,
+      "reorder_level_tonnes": 70.4,
+      "stock_status": "Low_Stock"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 21
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366565"
+    }
+  },
+  {
+    "_id": "INV_WH_002_PROD_CRS_001_BOXN",
+    "inventory_id": "INV_WH_002_PROD_CRS_001_BOXN",
+    "warehouse": {
+      "location_id": "WH_002",
+      "name": "SAIL Warehouse Delhi",
+      "pincode": "110001",
+      "city": "Delhi",
+      "state": "Delhi"
+    },
+    "product": {
+      "product_id": "PROD_CRS_001",
+      "product_name": "Cold Rolled Sheet",
+      "product_category": "CRS",
+      "grade": "IS513_CR4"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 574.0,
+      "reorder_level_tonnes": 114.8,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOXN",
+      "wagons_available": 14
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366589"
+    }
+  },
+  {
+    "_id": "INV_WH_002_PROD_CRS_001_BOY",
+    "inventory_id": "INV_WH_002_PROD_CRS_001_BOY",
+    "warehouse": {
+      "location_id": "WH_002",
+      "name": "SAIL Warehouse Delhi",
+      "pincode": "110001",
+      "city": "Delhi",
+      "state": "Delhi"
+    },
+    "product": {
+      "product_id": "PROD_CRS_001",
+      "product_name": "Cold Rolled Sheet",
+      "product_category": "CRS",
+      "grade": "IS513_CR4"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 574.0,
+      "reorder_level_tonnes": 114.8,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 20
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366612"
+    }
+  },
+  {
+    "_id": "INV_WH_002_PROD_HRC_002_BOXN",
+    "inventory_id": "INV_WH_002_PROD_HRC_002_BOXN",
+    "warehouse": {
+      "location_id": "WH_002",
+      "name": "SAIL Warehouse Delhi",
+      "pincode": "110001",
+      "city": "Delhi",
+      "state": "Delhi"
+    },
+    "product": {
+      "product_id": "PROD_HRC_002",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E350"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1906.0,
+      "reorder_level_tonnes": 381.2000000000001,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOXN",
+      "wagons_available": 19
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366635"
+    }
+  },
+  {
+    "_id": "INV_WH_002_PROD_HRC_002_BCN",
+    "inventory_id": "INV_WH_002_PROD_HRC_002_BCN",
+    "warehouse": {
+      "location_id": "WH_002",
+      "name": "SAIL Warehouse Delhi",
+      "pincode": "110001",
+      "city": "Delhi",
+      "state": "Delhi"
+    },
+    "product": {
+      "product_id": "PROD_HRC_002",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E350"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1906.0,
+      "reorder_level_tonnes": 381.2000000000001,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BCN",
+      "wagons_available": 23
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366658"
+    }
+  },
+  {
+    "_id": "INV_WH_002_PROD_HRC_002_BOY",
+    "inventory_id": "INV_WH_002_PROD_HRC_002_BOY",
+    "warehouse": {
+      "location_id": "WH_002",
+      "name": "SAIL Warehouse Delhi",
+      "pincode": "110001",
+      "city": "Delhi",
+      "state": "Delhi"
+    },
+    "product": {
+      "product_id": "PROD_HRC_002",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E350"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1906.0,
+      "reorder_level_tonnes": 381.2000000000001,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 16
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366681"
+    }
+  },
+  {
+    "_id": "INV_WH_002_PROD_SLB_001_BOST",
+    "inventory_id": "INV_WH_002_PROD_SLB_001_BOST",
+    "warehouse": {
+      "location_id": "WH_002",
+      "name": "SAIL Warehouse Delhi",
+      "pincode": "110001",
+      "city": "Delhi",
+      "state": "Delhi"
+    },
+    "product": {
+      "product_id": "PROD_SLB_001",
+      "product_name": "Steel Slab",
+      "product_category": "SLB",
+      "grade": "Mild_Steel"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1690.0,
+      "reorder_level_tonnes": 338.0,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOST",
+      "wagons_available": 24
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366704"
+    }
+  },
+  {
+    "_id": "INV_WH_002_PROD_SLB_001_BRH",
+    "inventory_id": "INV_WH_002_PROD_SLB_001_BRH",
+    "warehouse": {
+      "location_id": "WH_002",
+      "name": "SAIL Warehouse Delhi",
+      "pincode": "110001",
+      "city": "Delhi",
+      "state": "Delhi"
+    },
+    "product": {
+      "product_id": "PROD_SLB_001",
+      "product_name": "Steel Slab",
+      "product_category": "SLB",
+      "grade": "Mild_Steel"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1690.0,
+      "reorder_level_tonnes": 338.0,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BRH",
+      "wagons_available": 29
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366728"
+    }
+  },
+  {
+    "_id": "INV_WH_002_PROD_HRC_001_BOXN",
+    "inventory_id": "INV_WH_002_PROD_HRC_001_BOXN",
+    "warehouse": {
+      "location_id": "WH_002",
+      "name": "SAIL Warehouse Delhi",
+      "pincode": "110001",
+      "city": "Delhi",
+      "state": "Delhi"
+    },
+    "product": {
+      "product_id": "PROD_HRC_001",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E250"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1254.0,
+      "reorder_level_tonnes": 250.8,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOXN",
+      "wagons_available": 9
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366756"
+    }
+  },
+  {
+    "_id": "INV_WH_002_PROD_HRC_001_BCN",
+    "inventory_id": "INV_WH_002_PROD_HRC_001_BCN",
+    "warehouse": {
+      "location_id": "WH_002",
+      "name": "SAIL Warehouse Delhi",
+      "pincode": "110001",
+      "city": "Delhi",
+      "state": "Delhi"
+    },
+    "product": {
+      "product_id": "PROD_HRC_001",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E250"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1254.0,
+      "reorder_level_tonnes": 250.8,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BCN",
+      "wagons_available": 23
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366779"
+    }
+  },
+  {
+    "_id": "INV_WH_002_PROD_HRC_001_BOY",
+    "inventory_id": "INV_WH_002_PROD_HRC_001_BOY",
+    "warehouse": {
+      "location_id": "WH_002",
+      "name": "SAIL Warehouse Delhi",
+      "pincode": "110001",
+      "city": "Delhi",
+      "state": "Delhi"
+    },
+    "product": {
+      "product_id": "PROD_HRC_001",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E250"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1254.0,
+      "reorder_level_tonnes": 250.8,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 11
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366806"
+    }
+  },
+  {
+    "_id": "INV_WH_002_PROD_GI_001_BOXN",
+    "inventory_id": "INV_WH_002_PROD_GI_001_BOXN",
+    "warehouse": {
+      "location_id": "WH_002",
+      "name": "SAIL Warehouse Delhi",
+      "pincode": "110001",
+      "city": "Delhi",
+      "state": "Delhi"
+    },
+    "product": {
+      "product_id": "PROD_GI_001",
+      "product_name": "Galvanized Sheet",
+      "product_category": "GI",
+      "grade": "IS277_G550"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 120.0,
+      "reorder_level_tonnes": 24.0,
+      "stock_status": "Low_Stock"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOXN",
+      "wagons_available": 13
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366830"
+    }
+  },
+  {
+    "_id": "INV_WH_002_PROD_GI_001_BOY",
+    "inventory_id": "INV_WH_002_PROD_GI_001_BOY",
+    "warehouse": {
+      "location_id": "WH_002",
+      "name": "SAIL Warehouse Delhi",
+      "pincode": "110001",
+      "city": "Delhi",
+      "state": "Delhi"
+    },
+    "product": {
+      "product_id": "PROD_GI_001",
+      "product_name": "Galvanized Sheet",
+      "product_category": "GI",
+      "grade": "IS277_G550"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 120.0,
+      "reorder_level_tonnes": 24.0,
+      "stock_status": "Low_Stock"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 11
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366855"
+    }
+  },
+  {
+    "_id": "INV_WH_003_PROD_HRP_001_BCN",
+    "inventory_id": "INV_WH_003_PROD_HRP_001_BCN",
+    "warehouse": {
+      "location_id": "WH_003",
+      "name": "SAIL Warehouse Chennai",
+      "pincode": "600001",
+      "city": "Chennai",
+      "state": "Tamil Nadu"
+    },
+    "product": {
+      "product_id": "PROD_HRP_001",
+      "product_name": "HR Plate",
+      "product_category": "HRP",
+      "grade": "IS2062_E450"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 876.0,
+      "reorder_level_tonnes": 175.20000000000002,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BCN",
+      "wagons_available": 25
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366878"
+    }
+  },
+  {
+    "_id": "INV_WH_003_PROD_HRP_001_BRH",
+    "inventory_id": "INV_WH_003_PROD_HRP_001_BRH",
+    "warehouse": {
+      "location_id": "WH_003",
+      "name": "SAIL Warehouse Chennai",
+      "pincode": "600001",
+      "city": "Chennai",
+      "state": "Tamil Nadu"
+    },
+    "product": {
+      "product_id": "PROD_HRP_001",
+      "product_name": "HR Plate",
+      "product_category": "HRP",
+      "grade": "IS2062_E450"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 876.0,
+      "reorder_level_tonnes": 175.20000000000002,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BRH",
+      "wagons_available": 6
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366901"
+    }
+  },
+  {
+    "_id": "INV_WH_003_PROD_HRP_001_BOY",
+    "inventory_id": "INV_WH_003_PROD_HRP_001_BOY",
+    "warehouse": {
+      "location_id": "WH_003",
+      "name": "SAIL Warehouse Chennai",
+      "pincode": "600001",
+      "city": "Chennai",
+      "state": "Tamil Nadu"
+    },
+    "product": {
+      "product_id": "PROD_HRP_001",
+      "product_name": "HR Plate",
+      "product_category": "HRP",
+      "grade": "IS2062_E450"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 876.0,
+      "reorder_level_tonnes": 175.20000000000002,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 24
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366924"
+    }
+  },
+  {
+    "_id": "INV_WH_003_PROD_CRS_001_BOXN",
+    "inventory_id": "INV_WH_003_PROD_CRS_001_BOXN",
+    "warehouse": {
+      "location_id": "WH_003",
+      "name": "SAIL Warehouse Chennai",
+      "pincode": "600001",
+      "city": "Chennai",
+      "state": "Tamil Nadu"
+    },
+    "product": {
+      "product_id": "PROD_CRS_001",
+      "product_name": "Cold Rolled Sheet",
+      "product_category": "CRS",
+      "grade": "IS513_CR4"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 191.0,
+      "reorder_level_tonnes": 38.2,
+      "stock_status": "Low_Stock"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOXN",
+      "wagons_available": 19
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366947"
+    }
+  },
+  {
+    "_id": "INV_WH_003_PROD_CRS_001_BOY",
+    "inventory_id": "INV_WH_003_PROD_CRS_001_BOY",
+    "warehouse": {
+      "location_id": "WH_003",
+      "name": "SAIL Warehouse Chennai",
+      "pincode": "600001",
+      "city": "Chennai",
+      "state": "Tamil Nadu"
+    },
+    "product": {
+      "product_id": "PROD_CRS_001",
+      "product_name": "Cold Rolled Sheet",
+      "product_category": "CRS",
+      "grade": "IS513_CR4"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 191.0,
+      "reorder_level_tonnes": 38.2,
+      "stock_status": "Low_Stock"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 11
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366970"
+    }
+  },
+  {
+    "_id": "INV_WH_003_PROD_GI_001_BOXN",
+    "inventory_id": "INV_WH_003_PROD_GI_001_BOXN",
+    "warehouse": {
+      "location_id": "WH_003",
+      "name": "SAIL Warehouse Chennai",
+      "pincode": "600001",
+      "city": "Chennai",
+      "state": "Tamil Nadu"
+    },
+    "product": {
+      "product_id": "PROD_GI_001",
+      "product_name": "Galvanized Sheet",
+      "product_category": "GI",
+      "grade": "IS277_G550"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1551.0,
+      "reorder_level_tonnes": 310.20000000000005,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOXN",
+      "wagons_available": 12
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.366994"
+    }
+  },
+  {
+    "_id": "INV_WH_003_PROD_GI_001_BOY",
+    "inventory_id": "INV_WH_003_PROD_GI_001_BOY",
+    "warehouse": {
+      "location_id": "WH_003",
+      "name": "SAIL Warehouse Chennai",
+      "pincode": "600001",
+      "city": "Chennai",
+      "state": "Tamil Nadu"
+    },
+    "product": {
+      "product_id": "PROD_GI_001",
+      "product_name": "Galvanized Sheet",
+      "product_category": "GI",
+      "grade": "IS277_G550"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1551.0,
+      "reorder_level_tonnes": 310.20000000000005,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 19
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367016"
+    }
+  },
+  {
+    "_id": "INV_WH_003_PROD_HRC_002_BOXN",
+    "inventory_id": "INV_WH_003_PROD_HRC_002_BOXN",
+    "warehouse": {
+      "location_id": "WH_003",
+      "name": "SAIL Warehouse Chennai",
+      "pincode": "600001",
+      "city": "Chennai",
+      "state": "Tamil Nadu"
+    },
+    "product": {
+      "product_id": "PROD_HRC_002",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E350"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 134.0,
+      "reorder_level_tonnes": 26.8,
+      "stock_status": "Low_Stock"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOXN",
+      "wagons_available": 18
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367039"
+    }
+  },
+  {
+    "_id": "INV_WH_003_PROD_HRC_002_BCN",
+    "inventory_id": "INV_WH_003_PROD_HRC_002_BCN",
+    "warehouse": {
+      "location_id": "WH_003",
+      "name": "SAIL Warehouse Chennai",
+      "pincode": "600001",
+      "city": "Chennai",
+      "state": "Tamil Nadu"
+    },
+    "product": {
+      "product_id": "PROD_HRC_002",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E350"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 134.0,
+      "reorder_level_tonnes": 26.8,
+      "stock_status": "Low_Stock"
+    },
+    "wagon_availability": {
+      "wagon_type": "BCN",
+      "wagons_available": 21
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367062"
+    }
+  },
+  {
+    "_id": "INV_WH_003_PROD_HRC_002_BOY",
+    "inventory_id": "INV_WH_003_PROD_HRC_002_BOY",
+    "warehouse": {
+      "location_id": "WH_003",
+      "name": "SAIL Warehouse Chennai",
+      "pincode": "600001",
+      "city": "Chennai",
+      "state": "Tamil Nadu"
+    },
+    "product": {
+      "product_id": "PROD_HRC_002",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E350"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 134.0,
+      "reorder_level_tonnes": 26.8,
+      "stock_status": "Low_Stock"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 8
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367086"
+    }
+  },
+  {
+    "_id": "INV_WH_004_PROD_CRS_001_BOXN",
+    "inventory_id": "INV_WH_004_PROD_CRS_001_BOXN",
+    "warehouse": {
+      "location_id": "WH_004",
+      "name": "SAIL Warehouse Kolkata",
+      "pincode": "700001",
+      "city": "Kolkata",
+      "state": "West Bengal"
+    },
+    "product": {
+      "product_id": "PROD_CRS_001",
+      "product_name": "Cold Rolled Sheet",
+      "product_category": "CRS",
+      "grade": "IS513_CR4"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 802.0,
+      "reorder_level_tonnes": 160.4,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOXN",
+      "wagons_available": 22
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367109"
+    }
+  },
+  {
+    "_id": "INV_WH_004_PROD_CRS_001_BOY",
+    "inventory_id": "INV_WH_004_PROD_CRS_001_BOY",
+    "warehouse": {
+      "location_id": "WH_004",
+      "name": "SAIL Warehouse Kolkata",
+      "pincode": "700001",
+      "city": "Kolkata",
+      "state": "West Bengal"
+    },
+    "product": {
+      "product_id": "PROD_CRS_001",
+      "product_name": "Cold Rolled Sheet",
+      "product_category": "CRS",
+      "grade": "IS513_CR4"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 802.0,
+      "reorder_level_tonnes": 160.4,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 16
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367131"
+    }
+  },
+  {
+    "_id": "INV_WH_004_PROD_HRC_001_BOXN",
+    "inventory_id": "INV_WH_004_PROD_HRC_001_BOXN",
+    "warehouse": {
+      "location_id": "WH_004",
+      "name": "SAIL Warehouse Kolkata",
+      "pincode": "700001",
+      "city": "Kolkata",
+      "state": "West Bengal"
+    },
+    "product": {
+      "product_id": "PROD_HRC_001",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E250"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 261.0,
+      "reorder_level_tonnes": 52.2,
+      "stock_status": "Low_Stock"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOXN",
+      "wagons_available": 14
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367154"
+    }
+  },
+  {
+    "_id": "INV_WH_004_PROD_HRC_001_BCN",
+    "inventory_id": "INV_WH_004_PROD_HRC_001_BCN",
+    "warehouse": {
+      "location_id": "WH_004",
+      "name": "SAIL Warehouse Kolkata",
+      "pincode": "700001",
+      "city": "Kolkata",
+      "state": "West Bengal"
+    },
+    "product": {
+      "product_id": "PROD_HRC_001",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E250"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 261.0,
+      "reorder_level_tonnes": 52.2,
+      "stock_status": "Low_Stock"
+    },
+    "wagon_availability": {
+      "wagon_type": "BCN",
+      "wagons_available": 8
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367177"
+    }
+  },
+  {
+    "_id": "INV_WH_004_PROD_HRC_001_BOY",
+    "inventory_id": "INV_WH_004_PROD_HRC_001_BOY",
+    "warehouse": {
+      "location_id": "WH_004",
+      "name": "SAIL Warehouse Kolkata",
+      "pincode": "700001",
+      "city": "Kolkata",
+      "state": "West Bengal"
+    },
+    "product": {
+      "product_id": "PROD_HRC_001",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E250"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 261.0,
+      "reorder_level_tonnes": 52.2,
+      "stock_status": "Low_Stock"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 18
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367200"
+    }
+  },
+  {
+    "_id": "INV_WH_004_PROD_GI_001_BOXN",
+    "inventory_id": "INV_WH_004_PROD_GI_001_BOXN",
+    "warehouse": {
+      "location_id": "WH_004",
+      "name": "SAIL Warehouse Kolkata",
+      "pincode": "700001",
+      "city": "Kolkata",
+      "state": "West Bengal"
+    },
+    "product": {
+      "product_id": "PROD_GI_001",
+      "product_name": "Galvanized Sheet",
+      "product_category": "GI",
+      "grade": "IS277_G550"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1986.0,
+      "reorder_level_tonnes": 397.2000000000001,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOXN",
+      "wagons_available": 20
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367223"
+    }
+  },
+  {
+    "_id": "INV_WH_004_PROD_GI_001_BOY",
+    "inventory_id": "INV_WH_004_PROD_GI_001_BOY",
+    "warehouse": {
+      "location_id": "WH_004",
+      "name": "SAIL Warehouse Kolkata",
+      "pincode": "700001",
+      "city": "Kolkata",
+      "state": "West Bengal"
+    },
+    "product": {
+      "product_id": "PROD_GI_001",
+      "product_name": "Galvanized Sheet",
+      "product_category": "GI",
+      "grade": "IS277_G550"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1986.0,
+      "reorder_level_tonnes": 397.2000000000001,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 19
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367247"
+    }
+  },
+  {
+    "_id": "INV_WH_004_PROD_SLB_001_BOST",
+    "inventory_id": "INV_WH_004_PROD_SLB_001_BOST",
+    "warehouse": {
+      "location_id": "WH_004",
+      "name": "SAIL Warehouse Kolkata",
+      "pincode": "700001",
+      "city": "Kolkata",
+      "state": "West Bengal"
+    },
+    "product": {
+      "product_id": "PROD_SLB_001",
+      "product_name": "Steel Slab",
+      "product_category": "SLB",
+      "grade": "Mild_Steel"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 555.0,
+      "reorder_level_tonnes": 111.0,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOST",
+      "wagons_available": 18
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367270"
+    }
+  },
+  {
+    "_id": "INV_WH_004_PROD_SLB_001_BRH",
+    "inventory_id": "INV_WH_004_PROD_SLB_001_BRH",
+    "warehouse": {
+      "location_id": "WH_004",
+      "name": "SAIL Warehouse Kolkata",
+      "pincode": "700001",
+      "city": "Kolkata",
+      "state": "West Bengal"
+    },
+    "product": {
+      "product_id": "PROD_SLB_001",
+      "product_name": "Steel Slab",
+      "product_category": "SLB",
+      "grade": "Mild_Steel"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 555.0,
+      "reorder_level_tonnes": 111.0,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BRH",
+      "wagons_available": 27
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367293"
+    }
+  },
+  {
+    "_id": "INV_WH_005_PROD_CRS_001_BOXN",
+    "inventory_id": "INV_WH_005_PROD_CRS_001_BOXN",
+    "warehouse": {
+      "location_id": "WH_005",
+      "name": "SAIL Warehouse Bangalore",
+      "pincode": "560001",
+      "city": "Bangalore",
+      "state": "Karnataka"
+    },
+    "product": {
+      "product_id": "PROD_CRS_001",
+      "product_name": "Cold Rolled Sheet",
+      "product_category": "CRS",
+      "grade": "IS513_CR4"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 978.0,
+      "reorder_level_tonnes": 195.6,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOXN",
+      "wagons_available": 25
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367315"
+    }
+  },
+  {
+    "_id": "INV_WH_005_PROD_CRS_001_BOY",
+    "inventory_id": "INV_WH_005_PROD_CRS_001_BOY",
+    "warehouse": {
+      "location_id": "WH_005",
+      "name": "SAIL Warehouse Bangalore",
+      "pincode": "560001",
+      "city": "Bangalore",
+      "state": "Karnataka"
+    },
+    "product": {
+      "product_id": "PROD_CRS_001",
+      "product_name": "Cold Rolled Sheet",
+      "product_category": "CRS",
+      "grade": "IS513_CR4"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 978.0,
+      "reorder_level_tonnes": 195.6,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 28
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367338"
+    }
+  },
+  {
+    "_id": "INV_WH_005_PROD_HRC_002_BOXN",
+    "inventory_id": "INV_WH_005_PROD_HRC_002_BOXN",
+    "warehouse": {
+      "location_id": "WH_005",
+      "name": "SAIL Warehouse Bangalore",
+      "pincode": "560001",
+      "city": "Bangalore",
+      "state": "Karnataka"
+    },
+    "product": {
+      "product_id": "PROD_HRC_002",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E350"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 316.0,
+      "reorder_level_tonnes": 63.2,
+      "stock_status": "Low_Stock"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOXN",
+      "wagons_available": 17
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367363"
+    }
+  },
+  {
+    "_id": "INV_WH_005_PROD_HRC_002_BCN",
+    "inventory_id": "INV_WH_005_PROD_HRC_002_BCN",
+    "warehouse": {
+      "location_id": "WH_005",
+      "name": "SAIL Warehouse Bangalore",
+      "pincode": "560001",
+      "city": "Bangalore",
+      "state": "Karnataka"
+    },
+    "product": {
+      "product_id": "PROD_HRC_002",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E350"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 316.0,
+      "reorder_level_tonnes": 63.2,
+      "stock_status": "Low_Stock"
+    },
+    "wagon_availability": {
+      "wagon_type": "BCN",
+      "wagons_available": 13
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367386"
+    }
+  },
+  {
+    "_id": "INV_WH_005_PROD_HRC_002_BOY",
+    "inventory_id": "INV_WH_005_PROD_HRC_002_BOY",
+    "warehouse": {
+      "location_id": "WH_005",
+      "name": "SAIL Warehouse Bangalore",
+      "pincode": "560001",
+      "city": "Bangalore",
+      "state": "Karnataka"
+    },
+    "product": {
+      "product_id": "PROD_HRC_002",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E350"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 316.0,
+      "reorder_level_tonnes": 63.2,
+      "stock_status": "Low_Stock"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 19
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367409"
+    }
+  },
+  {
+    "_id": "INV_WH_005_PROD_SLB_001_BOST",
+    "inventory_id": "INV_WH_005_PROD_SLB_001_BOST",
+    "warehouse": {
+      "location_id": "WH_005",
+      "name": "SAIL Warehouse Bangalore",
+      "pincode": "560001",
+      "city": "Bangalore",
+      "state": "Karnataka"
+    },
+    "product": {
+      "product_id": "PROD_SLB_001",
+      "product_name": "Steel Slab",
+      "product_category": "SLB",
+      "grade": "Mild_Steel"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1936.0,
+      "reorder_level_tonnes": 387.2000000000001,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOST",
+      "wagons_available": 5
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367434"
+    }
+  },
+  {
+    "_id": "INV_WH_005_PROD_SLB_001_BRH",
+    "inventory_id": "INV_WH_005_PROD_SLB_001_BRH",
+    "warehouse": {
+      "location_id": "WH_005",
+      "name": "SAIL Warehouse Bangalore",
+      "pincode": "560001",
+      "city": "Bangalore",
+      "state": "Karnataka"
+    },
+    "product": {
+      "product_id": "PROD_SLB_001",
+      "product_name": "Steel Slab",
+      "product_category": "SLB",
+      "grade": "Mild_Steel"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1936.0,
+      "reorder_level_tonnes": 387.2000000000001,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BRH",
+      "wagons_available": 29
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367457"
+    }
+  },
+  {
+    "_id": "INV_WH_005_PROD_CRS_002_BOXN",
+    "inventory_id": "INV_WH_005_PROD_CRS_002_BOXN",
+    "warehouse": {
+      "location_id": "WH_005",
+      "name": "SAIL Warehouse Bangalore",
+      "pincode": "560001",
+      "city": "Bangalore",
+      "state": "Karnataka"
+    },
+    "product": {
+      "product_id": "PROD_CRS_002",
+      "product_name": "Cold Rolled Sheet",
+      "product_category": "CRS",
+      "grade": "IS513_CR3"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1962.0,
+      "reorder_level_tonnes": 392.4,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOXN",
+      "wagons_available": 13
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367480"
+    }
+  },
+  {
+    "_id": "INV_WH_005_PROD_CRS_002_BOY",
+    "inventory_id": "INV_WH_005_PROD_CRS_002_BOY",
+    "warehouse": {
+      "location_id": "WH_005",
+      "name": "SAIL Warehouse Bangalore",
+      "pincode": "560001",
+      "city": "Bangalore",
+      "state": "Karnataka"
+    },
+    "product": {
+      "product_id": "PROD_CRS_002",
+      "product_name": "Cold Rolled Sheet",
+      "product_category": "CRS",
+      "grade": "IS513_CR3"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1962.0,
+      "reorder_level_tonnes": 392.4,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 28
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367503"
+    }
+  },
+  {
+    "_id": "INV_WH_005_PROD_GI_001_BOXN",
+    "inventory_id": "INV_WH_005_PROD_GI_001_BOXN",
+    "warehouse": {
+      "location_id": "WH_005",
+      "name": "SAIL Warehouse Bangalore",
+      "pincode": "560001",
+      "city": "Bangalore",
+      "state": "Karnataka"
+    },
+    "product": {
+      "product_id": "PROD_GI_001",
+      "product_name": "Galvanized Sheet",
+      "product_category": "GI",
+      "grade": "IS277_G550"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1252.0,
+      "reorder_level_tonnes": 250.4,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOXN",
+      "wagons_available": 16
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367526"
+    }
+  },
+  {
+    "_id": "INV_WH_005_PROD_GI_001_BOY",
+    "inventory_id": "INV_WH_005_PROD_GI_001_BOY",
+    "warehouse": {
+      "location_id": "WH_005",
+      "name": "SAIL Warehouse Bangalore",
+      "pincode": "560001",
+      "city": "Bangalore",
+      "state": "Karnataka"
+    },
+    "product": {
+      "product_id": "PROD_GI_001",
+      "product_name": "Galvanized Sheet",
+      "product_category": "GI",
+      "grade": "IS277_G550"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1252.0,
+      "reorder_level_tonnes": 250.4,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 12
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367549"
+    }
+  },
+  {
+    "_id": "INV_WH_005_PROD_HRP_001_BCN",
+    "inventory_id": "INV_WH_005_PROD_HRP_001_BCN",
+    "warehouse": {
+      "location_id": "WH_005",
+      "name": "SAIL Warehouse Bangalore",
+      "pincode": "560001",
+      "city": "Bangalore",
+      "state": "Karnataka"
+    },
+    "product": {
+      "product_id": "PROD_HRP_001",
+      "product_name": "HR Plate",
+      "product_category": "HRP",
+      "grade": "IS2062_E450"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1595.0,
+      "reorder_level_tonnes": 319.0,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BCN",
+      "wagons_available": 15
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367572"
+    }
+  },
+  {
+    "_id": "INV_WH_005_PROD_HRP_001_BRH",
+    "inventory_id": "INV_WH_005_PROD_HRP_001_BRH",
+    "warehouse": {
+      "location_id": "WH_005",
+      "name": "SAIL Warehouse Bangalore",
+      "pincode": "560001",
+      "city": "Bangalore",
+      "state": "Karnataka"
+    },
+    "product": {
+      "product_id": "PROD_HRP_001",
+      "product_name": "HR Plate",
+      "product_category": "HRP",
+      "grade": "IS2062_E450"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1595.0,
+      "reorder_level_tonnes": 319.0,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BRH",
+      "wagons_available": 23
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367594"
+    }
+  },
+  {
+    "_id": "INV_WH_005_PROD_HRP_001_BOY",
+    "inventory_id": "INV_WH_005_PROD_HRP_001_BOY",
+    "warehouse": {
+      "location_id": "WH_005",
+      "name": "SAIL Warehouse Bangalore",
+      "pincode": "560001",
+      "city": "Bangalore",
+      "state": "Karnataka"
+    },
+    "product": {
+      "product_id": "PROD_HRP_001",
+      "product_name": "HR Plate",
+      "product_category": "HRP",
+      "grade": "IS2062_E450"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1595.0,
+      "reorder_level_tonnes": 319.0,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 21
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367617"
+    }
+  },
+  {
+    "_id": "INV_WH_006_PROD_CRS_002_BOXN",
+    "inventory_id": "INV_WH_006_PROD_CRS_002_BOXN",
+    "warehouse": {
+      "location_id": "WH_006",
+      "name": "SAIL Warehouse Hyderabad",
+      "pincode": "500001",
+      "city": "Hyderabad",
+      "state": "Telangana"
+    },
+    "product": {
+      "product_id": "PROD_CRS_002",
+      "product_name": "Cold Rolled Sheet",
+      "product_category": "CRS",
+      "grade": "IS513_CR3"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 330.0,
+      "reorder_level_tonnes": 66.0,
+      "stock_status": "Low_Stock"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOXN",
+      "wagons_available": 13
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367640"
+    }
+  },
+  {
+    "_id": "INV_WH_006_PROD_CRS_002_BOY",
+    "inventory_id": "INV_WH_006_PROD_CRS_002_BOY",
+    "warehouse": {
+      "location_id": "WH_006",
+      "name": "SAIL Warehouse Hyderabad",
+      "pincode": "500001",
+      "city": "Hyderabad",
+      "state": "Telangana"
+    },
+    "product": {
+      "product_id": "PROD_CRS_002",
+      "product_name": "Cold Rolled Sheet",
+      "product_category": "CRS",
+      "grade": "IS513_CR3"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 330.0,
+      "reorder_level_tonnes": 66.0,
+      "stock_status": "Low_Stock"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 11
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367663"
+    }
+  },
+  {
+    "_id": "INV_WH_006_PROD_HRC_002_BOXN",
+    "inventory_id": "INV_WH_006_PROD_HRC_002_BOXN",
+    "warehouse": {
+      "location_id": "WH_006",
+      "name": "SAIL Warehouse Hyderabad",
+      "pincode": "500001",
+      "city": "Hyderabad",
+      "state": "Telangana"
+    },
+    "product": {
+      "product_id": "PROD_HRC_002",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E350"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 300.0,
+      "reorder_level_tonnes": 60.0,
+      "stock_status": "Low_Stock"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOXN",
+      "wagons_available": 12
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367686"
+    }
+  },
+  {
+    "_id": "INV_WH_006_PROD_HRC_002_BCN",
+    "inventory_id": "INV_WH_006_PROD_HRC_002_BCN",
+    "warehouse": {
+      "location_id": "WH_006",
+      "name": "SAIL Warehouse Hyderabad",
+      "pincode": "500001",
+      "city": "Hyderabad",
+      "state": "Telangana"
+    },
+    "product": {
+      "product_id": "PROD_HRC_002",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E350"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 300.0,
+      "reorder_level_tonnes": 60.0,
+      "stock_status": "Low_Stock"
+    },
+    "wagon_availability": {
+      "wagon_type": "BCN",
+      "wagons_available": 16
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367709"
+    }
+  },
+  {
+    "_id": "INV_WH_006_PROD_HRC_002_BOY",
+    "inventory_id": "INV_WH_006_PROD_HRC_002_BOY",
+    "warehouse": {
+      "location_id": "WH_006",
+      "name": "SAIL Warehouse Hyderabad",
+      "pincode": "500001",
+      "city": "Hyderabad",
+      "state": "Telangana"
+    },
+    "product": {
+      "product_id": "PROD_HRC_002",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E350"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 300.0,
+      "reorder_level_tonnes": 60.0,
+      "stock_status": "Low_Stock"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 6
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367732"
+    }
+  },
+  {
+    "_id": "INV_WH_006_PROD_GI_001_BOXN",
+    "inventory_id": "INV_WH_006_PROD_GI_001_BOXN",
+    "warehouse": {
+      "location_id": "WH_006",
+      "name": "SAIL Warehouse Hyderabad",
+      "pincode": "500001",
+      "city": "Hyderabad",
+      "state": "Telangana"
+    },
+    "product": {
+      "product_id": "PROD_GI_001",
+      "product_name": "Galvanized Sheet",
+      "product_category": "GI",
+      "grade": "IS277_G550"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1156.0,
+      "reorder_level_tonnes": 231.2,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOXN",
+      "wagons_available": 20
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367755"
+    }
+  },
+  {
+    "_id": "INV_WH_006_PROD_GI_001_BOY",
+    "inventory_id": "INV_WH_006_PROD_GI_001_BOY",
+    "warehouse": {
+      "location_id": "WH_006",
+      "name": "SAIL Warehouse Hyderabad",
+      "pincode": "500001",
+      "city": "Hyderabad",
+      "state": "Telangana"
+    },
+    "product": {
+      "product_id": "PROD_GI_001",
+      "product_name": "Galvanized Sheet",
+      "product_category": "GI",
+      "grade": "IS277_G550"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1156.0,
+      "reorder_level_tonnes": 231.2,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 27
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367778"
+    }
+  },
+  {
+    "_id": "INV_WH_006_PROD_HRP_001_BCN",
+    "inventory_id": "INV_WH_006_PROD_HRP_001_BCN",
+    "warehouse": {
+      "location_id": "WH_006",
+      "name": "SAIL Warehouse Hyderabad",
+      "pincode": "500001",
+      "city": "Hyderabad",
+      "state": "Telangana"
+    },
+    "product": {
+      "product_id": "PROD_HRP_001",
+      "product_name": "HR Plate",
+      "product_category": "HRP",
+      "grade": "IS2062_E450"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 506.0,
+      "reorder_level_tonnes": 101.2,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BCN",
+      "wagons_available": 28
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367801"
+    }
+  },
+  {
+    "_id": "INV_WH_006_PROD_HRP_001_BRH",
+    "inventory_id": "INV_WH_006_PROD_HRP_001_BRH",
+    "warehouse": {
+      "location_id": "WH_006",
+      "name": "SAIL Warehouse Hyderabad",
+      "pincode": "500001",
+      "city": "Hyderabad",
+      "state": "Telangana"
+    },
+    "product": {
+      "product_id": "PROD_HRP_001",
+      "product_name": "HR Plate",
+      "product_category": "HRP",
+      "grade": "IS2062_E450"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 506.0,
+      "reorder_level_tonnes": 101.2,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BRH",
+      "wagons_available": 9
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367824"
+    }
+  },
+  {
+    "_id": "INV_WH_006_PROD_HRP_001_BOY",
+    "inventory_id": "INV_WH_006_PROD_HRP_001_BOY",
+    "warehouse": {
+      "location_id": "WH_006",
+      "name": "SAIL Warehouse Hyderabad",
+      "pincode": "500001",
+      "city": "Hyderabad",
+      "state": "Telangana"
+    },
+    "product": {
+      "product_id": "PROD_HRP_001",
+      "product_name": "HR Plate",
+      "product_category": "HRP",
+      "grade": "IS2062_E450"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 506.0,
+      "reorder_level_tonnes": 101.2,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 7
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367865"
+    }
+  },
+  {
+    "_id": "INV_WH_006_PROD_HRC_001_BOXN",
+    "inventory_id": "INV_WH_006_PROD_HRC_001_BOXN",
+    "warehouse": {
+      "location_id": "WH_006",
+      "name": "SAIL Warehouse Hyderabad",
+      "pincode": "500001",
+      "city": "Hyderabad",
+      "state": "Telangana"
+    },
+    "product": {
+      "product_id": "PROD_HRC_001",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E250"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 783.0,
+      "reorder_level_tonnes": 156.60000000000002,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOXN",
+      "wagons_available": 12
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367887"
+    }
+  },
+  {
+    "_id": "INV_WH_006_PROD_HRC_001_BCN",
+    "inventory_id": "INV_WH_006_PROD_HRC_001_BCN",
+    "warehouse": {
+      "location_id": "WH_006",
+      "name": "SAIL Warehouse Hyderabad",
+      "pincode": "500001",
+      "city": "Hyderabad",
+      "state": "Telangana"
+    },
+    "product": {
+      "product_id": "PROD_HRC_001",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E250"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 783.0,
+      "reorder_level_tonnes": 156.60000000000002,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BCN",
+      "wagons_available": 26
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367914"
+    }
+  },
+  {
+    "_id": "INV_WH_006_PROD_HRC_001_BOY",
+    "inventory_id": "INV_WH_006_PROD_HRC_001_BOY",
+    "warehouse": {
+      "location_id": "WH_006",
+      "name": "SAIL Warehouse Hyderabad",
+      "pincode": "500001",
+      "city": "Hyderabad",
+      "state": "Telangana"
+    },
+    "product": {
+      "product_id": "PROD_HRC_001",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E250"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 783.0,
+      "reorder_level_tonnes": 156.60000000000002,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 7
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367936"
+    }
+  },
+  {
+    "_id": "INV_WH_006_PROD_SLB_001_BOST",
+    "inventory_id": "INV_WH_006_PROD_SLB_001_BOST",
+    "warehouse": {
+      "location_id": "WH_006",
+      "name": "SAIL Warehouse Hyderabad",
+      "pincode": "500001",
+      "city": "Hyderabad",
+      "state": "Telangana"
+    },
+    "product": {
+      "product_id": "PROD_SLB_001",
+      "product_name": "Steel Slab",
+      "product_category": "SLB",
+      "grade": "Mild_Steel"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1060.0,
+      "reorder_level_tonnes": 212.0,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOST",
+      "wagons_available": 7
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367959"
+    }
+  },
+  {
+    "_id": "INV_WH_006_PROD_SLB_001_BRH",
+    "inventory_id": "INV_WH_006_PROD_SLB_001_BRH",
+    "warehouse": {
+      "location_id": "WH_006",
+      "name": "SAIL Warehouse Hyderabad",
+      "pincode": "500001",
+      "city": "Hyderabad",
+      "state": "Telangana"
+    },
+    "product": {
+      "product_id": "PROD_SLB_001",
+      "product_name": "Steel Slab",
+      "product_category": "SLB",
+      "grade": "Mild_Steel"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1060.0,
+      "reorder_level_tonnes": 212.0,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BRH",
+      "wagons_available": 9
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.367981"
+    }
+  },
+  {
+    "_id": "INV_WH_007_PROD_SLB_001_BOST",
+    "inventory_id": "INV_WH_007_PROD_SLB_001_BOST",
+    "warehouse": {
+      "location_id": "WH_007",
+      "name": "SAIL Warehouse Ahmedabad",
+      "pincode": "380001",
+      "city": "Ahmedabad",
+      "state": "Gujarat"
+    },
+    "product": {
+      "product_id": "PROD_SLB_001",
+      "product_name": "Steel Slab",
+      "product_category": "SLB",
+      "grade": "Mild_Steel"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 866.0,
+      "reorder_level_tonnes": 173.20000000000002,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOST",
+      "wagons_available": 18
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.368003"
+    }
+  },
+  {
+    "_id": "INV_WH_007_PROD_SLB_001_BRH",
+    "inventory_id": "INV_WH_007_PROD_SLB_001_BRH",
+    "warehouse": {
+      "location_id": "WH_007",
+      "name": "SAIL Warehouse Ahmedabad",
+      "pincode": "380001",
+      "city": "Ahmedabad",
+      "state": "Gujarat"
+    },
+    "product": {
+      "product_id": "PROD_SLB_001",
+      "product_name": "Steel Slab",
+      "product_category": "SLB",
+      "grade": "Mild_Steel"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 866.0,
+      "reorder_level_tonnes": 173.20000000000002,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BRH",
+      "wagons_available": 11
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.368026"
+    }
+  },
+  {
+    "_id": "INV_WH_007_PROD_CRS_002_BOXN",
+    "inventory_id": "INV_WH_007_PROD_CRS_002_BOXN",
+    "warehouse": {
+      "location_id": "WH_007",
+      "name": "SAIL Warehouse Ahmedabad",
+      "pincode": "380001",
+      "city": "Ahmedabad",
+      "state": "Gujarat"
+    },
+    "product": {
+      "product_id": "PROD_CRS_002",
+      "product_name": "Cold Rolled Sheet",
+      "product_category": "CRS",
+      "grade": "IS513_CR3"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 894.0,
+      "reorder_level_tonnes": 178.8,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOXN",
+      "wagons_available": 13
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.368049"
+    }
+  },
+  {
+    "_id": "INV_WH_007_PROD_CRS_002_BOY",
+    "inventory_id": "INV_WH_007_PROD_CRS_002_BOY",
+    "warehouse": {
+      "location_id": "WH_007",
+      "name": "SAIL Warehouse Ahmedabad",
+      "pincode": "380001",
+      "city": "Ahmedabad",
+      "state": "Gujarat"
+    },
+    "product": {
+      "product_id": "PROD_CRS_002",
+      "product_name": "Cold Rolled Sheet",
+      "product_category": "CRS",
+      "grade": "IS513_CR3"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 894.0,
+      "reorder_level_tonnes": 178.8,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 19
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.368070"
+    }
+  },
+  {
+    "_id": "INV_WH_007_PROD_HRC_002_BOXN",
+    "inventory_id": "INV_WH_007_PROD_HRC_002_BOXN",
+    "warehouse": {
+      "location_id": "WH_007",
+      "name": "SAIL Warehouse Ahmedabad",
+      "pincode": "380001",
+      "city": "Ahmedabad",
+      "state": "Gujarat"
+    },
+    "product": {
+      "product_id": "PROD_HRC_002",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E350"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1138.0,
+      "reorder_level_tonnes": 227.6,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOXN",
+      "wagons_available": 14
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.368094"
+    }
+  },
+  {
+    "_id": "INV_WH_007_PROD_HRC_002_BCN",
+    "inventory_id": "INV_WH_007_PROD_HRC_002_BCN",
+    "warehouse": {
+      "location_id": "WH_007",
+      "name": "SAIL Warehouse Ahmedabad",
+      "pincode": "380001",
+      "city": "Ahmedabad",
+      "state": "Gujarat"
+    },
+    "product": {
+      "product_id": "PROD_HRC_002",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E350"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1138.0,
+      "reorder_level_tonnes": 227.6,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BCN",
+      "wagons_available": 17
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.368119"
+    }
+  },
+  {
+    "_id": "INV_WH_007_PROD_HRC_002_BOY",
+    "inventory_id": "INV_WH_007_PROD_HRC_002_BOY",
+    "warehouse": {
+      "location_id": "WH_007",
+      "name": "SAIL Warehouse Ahmedabad",
+      "pincode": "380001",
+      "city": "Ahmedabad",
+      "state": "Gujarat"
+    },
+    "product": {
+      "product_id": "PROD_HRC_002",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E350"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1138.0,
+      "reorder_level_tonnes": 227.6,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 23
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.368152"
+    }
+  },
+  {
+    "_id": "INV_WH_007_PROD_GI_001_BOXN",
+    "inventory_id": "INV_WH_007_PROD_GI_001_BOXN",
+    "warehouse": {
+      "location_id": "WH_007",
+      "name": "SAIL Warehouse Ahmedabad",
+      "pincode": "380001",
+      "city": "Ahmedabad",
+      "state": "Gujarat"
+    },
+    "product": {
+      "product_id": "PROD_GI_001",
+      "product_name": "Galvanized Sheet",
+      "product_category": "GI",
+      "grade": "IS277_G550"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1698.0,
+      "reorder_level_tonnes": 339.6,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOXN",
+      "wagons_available": 11
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.368175"
+    }
+  },
+  {
+    "_id": "INV_WH_007_PROD_GI_001_BOY",
+    "inventory_id": "INV_WH_007_PROD_GI_001_BOY",
+    "warehouse": {
+      "location_id": "WH_007",
+      "name": "SAIL Warehouse Ahmedabad",
+      "pincode": "380001",
+      "city": "Ahmedabad",
+      "state": "Gujarat"
+    },
+    "product": {
+      "product_id": "PROD_GI_001",
+      "product_name": "Galvanized Sheet",
+      "product_category": "GI",
+      "grade": "IS277_G550"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1698.0,
+      "reorder_level_tonnes": 339.6,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 21
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.368198"
+    }
+  },
+  {
+    "_id": "INV_WH_007_PROD_HRC_001_BOXN",
+    "inventory_id": "INV_WH_007_PROD_HRC_001_BOXN",
+    "warehouse": {
+      "location_id": "WH_007",
+      "name": "SAIL Warehouse Ahmedabad",
+      "pincode": "380001",
+      "city": "Ahmedabad",
+      "state": "Gujarat"
+    },
+    "product": {
+      "product_id": "PROD_HRC_001",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E250"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 663.0,
+      "reorder_level_tonnes": 132.6,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOXN",
+      "wagons_available": 8
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.368220"
+    }
+  },
+  {
+    "_id": "INV_WH_007_PROD_HRC_001_BCN",
+    "inventory_id": "INV_WH_007_PROD_HRC_001_BCN",
+    "warehouse": {
+      "location_id": "WH_007",
+      "name": "SAIL Warehouse Ahmedabad",
+      "pincode": "380001",
+      "city": "Ahmedabad",
+      "state": "Gujarat"
+    },
+    "product": {
+      "product_id": "PROD_HRC_001",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E250"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 663.0,
+      "reorder_level_tonnes": 132.6,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BCN",
+      "wagons_available": 9
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.368243"
+    }
+  },
+  {
+    "_id": "INV_WH_007_PROD_HRC_001_BOY",
+    "inventory_id": "INV_WH_007_PROD_HRC_001_BOY",
+    "warehouse": {
+      "location_id": "WH_007",
+      "name": "SAIL Warehouse Ahmedabad",
+      "pincode": "380001",
+      "city": "Ahmedabad",
+      "state": "Gujarat"
+    },
+    "product": {
+      "product_id": "PROD_HRC_001",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E250"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 663.0,
+      "reorder_level_tonnes": 132.6,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 27
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.368266"
+    }
+  },
+  {
+    "_id": "INV_WH_008_PROD_HRP_001_BCN",
+    "inventory_id": "INV_WH_008_PROD_HRP_001_BCN",
+    "warehouse": {
+      "location_id": "WH_008",
+      "name": "SAIL Warehouse Pune",
+      "pincode": "411001",
+      "city": "Pune",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD_HRP_001",
+      "product_name": "HR Plate",
+      "product_category": "HRP",
+      "grade": "IS2062_E450"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1962.0,
+      "reorder_level_tonnes": 392.4,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BCN",
+      "wagons_available": 23
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.368289"
+    }
+  },
+  {
+    "_id": "INV_WH_008_PROD_HRP_001_BRH",
+    "inventory_id": "INV_WH_008_PROD_HRP_001_BRH",
+    "warehouse": {
+      "location_id": "WH_008",
+      "name": "SAIL Warehouse Pune",
+      "pincode": "411001",
+      "city": "Pune",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD_HRP_001",
+      "product_name": "HR Plate",
+      "product_category": "HRP",
+      "grade": "IS2062_E450"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1962.0,
+      "reorder_level_tonnes": 392.4,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BRH",
+      "wagons_available": 26
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.368311"
+    }
+  },
+  {
+    "_id": "INV_WH_008_PROD_HRP_001_BOY",
+    "inventory_id": "INV_WH_008_PROD_HRP_001_BOY",
+    "warehouse": {
+      "location_id": "WH_008",
+      "name": "SAIL Warehouse Pune",
+      "pincode": "411001",
+      "city": "Pune",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD_HRP_001",
+      "product_name": "HR Plate",
+      "product_category": "HRP",
+      "grade": "IS2062_E450"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1962.0,
+      "reorder_level_tonnes": 392.4,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 6
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.368334"
+    }
+  },
+  {
+    "_id": "INV_WH_008_PROD_HRC_002_BOXN",
+    "inventory_id": "INV_WH_008_PROD_HRC_002_BOXN",
+    "warehouse": {
+      "location_id": "WH_008",
+      "name": "SAIL Warehouse Pune",
+      "pincode": "411001",
+      "city": "Pune",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD_HRC_002",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E350"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 781.0,
+      "reorder_level_tonnes": 156.20000000000002,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOXN",
+      "wagons_available": 17
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.368359"
+    }
+  },
+  {
+    "_id": "INV_WH_008_PROD_HRC_002_BCN",
+    "inventory_id": "INV_WH_008_PROD_HRC_002_BCN",
+    "warehouse": {
+      "location_id": "WH_008",
+      "name": "SAIL Warehouse Pune",
+      "pincode": "411001",
+      "city": "Pune",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD_HRC_002",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E350"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 781.0,
+      "reorder_level_tonnes": 156.20000000000002,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BCN",
+      "wagons_available": 29
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.368382"
+    }
+  },
+  {
+    "_id": "INV_WH_008_PROD_HRC_002_BOY",
+    "inventory_id": "INV_WH_008_PROD_HRC_002_BOY",
+    "warehouse": {
+      "location_id": "WH_008",
+      "name": "SAIL Warehouse Pune",
+      "pincode": "411001",
+      "city": "Pune",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD_HRC_002",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E350"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 781.0,
+      "reorder_level_tonnes": 156.20000000000002,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 25
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.368406"
+    }
+  },
+  {
+    "_id": "INV_WH_008_PROD_HRC_001_BOXN",
+    "inventory_id": "INV_WH_008_PROD_HRC_001_BOXN",
+    "warehouse": {
+      "location_id": "WH_008",
+      "name": "SAIL Warehouse Pune",
+      "pincode": "411001",
+      "city": "Pune",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD_HRC_001",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E250"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 745.0,
+      "reorder_level_tonnes": 149.0,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOXN",
+      "wagons_available": 16
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.368429"
+    }
+  },
+  {
+    "_id": "INV_WH_008_PROD_HRC_001_BCN",
+    "inventory_id": "INV_WH_008_PROD_HRC_001_BCN",
+    "warehouse": {
+      "location_id": "WH_008",
+      "name": "SAIL Warehouse Pune",
+      "pincode": "411001",
+      "city": "Pune",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD_HRC_001",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E250"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 745.0,
+      "reorder_level_tonnes": 149.0,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BCN",
+      "wagons_available": 16
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.368452"
+    }
+  },
+  {
+    "_id": "INV_WH_008_PROD_HRC_001_BOY",
+    "inventory_id": "INV_WH_008_PROD_HRC_001_BOY",
+    "warehouse": {
+      "location_id": "WH_008",
+      "name": "SAIL Warehouse Pune",
+      "pincode": "411001",
+      "city": "Pune",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD_HRC_001",
+      "product_name": "Hot Rolled Coil",
+      "product_category": "HRC",
+      "grade": "IS2062_E250"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 745.0,
+      "reorder_level_tonnes": 149.0,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 24
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.368475"
+    }
+  },
+  {
+    "_id": "INV_WH_008_PROD_CRS_002_BOXN",
+    "inventory_id": "INV_WH_008_PROD_CRS_002_BOXN",
+    "warehouse": {
+      "location_id": "WH_008",
+      "name": "SAIL Warehouse Pune",
+      "pincode": "411001",
+      "city": "Pune",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD_CRS_002",
+      "product_name": "Cold Rolled Sheet",
+      "product_category": "CRS",
+      "grade": "IS513_CR3"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1921.0,
+      "reorder_level_tonnes": 384.2000000000001,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOXN",
+      "wagons_available": 15
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.368497"
+    }
+  },
+  {
+    "_id": "INV_WH_008_PROD_CRS_002_BOY",
+    "inventory_id": "INV_WH_008_PROD_CRS_002_BOY",
+    "warehouse": {
+      "location_id": "WH_008",
+      "name": "SAIL Warehouse Pune",
+      "pincode": "411001",
+      "city": "Pune",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD_CRS_002",
+      "product_name": "Cold Rolled Sheet",
+      "product_category": "CRS",
+      "grade": "IS513_CR3"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1921.0,
+      "reorder_level_tonnes": 384.2000000000001,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOY",
+      "wagons_available": 27
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.368518"
+    }
+  },
+  {
+    "_id": "INV_WH_008_PROD_SLB_001_BOST",
+    "inventory_id": "INV_WH_008_PROD_SLB_001_BOST",
+    "warehouse": {
+      "location_id": "WH_008",
+      "name": "SAIL Warehouse Pune",
+      "pincode": "411001",
+      "city": "Pune",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD_SLB_001",
+      "product_name": "Steel Slab",
+      "product_category": "SLB",
+      "grade": "Mild_Steel"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1471.0,
+      "reorder_level_tonnes": 294.2,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BOST",
+      "wagons_available": 29
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.368539"
+    }
+  },
+  {
+    "_id": "INV_WH_008_PROD_SLB_001_BRH",
+    "inventory_id": "INV_WH_008_PROD_SLB_001_BRH",
+    "warehouse": {
+      "location_id": "WH_008",
+      "name": "SAIL Warehouse Pune",
+      "pincode": "411001",
+      "city": "Pune",
+      "state": "Maharashtra"
+    },
+    "product": {
+      "product_id": "PROD_SLB_001",
+      "product_name": "Steel Slab",
+      "product_category": "SLB",
+      "grade": "Mild_Steel"
+    },
+    "inventory": {
+      "available_quantity_tonnes": 1471.0,
+      "reorder_level_tonnes": 294.2,
+      "stock_status": "Available"
+    },
+    "wagon_availability": {
+      "wagon_type": "BRH",
+      "wagons_available": 11
+    },
+    "metadata": {
+      "last_updated": "2025-11-09 23:28:27",
+      "created_at": "2025-11-09T23:28:34.368561"
+    }
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "customer_location_id":"CUST_LOC_0001",
+    "customer_id":"CUST_0001",
+    "location_name":"Customer Location Mumbai",
+    "city":"Mumbai",
+    "state":"Maharashtra",
+    "pincode":"400008"
+  },
+  {
+    "customer_location_id":"CUST_LOC_0002",
+    "customer_id":"CUST_0002",
+    "location_name":"Customer Location Delhi",
+    "city":"Delhi",
+    "state":"Delhi",
+    "pincode":"110020"
+  },
+  {
+    "customer_location_id":"CUST_LOC_0003",
+    "customer_id":"CUST_0003",
+    "location_name":"Customer Location Chennai",
+    "city":"Chennai",
+    "state":"Tamil Nadu",
+    "pincode":"600013"
+  },
+  {
+    "customer_location_id":"CUST_LOC_0004",
+    "customer_id":"CUST_0004",
+    "location_name":"Customer Location Kolkata",
+    "city":"Kolkata",
+    "state":"West Bengal",
+    "pincode":"700043"
+  },
+  {
+    "customer_location_id":"CUST_LOC_0005",
+    "customer_id":"CUST_0005",
+    "location_name":"Customer Location Bangalore",
+    "city":"Bangalore",
+    "state":"Karnataka",
+    "pincode":"560100"
+  },
+  {
+    "customer_location_id":"CUST_LOC_0006",
+    "customer_id":"CUST_0006",
+    "location_name":"Customer Location Hyderabad",
+    "city":"Hyderabad",
+    "state":"Telangana",
+    "pincode":"500032"
+  },
+  {
+    "customer_location_id":"CUST_LOC_0007",
+    "customer_id":"CUST_0007",
+    "location_name":"Customer Location Ahmedabad",
+    "city":"Ahmedabad",
+    "state":"Gujarat",
+    "pincode":"380009"
+  },
+  {
+    "customer_location_id":"CUST_LOC_0008",
+    "customer_id":"CUST_0008",
+    "location_name":"Customer Location Pune",
+    "city":"Pune",
+    "state":"Maharashtra",
+    "pincode":"411001"
+  },
+  {
+    "customer_location_id":"CUST_LOC_0009",
+    "customer_id":"CUST_0009",
+    "location_name":"Customer Location Jaipur",
+    "city":"Jaipur",
+    "state":"Rajasthan",
+    "pincode":"302001"
+  },
+  {
+    "customer_location_id":"CUST_LOC_0010",
+    "customer_id":"CUST_0010",
+    "location_name":"Customer Location Ludhiana",
+    "city":"Ludhiana",
+    "state":"Punjab",
+    "pincode":"141001"
+  },
+  {
+    "customer_location_id":"CUST_LOC_0011",
+    "customer_id":"CUST_0011",
+    "location_name":"Customer Location Surat",
+    "city":"Surat",
+    "state":"Gujarat",
+    "pincode":"395001"
+  },
+  {
+    "customer_location_id":"CUST_LOC_0012",
+    "customer_id":"CUST_0012",
+    "location_name":"Customer Location Kanpur",
+    "city":"Kanpur",
+    "state":"Uttar Pradesh",
+    "pincode":"208001"
+  },
+  {
+    "customer_location_id":"CUST_LOC_0013",
+    "customer_id":"CUST_0013",
+    "location_name":"Customer Location Nagpur",
+    "city":"Nagpur",
+    "state":"Maharashtra",
+    "pincode":"440001"
+  },
+  {
+    "customer_location_id":"CUST_LOC_0014",
+    "customer_id":"CUST_0014",
+    "location_name":"Customer Location Indore",
+    "city":"Indore",
+    "state":"Madhya Pradesh",
+    "pincode":"452001"
+  },
+  {
+    "customer_location_id":"CUST_LOC_0015",
+    "customer_id":"CUST_0015",
+    "location_name":"Customer Location Coimbatore",
+    "city":"Coimbatore",
+    "state":"Tamil Nadu",
+    "pincode":"641001"
+  },
+  {
+    "customer_location_id":"CUST_LOC_0016",
+    "customer_id":"CUST_0016",
+    "location_name":"Customer Location Vadodara",
+    "city":"Vadodara",
+    "state":"Gujarat",
+    "pincode":"390001"
+  },
+  {
+    "customer_location_id":"CUST_LOC_0017",
+    "customer_id":"CUST_0017",
+    "location_name":"Customer Location Visakhapatnam",
+    "city":"Visakhapatnam",
+    "state":"Andhra Pradesh",
+    "pincode":"530001"
+  },
+  {
+    "customer_location_id":"CUST_LOC_0018",
+    "customer_id":"CUST_0018",
+    "location_name":"Customer Location Bhopal",
+    "city":"Bhopal",
+    "state":"Madhya Pradesh",
+    "pincode":"462001"
+  },
+  {
+    "customer_location_id":"CUST_LOC_0019",
+    "customer_id":"CUST_0019",
+    "location_name":"Customer Location Patna",
+    "city":"Patna",
+    "state":"Bihar",
+    "pincode":"800001"
+  },
+  {
+    "customer_location_id":"CUST_LOC_0020",
+    "customer_id":"CUST_0020",
+    "location_name":"Customer Location Chandigarh",
+    "city":"Chandigarh",
+    "state":"Chandigarh",
+    "pincode":"160001"
+  }
+]

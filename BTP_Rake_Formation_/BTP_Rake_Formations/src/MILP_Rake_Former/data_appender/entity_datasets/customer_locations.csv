@@ -1,0 +1,21 @@
+customer_location_id,customer_id,location_name,city,state,pincode
+CUST_LOC_0001,CUST_0001,Customer Location Mumbai,Mumbai,Maharashtra,400008
+CUST_LOC_0002,CUST_0002,Customer Location Delhi,Delhi,Delhi,110020
+CUST_LOC_0003,CUST_0003,Customer Location Chennai,Chennai,Tamil Nadu,600013
+CUST_LOC_0004,CUST_0004,Customer Location Kolkata,Kolkata,West Bengal,700043
+CUST_LOC_0005,CUST_0005,Customer Location Bangalore,Bangalore,Karnataka,560100
+CUST_LOC_0006,CUST_0006,Customer Location Hyderabad,Hyderabad,Telangana,500032
+CUST_LOC_0007,CUST_0007,Customer Location Ahmedabad,Ahmedabad,Gujarat,380009
+CUST_LOC_0008,CUST_0008,Customer Location Pune,Pune,Maharashtra,411001
+CUST_LOC_0009,CUST_0009,Customer Location Jaipur,Jaipur,Rajasthan,302001
+CUST_LOC_0010,CUST_0010,Customer Location Ludhiana,Ludhiana,Punjab,141001
+CUST_LOC_0011,CUST_0011,Customer Location Surat,Surat,Gujarat,395001
+CUST_LOC_0012,CUST_0012,Customer Location Kanpur,Kanpur,Uttar Pradesh,208001
+CUST_LOC_0013,CUST_0013,Customer Location Nagpur,Nagpur,Maharashtra,440001
+CUST_LOC_0014,CUST_0014,Customer Location Indore,Indore,Madhya Pradesh,452001
+CUST_LOC_0015,CUST_0015,Customer Location Coimbatore,Coimbatore,Tamil Nadu,641001
+CUST_LOC_0016,CUST_0016,Customer Location Vadodara,Vadodara,Gujarat,390001
+CUST_LOC_0017,CUST_0017,Customer Location Visakhapatnam,Visakhapatnam,Andhra Pradesh,530001
+CUST_LOC_0018,CUST_0018,Customer Location Bhopal,Bhopal,Madhya Pradesh,462001
+CUST_LOC_0019,CUST_0019,Customer Location Patna,Patna,Bihar,800001
+CUST_LOC_0020,CUST_0020,Customer Location Chandigarh,Chandigarh,Chandigarh,160001

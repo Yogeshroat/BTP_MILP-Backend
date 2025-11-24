@@ -1,0 +1,21 @@
+customer_id,customer_location_id,customer_name,city,state,pincode,priority_weight
+CUST_0001,CUST_LOC_0001,Customer Mumbai,Mumbai,Maharashtra,400008,2
+CUST_0002,CUST_LOC_0002,Customer Delhi,Delhi,Delhi,110020,4
+CUST_0003,CUST_LOC_0003,Customer Chennai,Chennai,Tamil Nadu,600013,3
+CUST_0004,CUST_LOC_0004,Customer Kolkata,Kolkata,West Bengal,700043,4
+CUST_0005,CUST_LOC_0005,Customer Bangalore,Bangalore,Karnataka,560100,3
+CUST_0006,CUST_LOC_0006,Customer Hyderabad,Hyderabad,Telangana,500032,3
+CUST_0007,CUST_LOC_0007,Customer Ahmedabad,Ahmedabad,Gujarat,380009,3
+CUST_0008,CUST_LOC_0008,Customer Pune,Pune,Maharashtra,411001,3
+CUST_0009,CUST_LOC_0009,Customer Jaipur,Jaipur,Rajasthan,302001,3
+CUST_0010,CUST_LOC_0010,Customer Ludhiana,Ludhiana,Punjab,141001,2
+CUST_0011,CUST_LOC_0011,Customer Surat,Surat,Gujarat,395001,3
+CUST_0012,CUST_LOC_0012,Customer Kanpur,Kanpur,Uttar Pradesh,208001,4
+CUST_0013,CUST_LOC_0013,Customer Nagpur,Nagpur,Maharashtra,440001,2
+CUST_0014,CUST_LOC_0014,Customer Indore,Indore,Madhya Pradesh,452001,3
+CUST_0015,CUST_LOC_0015,Customer Coimbatore,Coimbatore,Tamil Nadu,641001,3
+CUST_0016,CUST_LOC_0016,Customer Vadodara,Vadodara,Gujarat,390001,3
+CUST_0017,CUST_LOC_0017,Customer Visakhapatnam,Visakhapatnam,Andhra Pradesh,530001,1
+CUST_0018,CUST_LOC_0018,Customer Bhopal,Bhopal,Madhya Pradesh,462001,3
+CUST_0019,CUST_LOC_0019,Customer Patna,Patna,Bihar,800001,3
+CUST_0020,CUST_LOC_0020,Customer Chandigarh,Chandigarh,Chandigarh,160001,3

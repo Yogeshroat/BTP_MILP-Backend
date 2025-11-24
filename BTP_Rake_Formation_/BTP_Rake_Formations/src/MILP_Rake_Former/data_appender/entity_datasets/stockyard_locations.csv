@@ -1,0 +1,9 @@
+cmo_stockyard_location_id,cmo_stockyard_id,location_name,city,state,pincode
+CMO_LOC_001,CMO_SY_001,Mumbai Location,Mumbai,Maharashtra,400001
+CMO_LOC_002,CMO_SY_002,Delhi Location,Delhi,Delhi,110001
+CMO_LOC_003,CMO_SY_003,Chennai Location,Chennai,Tamil Nadu,600001
+CMO_LOC_004,CMO_SY_004,Kolkata Location,Kolkata,West Bengal,700001
+CMO_LOC_005,CMO_SY_005,Bangalore Location,Bangalore,Karnataka,560001
+CMO_LOC_006,CMO_SY_006,Hyderabad Location,Hyderabad,Telangana,500001
+CMO_LOC_007,CMO_SY_007,Ahmedabad Location,Ahmedabad,Gujarat,380001
+CMO_LOC_008,CMO_SY_008,Pune Location,Pune,Maharashtra,411001
