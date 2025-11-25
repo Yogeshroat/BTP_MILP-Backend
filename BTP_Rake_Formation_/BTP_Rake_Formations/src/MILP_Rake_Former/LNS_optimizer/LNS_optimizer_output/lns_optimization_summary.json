@@ -1,0 +1,10 @@
+{
+  "initial_cost_milp_warm_start": 10870.0,
+  "final_cost_lns_optimized": 10870.0,
+  "total_initial_orders": 52,
+  "total_orders_dispatched_today": 7,
+  "total_rakes_formed": 5,
+  "total_quantity_dispatched_tonnes": 10870,
+  "total_orders_delayed": 0,
+  "dispatch_fulfillment_rate": 0.1346153846153846
+}
