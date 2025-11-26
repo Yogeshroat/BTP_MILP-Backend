@@ -13,20 +13,17 @@ DELAY_MARKER = 'DEFERRED'
 UNASSIGNED_MARKER = 'UNASSIGNED'
 UNASSIGNED_PENALTY_LNS = 1000000 
 
-# Helper function to solve the TypeError & NumPy 2.0 compatibility
+# Helper function to solve the TypeError: Object of type int64 is not JSON serializable
 def _convert_numeric_to_native(obj):
     """Recursively converts NumPy/Pandas numeric types to native Python types."""
     if isinstance(obj, dict):
         return {k: _convert_numeric_to_native(v) for k, v in obj.items()}
     elif isinstance(obj, list):
         return [_convert_numeric_to_native(elem) for elem in obj]
-    # FIX: Use np.integer and np.floating to catch all numpy types safely in NumPy 2.0+
-    elif isinstance(obj, np.integer):
+    elif isinstance(obj, (np.int_, np.intc, np.intp, np.int8, np.int16, np.int32, np.int64)):
         return int(obj)
-    elif isinstance(obj, np.floating):
+    elif isinstance(obj, (np.float64, np.float16, np.float32)): # Using np.float64 explicit check
         return float(obj)
-    elif isinstance(obj, (np.bool_, bool)):
-        return bool(obj)
     return obj
 
 # Wagon Type Specifications (Must be consistent with MILP)
@@ -45,13 +42,13 @@ class LNSRakeOptimizer:
         self.milp_output_path = milp_output_path
         self.output_dir = output_dir
         os.makedirs(self.output_dir, exist_ok=True)
-        print(f"Output directory set to: {self.output_dir}")
+        print(f"Data Directory: {self.data_dir}")
+        print(f"Output Directory: {self.output_dir}")
         
-        # NOTE: DESTINATION_ID maps to customer_location_id
         self.field_map = {
             'ORDER_ID': 'order_item_id',
             'RAKE_ID': 'rake_id',
-            'DESTINATION_ID': 'customer_location_id', # Target internal column name
+            'DESTINATION_ID': 'customer_location_id', # Internal target name
             'PRODUCT_TYPE': 'product_id',
             'ORDER_QUANTITY': 'order_quantity',
             'UNIT_COST': 'UNIT_COST' 
@@ -67,6 +64,7 @@ class LNSRakeOptimizer:
         # Mappings
         self.cust_id_to_loc_map = {} 
         self.loc_id_to_name_map = {} 
+        self.wagon_inventory = {} # Map: (stockyard_id, wagon_type) -> count
         
         # Solution tracking
         self.current_solution = None 
@@ -75,7 +73,6 @@ class LNSRakeOptimizer:
         self.delayed_orders = set() 
         self.total_initial_orders = 0
 
-
     # ----------------------------------------------------------------------
     # 1. DATA LOADING AND INITIALIZATION
     # ----------------------------------------------------------------------
@@ -83,29 +80,19 @@ class LNSRakeOptimizer:
     def _load_data_file(self, file_name: str) -> List[Dict]:
         """Helper to load JSON/CSV data, handling relative paths."""
         file_path = os.path.join(self.data_dir, file_name)
-        
         try:
-            print(f"  Attempting to load: {file_name}")
-            
+            if not os.path.exists(file_path):
+                return []
+
+            print(f"  Loading: {os.path.basename(file_path)}")
             if file_name.endswith('.csv'):
                 return pd.read_csv(file_path).to_dict('records')
-            
-            with open(file_path, 'r', encoding='utf-8') as f:
-                return json.load(f)
-                
-        except FileNotFoundError:
-            current_file_dir = os.path.dirname(os.path.abspath(__file__))
-            fallback_path = os.path.join(current_file_dir, '..', 'data_appender', 'entity_datasets', file_name)
-            if os.path.exists(fallback_path):
-                 print(f"  Loading {file_name} from fallback path.")
-                 if file_name.endswith('.csv'):
-                      return pd.read_csv(fallback_path).to_dict('records')
-                 with open(fallback_path, 'r', encoding='utf-8') as f:
-                     return json.load(f)
-
-            raise FileNotFoundError(f"Required input file not found: {file_name}")
+            else:
+                with open(file_path, 'r', encoding='utf-8') as f:
+                    return json.load(f)
         except Exception as e:
-            raise Exception(f"Error reading {file_name}: {str(e)}")
+            print(f"  Error reading {file_name}: {str(e)}")
+            return []
 
     def _load_milp_solution(self) -> pd.DataFrame:
         """Loads MILP output and converts it into the warm start/demand pool."""
@@ -114,10 +101,9 @@ class LNSRakeOptimizer:
         
         df_milp['order_item_id'] = df_milp['customer_id'].astype(str) + '_' + df_milp['product_id'].astype(str)
         
-        # Rename source and destination IDs to internal map names
+        # Rename source ID (stockyard) to internal map name
         df_milp = df_milp.rename(columns={
-            'cmo_stockyard_location_id': 'assigned_rake', 
-            'customer_location_id': self.field_map['DESTINATION_ID'] 
+            'cmo_stockyard_location_id': 'assigned_rake'
         }, errors='ignore')
         
         current_solution = df_milp.copy()
@@ -164,6 +150,12 @@ class LNSRakeOptimizer:
             self.df_rakes = pd.DataFrame(self._load_data_file('stockyard_rakes.csv'))
             self.df_wagons = pd.DataFrame(self._load_data_file('stockyard_wagons.csv'))
             
+            # --- 0. Build Wagon Inventory ---
+            if not self.df_wagons.empty:
+                available_wagons = self.df_wagons[self.df_wagons['wagon_status'] == 'Available']
+                self.wagon_inventory = available_wagons.groupby(['cmo_stockyard_location_id', 'wagon_type']).size().to_dict()
+                print(f"  Wagon Inventory Built: {len(self.wagon_inventory)} stockyard-type pairs tracked.")
+
             # --- 1. Load Customer ID Map ---
             customers_data = self._load_data_file('customers.csv')
             if customers_data:
@@ -186,8 +178,6 @@ class LNSRakeOptimizer:
                     lid = loc.get('cmo_stockyard_location_id')
                     name = loc.get('location_name') or loc.get('bokaro_plant_name', 'Unknown')
                     if lid: self.loc_id_to_name_map[lid] = name
-            
-            print(f"  Loaded Location Names: {len(self.loc_id_to_name_map)} entries.")
 
             # --- 3. Compatibility ---
             compatibility_raw = self._load_data_file('product_wagon_compatibility.json')
@@ -208,17 +198,22 @@ class LNSRakeOptimizer:
             
             # Convert critical columns to numeric types
             qty_col_milp = 'quantity_tonnes' if 'quantity_tonnes' in self.df_orders.columns else 'weight_tonnes'
-
             self.df_orders['order_quantity'] = pd.to_numeric(self.df_orders.get(qty_col_milp, 0), errors='coerce').fillna(0).astype(int)
             self.df_orders['UNIT_COST'] = pd.to_numeric(self.df_orders.get('UNIT_COST', 1.0), errors='coerce').fillna(1.0)
             self.df_orders['priority_weight'] = pd.to_numeric(self.df_orders.get('priority_weight', 3), errors='coerce').fillna(3)
+            
+            # --- FIX: IMMEDIATE MAPPING OF CUSTOMER LOCATION ID ---
+            dest_col = self.field_map['DESTINATION_ID']
+            if dest_col not in self.df_orders.columns:
+                print(f"  Mapping {dest_col} from customer_id immediately...")
+                self.df_orders[dest_col] = self.df_orders['customer_id'].map(self.cust_id_to_loc_map).fillna('UNKNOWN_LOC')
             
             self.current_solution = self.df_orders.copy()
             
             self.best_solution = self.current_solution.copy()
             self.best_cost = self._calculate_cost(self.best_solution)
 
-            print(f"--- Data Load Complete. Total Orders: {self.total_initial_orders}. Initial Cost: {self.best_cost:.2f} ---")
+            print(f"--- Data Load Complete. Orders: {self.total_initial_orders}. Initial Cost: {self.best_cost:.2f} ---")
 
         except Exception as e:
             print(f"FATAL ERROR during data loading: {e}")
@@ -226,17 +221,14 @@ class LNSRakeOptimizer:
             raise
 
     def _calculate_efficiency(self, solution: pd.DataFrame) -> float:
-        """Calculates the order fulfillment rate (Efficiency Percentage)."""
         assigned_orders = solution[~solution['assigned_rake'].isin([DELAY_MARKER, UNASSIGNED_MARKER])]
         return len(assigned_orders) / self.total_initial_orders * 100 if self.total_initial_orders > 0 else 0.0
-
 
     # ----------------------------------------------------------------------
     # 2. LNS ALGORITHM IMPLEMENTATION
     # ----------------------------------------------------------------------
 
     def optimize(self, max_iterations: int = 10, destroy_fraction: float = 0.25):
-        """Run the LNS optimization."""
         print("\n--- Starting LNS Optimization Loop ---")
         
         unassigned_at_start = self.current_solution[self.current_solution['assigned_rake'] == UNASSIGNED_MARKER]['order_item_id'].tolist()
@@ -250,46 +242,40 @@ class LNSRakeOptimizer:
         for i in range(max_iterations):
             print(f"\n--- Iteration {i+1}/{max_iterations} ---")
             
-            # --- Destroy Phase ---
-            print("  [DESTROY] Starting destruction...")
-            unassigned_orders_current, solution_after_destroy = self._destroy_phase(destroy_fraction)
+            # Destroy
+            unassigned_current, solution_after_destroy = self._destroy_phase(destroy_fraction)
+            orders_to_repair = unassigned_current.union(self.delayed_orders)
             
-            orders_to_repair = unassigned_orders_current.union(self.delayed_orders)
-            print(f"  [DESTROY] Total orders to repair/reconsider: {len(orders_to_repair)}")
-            
-            if not orders_to_repair and not unassigned_orders_current:
-                print("  No orders destroyed or delayed. Stopping early.")
+            if not orders_to_repair and not unassigned_current:
+                print("  No orders to process. Stopping early.")
                 break
             
-            # --- Repair Phase ---
-            print("  [REPAIR] Starting CP-SAT repair...")
+            # Repair
             new_solution, delayed_in_repair = self._repair_phase(orders_to_repair, solution_after_destroy)
-            
             self.delayed_orders = delayed_in_repair
             
-            # --- Acceptance Criterion ---
+            # Accept
             current_cost = self._calculate_cost(new_solution)
             current_efficiency = self._calculate_efficiency(new_solution)
             
-            print(f"  [REPAIR] Cost after repair: {current_cost:.2f} | Efficiency: {current_efficiency:.2f}%")
+            print(f"  [REPAIR] Cost: {current_cost:.2f} | Efficiency: {current_efficiency:.2f}%")
             
             if current_cost < self.best_cost:
-                print(f"  [ACCEPT] New BEST solution found! Cost improved from {self.best_cost:.2f} to {current_cost:.2f}")
+                print(f"  [ACCEPT] New BEST solution found!")
                 self.best_solution = new_solution.copy()
                 self.best_cost = current_cost
                 self.current_solution = new_solution.copy()
             else:
-                print("  [ACCEPT] New solution rejected. Cost did not improve. Reverting.")
+                print("  [ACCEPT] Reverting to previous solution.")
                 self.current_solution = self.best_solution.copy() 
 
-        # Final output generation
+        # Output
         self._generate_output_files()
         self._generate_rake_summary_manifest()
         
         return self.best_solution
 
     def _calculate_cost(self, solution: pd.DataFrame) -> float:
-        """Calculate the total cost for a given solution."""
         order_id_col = self.field_map.get('ORDER_ID')
         cost_col = 'UNIT_COST' 
         qty_col = self.field_map.get('ORDER_QUANTITY')
@@ -302,32 +288,24 @@ class LNSRakeOptimizer:
         )
         
         assigned_solution = temp_df[~temp_df['assigned_rake'].isin([DELAY_MARKER, UNASSIGNED_MARKER])].copy()
-        assigned_solution['total_cost_calc'] = assigned_solution[qty_col] * assigned_solution[cost_col + '_base']
-        total_cost = assigned_solution['total_cost_calc'].sum()
+        total_cost = (assigned_solution[qty_col] * assigned_solution[cost_col + '_base']).sum()
         
         delayed_orders = temp_df[temp_df['assigned_rake'] == DELAY_MARKER]
-        
-        delayed_penalty = (
-            delayed_orders[qty_col] * UNASSIGNED_PENALTY_LNS * (6 - delayed_orders['priority_weight'])
-        ).sum()
+        delayed_penalty = (delayed_orders[qty_col] * UNASSIGNED_PENALTY_LNS * (6 - delayed_orders['priority_weight'])).sum()
         
         return total_cost + delayed_penalty
 
     def _destroy_phase(self, fraction: float = 0.25) -> Tuple[Set[str], pd.DataFrame]:
-        """Destroy phase: Randomly unassign a subset of orders."""
         order_id_col = self.field_map.get('ORDER_ID')
-        
         assigned_orders_df = self.current_solution[
             ~self.current_solution['assigned_rake'].isin([UNASSIGNED_MARKER, DELAY_MARKER])
         ]
-        assigned_orders_list = assigned_orders_df[order_id_col].tolist()
         
-        if not assigned_orders_list:
+        if assigned_orders_df.empty:
             return set(), self.current_solution.copy()
             
-        num_to_unassign = max(1, int(len(assigned_orders_list) * fraction))
-        
-        unassign_orders_ids = set(random.sample(assigned_orders_list, num_to_unassign))
+        num_to_unassign = max(1, int(len(assigned_orders_df) * fraction))
+        unassign_orders_ids = set(random.sample(assigned_orders_df[order_id_col].tolist(), num_to_unassign))
         
         solution_after_destroy = self.current_solution.copy()
         solution_after_destroy.loc[
@@ -338,7 +316,6 @@ class LNSRakeOptimizer:
         return unassign_orders_ids, solution_after_destroy
 
     def _repair_phase(self, unassigned_orders: Set[str], current_solution_base: pd.DataFrame) -> Tuple[pd.DataFrame, Set[str]]:
-        """Repair phase: Reassign unassigned/delayed orders using CP-SAT."""
         order_id_col = self.field_map.get('ORDER_ID')
         product_col = self.field_map.get('PRODUCT_TYPE')
         qty_col = self.field_map.get('ORDER_QUANTITY')
@@ -347,115 +324,108 @@ class LNSRakeOptimizer:
         if orders_to_assign.empty:
             return current_solution_base.copy(), set()
         
-        available_rakes_id = self.df_rakes['rake_id'].unique().tolist()
-        
+        # Potential Stockyards
+        available_stockyards = self.df_rakes['cmo_stockyard_location_id'].unique().tolist() if not self.df_rakes.empty else []
+        if not available_stockyards and not self.df_wagons.empty:
+             available_stockyards = self.df_wagons['cmo_stockyard_location_id'].unique().tolist()
+
         model = cp_model.CpModel()
         x = {} 
-        rake_capacities = self.df_rakes.set_index('rake_id')['rake_capacity_wagons'].to_dict()
         
-        # Create decision variables
+        # Create Vars
         for _, order in orders_to_assign.iterrows():
             order_id = order[order_id_col]
             product_type = order[product_col]
-            compatible_sy_ids = self.compatibility.get(product_type, [])
-            for rake_id in available_rakes_id:
-                if rake_id in compatible_sy_ids:
-                    x[(order_id, rake_id)] = model.NewBoolVar(f'x_{order_id}_{rake_id}')
+            compatible_wagon_types = self.compatibility.get(product_type, [])
+            
+            for sy_id in available_stockyards:
+                # Check Wagon Inventory
+                has_wagons = False
+                for wtype in compatible_wagon_types:
+                    if self.wagon_inventory.get((sy_id, wtype), 0) > 0:
+                        has_wagons = True
+                        break
+                
+                if has_wagons:
+                    x[(order_id, sy_id)] = model.NewBoolVar(f'x_{order_id}_{sy_id}')
         
-        # 1. Calculate current rake loads
-        rake_loads = current_solution_base[
-            ~current_solution_base['assigned_rake'].isin([UNASSIGNED_MARKER, DELAY_MARKER])
-        ].groupby('assigned_rake')[qty_col].sum()
-        
-        # 2. Assignment Constraint & Objective
+        # 1. Assignment Constraint
         assignment_cost_terms = []
         unassigned_indicators = {}
         
         for _, order in orders_to_assign.iterrows():
             order_id = order[order_id_col]
             order_qty = order[qty_col]
-            order_cost = order.get('UNIT_COST', 1.0)
             priority_weight = order.get('priority_weight', 3) 
             
-            compatible_assignments = [
-                x[(order_id, rake_id)] 
-                for rake_id in available_rakes_id
-                if (order_id, rake_id) in x
-            ]
-            
+            valid_vars = [x[(order_id, s)] for s in available_stockyards if (order_id, s) in x]
             is_assigned = model.NewBoolVar(f'is_assigned_{order_id}')
-            if compatible_assignments:
-                model.Add(sum(compatible_assignments) == is_assigned) 
+            
+            if valid_vars:
+                model.Add(sum(valid_vars) == is_assigned)
             else:
-                model.Add(is_assigned == 0) 
+                model.Add(is_assigned == 0)
                 
             unassigned_indicators[order_id] = is_assigned.Not()
             
-            for rake_id in available_rakes_id:
-                if (order_id, rake_id) in x:
-                    cost = int(order_qty * order_cost)
-                    assignment_cost_terms.append(x[(order_id, rake_id)] * cost)
+            for s in available_stockyards:
+                if (order_id, s) in x:
+                    assignment_cost_terms.append(x[(order_id, s)] * 1)
             
-            unassigned_penalty_term = unassigned_indicators[order_id] * int(order_qty * UNASSIGNED_PENALTY_LNS * (6 - priority_weight))
-            assignment_cost_terms.append(unassigned_penalty_term)
+            penalty_val = int(order_qty * UNASSIGNED_PENALTY_LNS * (6 - priority_weight))
+            assignment_cost_terms.append(unassigned_indicators[order_id] * penalty_val)
 
-        # 3. Rake Capacity Constraints
-        for rake_id, capacity in rake_capacities.items():
-            current_load = int(rake_loads.get(rake_id, 0))
+        # 2. Capacity
+        current_load = current_solution_base[
+            ~current_solution_base['assigned_rake'].isin([UNASSIGNED_MARKER, DELAY_MARKER])
+        ].groupby('assigned_rake')[qty_col].sum()
+
+        for sy_id in available_stockyards:
+            total_capacity_tons = 0
+            for (inv_sy, wtype), count in self.wagon_inventory.items():
+                if inv_sy == sy_id:
+                    cap = WAGON_TYPE_CAPACITIES.get(wtype, 60)
+                    total_capacity_tons += count * cap
             
-            assigned_quantities_sum = []
+            curr = int(current_load.get(sy_id, 0))
+            new_assigned_qty = []
             for _, order in orders_to_assign.iterrows():
                 order_id = order[order_id_col]
-                if (order_id, rake_id) in x:
-                    order_qty = int(order[qty_col])
-                    assigned_quantities_sum.append(x[(order_id, rake_id)] * order_qty)
+                if (order_id, sy_id) in x:
+                    new_assigned_qty.append(x[(order_id, sy_id)] * int(order[qty_col]))
             
-            if assigned_quantities_sum:
-                model.Add(current_load + sum(assigned_quantities_sum) <= capacity)
+            if new_assigned_qty:
+                model.Add(curr + sum(new_assigned_qty) <= int(total_capacity_tons))
 
-        # 4. Minimize total cost
         model.Minimize(sum(assignment_cost_terms))
 
-        # --- Solve ---
         solver = cp_model.CpSolver()
-        solver.parameters.max_time_in_seconds = 10.0
+        solver.parameters.max_time_in_seconds = 5.0
         status = solver.Solve(model)
         
-        print(f"    [CP-SAT] Solver status: {solver.StatusName(status)}")
-        
         new_assignment = current_solution_base.copy()
-        newly_delayed_orders = set()
+        newly_delayed = set()
 
         if status in [cp_model.OPTIMAL, cp_model.FEASIBLE]:
             for _, order in orders_to_assign.iterrows():
                 order_id = order[order_id_col]
                 assigned = False
-                
-                for rake_id in available_rakes_id:
-                    if (order_id, rake_id) in x and solver.BooleanValue(x[(order_id, rake_id)]):
-                        new_assignment.loc[
-                            new_assignment[order_id_col] == order_id, 
-                            'assigned_rake'
-                        ] = rake_id
+                for sy_id in available_stockyards:
+                    if (order_id, sy_id) in x and solver.BooleanValue(x[(order_id, sy_id)]):
+                        new_assignment.loc[new_assignment[order_id_col] == order_id, 'assigned_rake'] = sy_id
                         assigned = True
                         break
-                
                 if not assigned:
-                    new_assignment.loc[
-                        new_assignment[order_id_col] == order_id, 
-                        'assigned_rake'
-                    ] = DELAY_MARKER
-                    newly_delayed_orders.add(order_id)
+                    new_assignment.loc[new_assignment[order_id_col] == order_id, 'assigned_rake'] = DELAY_MARKER
+                    newly_delayed.add(order_id)
         else:
-            for order_id in unassigned_orders:
-                 new_assignment.loc[
-                    new_assignment[order_id_col] == order_id, 
-                    'assigned_rake'
-                ] = DELAY_MARKER
-                 newly_delayed_orders.add(order_id)
+            for _, order in orders_to_assign.iterrows():
+                order_id = order[order_id_col]
+                new_assignment.loc[new_assignment[order_id_col] == order_id, 'assigned_rake'] = DELAY_MARKER
+                newly_delayed.add(order_id)
 
-        print(f"    [REPAIR] Assigned {len(unassigned_orders) - len(newly_delayed_orders)} orders.")
-        return new_assignment, newly_delayed_orders
+        print(f"    [REPAIR] Assigned {len(unassigned_orders) - len(newly_delayed)} orders.")
+        return new_assignment, newly_delayed
     
     # ----------------------------------------------------------------------
     # 3. OUTPUT MANIFESTS
@@ -470,33 +440,33 @@ class LNSRakeOptimizer:
         
         # Merge order cost data
         assigned_today['total_order_cost'] = assigned_today['order_quantity'] * assigned_today['UNIT_COST']
+        
+        # Restore wagons_by_type from original dataframe if present
+        if 'wagons_by_type' in self.df_orders.columns:
+            assigned_today = assigned_today.merge(
+                self.df_orders[['order_item_id', 'wagons_by_type']].drop_duplicates(),
+                on='order_item_id',
+                how='left',
+                suffixes=('', '_orig')
+            )
+            if 'wagons_by_type_orig' in assigned_today.columns:
+                assigned_today['wagon_type_assigned'] = assigned_today['wagons_by_type_orig']
 
-        dest_col = self.field_map['DESTINATION_ID'] # 'customer_location_id'
+        dest_col = self.field_map['DESTINATION_ID'] 
 
-        # --- CRITICAL REPAIR: If customer_location_id missing, map it from customer_id ---
-        if dest_col not in assigned_today.columns:
-            print(f"  Output Repair: '{dest_col}' missing. Attempting to map from customer_id...")
-            if 'customer_id' in assigned_today.columns:
-                assigned_today[dest_col] = assigned_today['customer_id'].map(self.cust_id_to_loc_map)
-                
-                if assigned_today[dest_col].isna().any():
-                    print("  Warning: Some customer IDs could not be mapped to locations.")
-                    assigned_today[dest_col] = assigned_today[dest_col].fillna('UNKNOWN_LOC')
-            else:
-                print("  Error: 'customer_id' also missing. Cannot map locations.")
-                assigned_today[dest_col] = 'UNKNOWN_LOC'
-
-        # --- Time/Number Assignment ---
+        # Time/Number Assignment
         grouping_columns = ['assigned_rake', dest_col]
         
         if not assigned_today.empty:
+            if dest_col not in assigned_today.columns:
+                 assigned_today[dest_col] = assigned_today['customer_id'].map(self.cust_id_to_loc_map).fillna('UNKNOWN_LOC')
+
             assigned_today['rake_group'] = assigned_today.groupby(grouping_columns).ngroup()
             assigned_rakes_map = assigned_today[['rake_group']].drop_duplicates().sort_values(by='rake_group')
             
             assigned_rakes_map['train_number'] = (assigned_rakes_map.index + 1).map(lambda x: str(x).zfill(5))
             assigned_today = assigned_today.merge(assigned_rakes_map, on='rake_group', how='left')
 
-            # Add Time and Date (4-hour interval)
             start_time = datetime(2025, 11, 26, 8, 0, 0)
             time_increment = timedelta(hours=4)
             train_times = {}
@@ -508,7 +478,7 @@ class LNSRakeOptimizer:
             assigned_today['train_number'] = None
             assigned_today['departure_time'] = None
 
-        # --- Final Rename ---
+        # Rename
         rename_map = {
             'assigned_rake': 'source_stockyard_id',
             'order_item_id': 'order_id',
@@ -517,18 +487,16 @@ class LNSRakeOptimizer:
             dest_col: 'destination_location_id' 
         }
         final_dispatch_plan = assigned_today.rename(columns={k: v for k, v in rename_map.items() if k in assigned_today.columns})
+        
+        # Fallback for wagon type if not merged from MILP
+        if 'wagon_type_assigned' not in final_dispatch_plan.columns:
+             if 'goods_product_id' in final_dispatch_plan.columns:
+                final_dispatch_plan['wagon_type_assigned'] = final_dispatch_plan['goods_product_id'].apply(
+                    lambda p: list(self.compatibility.get(p, ['BOXN']))[0] if self.compatibility.get(p) else 'BOXN'
+                )
 
-        # Add wagon type assignment
-        if 'goods_product_id' in final_dispatch_plan.columns:
-            final_dispatch_plan['wagon_type_assigned'] = final_dispatch_plan['goods_product_id'].apply(
-                lambda p: list(self.compatibility.get(p, ['BOXN']))[0] if self.compatibility.get(p) else 'BOXN'
-            )
-
-        # Merge Location Names
         if self.loc_id_to_name_map:
-            # 1. Destination Name
             final_dispatch_plan['destination_name'] = final_dispatch_plan['destination_location_id'].map(self.loc_id_to_name_map).fillna(final_dispatch_plan['destination_location_id'])
-            # 2. Source Name
             final_dispatch_plan['source_name'] = final_dispatch_plan['source_stockyard_id'].map(self.loc_id_to_name_map).fillna(final_dispatch_plan['source_stockyard_id'])
         else:
             final_dispatch_plan['destination_name'] = final_dispatch_plan['destination_location_id']
@@ -553,18 +521,35 @@ class LNSRakeOptimizer:
             destination_name=('destination_name', 'first'),
             total_weight_tonnes=('weight_tonnes', 'sum'),
             departure_time=('departure_time', 'first'),
-            wagon_type_counts=('wagon_type_assigned', lambda x: dict(x.value_counts()))
+            # Collect all wagon JSON strings from orders
+            raw_wagon_data=('wagon_type_assigned', list) 
         ).reset_index()
 
         # 2. Calculate Wagons and Capacity
         rake_summary = []
         for index, row in rake_composition.iterrows():
-            total_wagons = 0
+            
+            # FIX: Parse the JSON wagon counts from each order and aggregate them
+            aggregated_wagons = {}
+            for w_data in row['raw_wagon_data']:
+                if isinstance(w_data, str): # It's a JSON string from MILP output
+                    try:
+                        w_dict = json.loads(w_data)
+                        for k, v in w_dict.items():
+                            aggregated_wagons[k] = aggregated_wagons.get(k, 0) + v
+                    except:
+                        # Fallback: assume simple string type (e.g., "BOXN")
+                        aggregated_wagons[w_data] = aggregated_wagons.get(w_data, 0) + 1
+                else:
+                     # Fallback: assume simple type name
+                     w_name = str(w_data)
+                     aggregated_wagons[w_name] = aggregated_wagons.get(w_name, 0) + 1
+
+            total_wagons = sum(aggregated_wagons.values())
             total_capacity = 0
             
-            for w_type, count in row['wagon_type_counts'].items():
+            for w_type, count in aggregated_wagons.items():
                 capacity_per_wagon = WAGON_TYPE_CAPACITIES.get(w_type, WAGON_TYPE_CAPACITIES['DEFAULT_TYPE'])
-                total_wagons += count
                 total_capacity += count * capacity_per_wagon
 
             rake_summary.append({
@@ -574,18 +559,16 @@ class LNSRakeOptimizer:
                 'source_name': row['source_name'],
                 'destination_location_id': row['destination_location_id'],
                 'destination_name': row['destination_name'],
-                'wagon_composition': json.dumps(row['wagon_type_counts']),
+                # FIX: Use conversion wrapper here before JSON serialization
+                'wagon_composition': json.dumps(_convert_numeric_to_native(aggregated_wagons)),
                 'total_wagons_in_rake': total_wagons,
                 'total_capacity_tonnes': total_capacity,
                 'total_loaded_weight_tonnes': row['total_weight_tonnes'],
-                'utilization_percent': (row['total_loaded_weight_tonnes'] / total_capacity) * 100 if total_capacity > 0 else 0
+                'utilization_percent': (row['total_weight_tonnes'] / total_capacity) * 100 if total_capacity > 0 else 0
             })
 
         df_summary = pd.DataFrame(rake_summary)
-        
-        # --- Save Output ---
         df_summary.to_csv(os.path.join(self.output_dir, "rake_summary_manifest.csv"), index=False)
-        
         summary_json = _convert_numeric_to_native(df_summary.to_dict(orient='records'))
         with open(os.path.join(self.output_dir, "rake_summary_manifest.json"), 'w') as f:
             json.dump(summary_json, f, indent=2)
@@ -601,14 +584,12 @@ class LNSRakeOptimizer:
         assigned_today = final_dispatch_plan[final_dispatch_plan['train_number'].notna()].copy()
         delayed_orders = self.best_solution[self.best_solution['assigned_rake'] == DELAY_MARKER].copy()
 
-        # --- 2. Prepare Final Dispatch Plan Output ---
         final_cols = [c for c in ['train_number', 'departure_time', 'source_stockyard_id', 'source_name', 
                                   'destination_location_id', 'destination_name', 'order_id', 
                                   'goods_product_id', 'weight_tonnes', 'wagon_type_assigned', 
                                   'total_order_cost'] if c in assigned_today.columns]
         final_output = assigned_today[final_cols].copy()
         
-        # --- 3. Prepare Delayed Orders Output ---
         delayed_rename_map = {
             self.field_map.get('ORDER_ID', 'order_id'): 'order_id',
             self.field_map.get('PRODUCT_TYPE', 'product_id'): 'product_id',
@@ -618,17 +599,16 @@ class LNSRakeOptimizer:
             'priority_weight': 'priority',
             'assigned_rake': 'status'
         }
-        
         delayed_rename_map = {k: v for k, v in delayed_rename_map.items() if k in delayed_orders.columns}
         if delayed_rename_map:
             delayed_output = delayed_orders.rename(columns=delayed_rename_map)
             if 'status' in delayed_output.columns:
                 delayed_output['status'] = 'DELAYED'
+                delayed_output['delay_reason'] = "Insufficient Wagon Availability"
         else:
             delayed_output = pd.DataFrame(columns=['order_id', 'product_id', 'quantity_tonnes', 
                                                    'destination_location_id', 'status', 'priority'])
 
-        # --- 4. Prepare Summary ---
         total_assigned = len(final_output)
         total_delayed = len(delayed_output)
         total_initial = self.total_initial_orders or (total_assigned + total_delayed)
@@ -644,7 +624,6 @@ class LNSRakeOptimizer:
             "dispatch_fulfillment_rate": total_assigned / total_initial if total_initial > 0 else 0
         }
 
-        # --- 5. Save Output Files (Fixing int64 Error) ---
         os.makedirs(self.output_dir, exist_ok=True)
         
         if not final_output.empty:
@@ -678,14 +657,10 @@ if __name__ == "__main__":
     # Uses the specific user provided path
     base_dir = r"C:\Users\divya\OneDrive\Desktop\BTP_MILP-Backend\BTP_Rake_Formation_\BTP_Rake_Formations\src\MILP_Rake_Former"
     data_dir_path = os.path.join(base_dir, 'data_appender', 'entity_datasets')
-    
-    # Assuming the MILP output is in the backend/data folder based on typical structure, 
-    # OR locally if just generated. Checking both.
     milp_output_file = os.path.join(base_dir, 'backend', 'data', 'enhanced_optimal_rake_plan.csv')
     
     try:
         if not os.path.exists(milp_output_file):
-            # Check local directory if not found in backend/data
             milp_output_file = "enhanced_optimal_rake_plan.csv" 
         
         if not os.path.exists(data_dir_path):
@@ -699,7 +674,7 @@ if __name__ == "__main__":
         
         optimizer.load_data()
         
-        optimizer.optimize(max_iterations=100, destroy_fraction=0.20)
+        optimizer.optimize(max_iterations=5, destroy_fraction=0.20)
         
     except FileNotFoundError as e:
         print(f"\nFATAL ERROR: Could not find a required data file.")
@@ -707,4 +682,3 @@ if __name__ == "__main__":
     except Exception as e:
         print(f"\nAn unexpected error occurred during optimization: {e}")
         traceback.print_exc()
-        

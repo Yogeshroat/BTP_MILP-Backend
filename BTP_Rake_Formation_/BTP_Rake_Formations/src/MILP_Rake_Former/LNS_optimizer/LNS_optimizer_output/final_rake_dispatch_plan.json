@@ -9,7 +9,7 @@
     "order_id": "CUST_0001_PROD_HRC_001",
     "goods_product_id": "PROD_HRC_001",
     "weight_tonnes": 720,
-    "wagon_type_assigned": "BOXN",
+    "wagon_type_assigned": "{\"BOXN\": 2, \"BOY\": 11}",
     "total_order_cost": 720.0
   },
   {
@@ -22,7 +22,7 @@
     "order_id": "CUST_0001_PROD_GI_001",
     "goods_product_id": "PROD_GI_001",
     "weight_tonnes": 115,
-    "wagon_type_assigned": "BOXN",
+    "wagon_type_assigned": "{\"BOXN\": 2}",
     "total_order_cost": 115.0
   },
   {
@@ -35,7 +35,7 @@
     "order_id": "CUST_0001_PROD_HRP_001",
     "goods_product_id": "PROD_HRP_001",
     "weight_tonnes": 550,
-    "wagon_type_assigned": "BOXN",
+    "wagon_type_assigned": "{\"BRH\": 10}",
     "total_order_cost": 550.0
   },
   {
@@ -48,7 +48,7 @@
     "order_id": "CUST_0008_PROD_GI_001",
     "goods_product_id": "PROD_GI_001",
     "weight_tonnes": 531,
-    "wagon_type_assigned": "BOXN",
+    "wagon_type_assigned": "{\"BOXN\": 10}",
     "total_order_cost": 531.0
   },
   {
@@ -61,7 +61,7 @@
     "order_id": "CUST_0017_PROD_HRP_001",
     "goods_product_id": "PROD_HRP_001",
     "weight_tonnes": 1565,
-    "wagon_type_assigned": "BOXN",
+    "wagon_type_assigned": "{\"BRH\": 29}",
     "total_order_cost": 1565.0
   },
   {
@@ -74,7 +74,7 @@
     "order_id": "CUST_0009_PROD_SLB_001",
     "goods_product_id": "PROD_SLB_001",
     "weight_tonnes": 951,
-    "wagon_type_assigned": "BOXN",
+    "wagon_type_assigned": "{\"BOST\": 1, \"BRH\": 17}",
     "total_order_cost": 951.0
   },
   {
@@ -87,7 +87,7 @@
     "order_id": "CUST_0009_PROD_HRP_001",
     "goods_product_id": "PROD_HRP_001",
     "weight_tonnes": 2048,
-    "wagon_type_assigned": "BOXN",
+    "wagon_type_assigned": "{\"BCN\": 8, \"BRH\": 10, \"BOY\": 17}",
     "total_order_cost": 2048.0
   },
   {
@@ -100,7 +100,7 @@
     "order_id": "CUST_0010_PROD_CRS_001",
     "goods_product_id": "PROD_CRS_001",
     "weight_tonnes": 922,
-    "wagon_type_assigned": "BOXN",
+    "wagon_type_assigned": "{\"BOXN\": 16}",
     "total_order_cost": 922.0
   },
   {
@@ -113,7 +113,7 @@
     "order_id": "CUST_0003_PROD_SLB_001",
     "goods_product_id": "PROD_SLB_001",
     "weight_tonnes": 2595,
-    "wagon_type_assigned": "BOXN",
+    "wagon_type_assigned": "{\"BOST\": 34, \"BRH\": 7}",
     "total_order_cost": 2595.0
   },
   {
@@ -126,7 +126,7 @@
     "order_id": "CUST_0012_PROD_HRC_001",
     "goods_product_id": "PROD_HRC_001",
     "weight_tonnes": 3436,
-    "wagon_type_assigned": "BOXN",
+    "wagon_type_assigned": "{\"BOXN\": 22, \"BOY\": 36}",
     "total_order_cost": 3436.0
   },
   {
@@ -139,7 +139,7 @@
     "order_id": "CUST_0012_PROD_GI_001",
     "goods_product_id": "PROD_GI_001",
     "weight_tonnes": 925,
-    "wagon_type_assigned": "BOXN",
+    "wagon_type_assigned": "{\"BOXN\": 16}",
     "total_order_cost": 925.0
   },
   {
@@ -152,7 +152,7 @@
     "order_id": "CUST_0012_PROD_HRP_001",
     "goods_product_id": "PROD_HRP_001",
     "weight_tonnes": 2065,
-    "wagon_type_assigned": "BOXN",
+    "wagon_type_assigned": "{\"BRH\": 21, \"BOY\": 16}",
     "total_order_cost": 2065.0
   },
   {
@@ -165,7 +165,7 @@
     "order_id": "CUST_0012_PROD_CRS_001",
     "goods_product_id": "PROD_CRS_001",
     "weight_tonnes": 866,
-    "wagon_type_assigned": "BOXN",
+    "wagon_type_assigned": "{\"BOXN\": 15}",
     "total_order_cost": 866.0
   },
   {
@@ -178,7 +178,7 @@
     "order_id": "CUST_0006_PROD_HRC_001",
     "goods_product_id": "PROD_HRC_001",
     "weight_tonnes": 777,
-    "wagon_type_assigned": "BOXN",
+    "wagon_type_assigned": "{\"BOXN\": 13, \"BOY\": 1}",
     "total_order_cost": 777.0
   },
   {
@@ -191,7 +191,7 @@
     "order_id": "CUST_0011_PROD_GI_001",
     "goods_product_id": "PROD_GI_001",
     "weight_tonnes": 2837,
-    "wagon_type_assigned": "BOXN",
+    "wagon_type_assigned": "{\"BOXN\": 27, \"BOY\": 22}",
     "total_order_cost": 2837.0
   },
   {
@@ -204,7 +204,7 @@
     "order_id": "CUST_0017_PROD_CRS_001",
     "goods_product_id": "PROD_CRS_001",
     "weight_tonnes": 2394,
-    "wagon_type_assigned": "BOXN",
+    "wagon_type_assigned": "{\"BOXN\": 33, \"BOY\": 8}",
     "total_order_cost": 2394.0
   }
 ]
