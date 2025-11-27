@@ -1,0 +1,20 @@
+{
+  "total_rakes_used": 12,
+  "total_wagons_used": 404,
+  "total_allocations": 16,
+  "total_quantity_tonnes": 23297,
+  "total_transport_cost": 1810150.11,
+  "total_loading_cost": 569775.0,
+  "total_cost": 2379925.1,
+  "stockyards_utilized": 8,
+  "multi_stockyard_customers": 2,
+  "average_rake_utilization": 97.89144226445303,
+  "unplanned_orders": 0,
+  "wagon_type_breakdown": {
+    "BOXN": 156,
+    "BOY": 111,
+    "BRH": 94,
+    "BOST": 35,
+    "BCN": 8
+  }
+}
