@@ -228,6 +228,23 @@ def get_dataset(dataset_name: str):
 # -------------------------------------------------------------------
 # Dataset endpoints
 # -------------------------------------------------------------------
+
+@app.get("/api/rake-summary-manifest")
+async def get_rake_summary_manifest():
+    """
+    Get the rake summary manifest data
+    """
+    file_path = r"C:\Users\divya\OneDrive\Desktop\BTP_MILP-Backend\LNS_optimizer_output\rake_summary_manifest.csv"
+    
+    if not os.path.exists(file_path):
+        raise HTTPException(status_code=404, detail="Rake summary manifest file not found")
+    
+    try:
+        df = pd.read_csv(file_path)
+        return JSONResponse(content=df.to_dict(orient='records'))
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=f"Error reading rake summary manifest: {str(e)}")
+
 @app.get("/customers")
 def get_customers():
     return get_dataset("customers")
