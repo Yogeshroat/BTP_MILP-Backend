@@ -1,0 +1,482 @@
+[
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_001",
+    "cmo_stockyard_id": "CMO_SY_001",
+    "product_id": "PROD_HRP_001",
+    "product_name": "Product 1",
+    "loading_cost": 1078,
+    "quantity_available_tonnes": 216,
+    "quantity_per_wagon_tonnes": 33.05,
+    "wagon_type_required": "SLG"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_001",
+    "cmo_stockyard_id": "CMO_SY_001",
+    "product_id": "PROD_CRS_005",
+    "product_name": "Product 5",
+    "loading_cost": 2184,
+    "quantity_available_tonnes": 881,
+    "quantity_per_wagon_tonnes": 46.55,
+    "wagon_type_required": "SLG"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_001",
+    "cmo_stockyard_id": "CMO_SY_001",
+    "product_id": "PROD_SHP_008",
+    "product_name": "Product 8",
+    "loading_cost": 862,
+    "quantity_available_tonnes": 1109,
+    "quantity_per_wagon_tonnes": 55.95,
+    "wagon_type_required": "BOY"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_001",
+    "cmo_stockyard_id": "CMO_SY_001",
+    "product_id": "PROD_HRM_012",
+    "product_name": "Product 12",
+    "loading_cost": 2033,
+    "quantity_available_tonnes": 1739,
+    "quantity_per_wagon_tonnes": 68.94,
+    "wagon_type_required": "SLG"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_001",
+    "cmo_stockyard_id": "CMO_SY_001",
+    "product_id": "PROD_SLB_004",
+    "product_name": "Product 4",
+    "loading_cost": 1612,
+    "quantity_available_tonnes": 4218,
+    "quantity_per_wagon_tonnes": 67.9,
+    "wagon_type_required": "BOXN"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_001",
+    "cmo_stockyard_id": "CMO_SY_001",
+    "product_id": "PROD_GI_003",
+    "product_name": "Product 3",
+    "loading_cost": 1172,
+    "quantity_available_tonnes": 2433,
+    "quantity_per_wagon_tonnes": 29.34,
+    "wagon_type_required": "SLG"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_002",
+    "cmo_stockyard_id": "CMO_SY_002",
+    "product_id": "PROD_CRSB_006",
+    "product_name": "Product 6",
+    "loading_cost": 2063,
+    "quantity_available_tonnes": 2664,
+    "quantity_per_wagon_tonnes": 40.61,
+    "wagon_type_required": "WAP"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_002",
+    "cmo_stockyard_id": "CMO_SY_002",
+    "product_id": "PROD_SLB_004",
+    "product_name": "Product 4",
+    "loading_cost": 1554,
+    "quantity_available_tonnes": 531,
+    "quantity_per_wagon_tonnes": 67.9,
+    "wagon_type_required": "BOXN"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_002",
+    "cmo_stockyard_id": "CMO_SY_002",
+    "product_id": "PROD_CRS_005",
+    "product_name": "Product 5",
+    "loading_cost": 1658,
+    "quantity_available_tonnes": 1754,
+    "quantity_per_wagon_tonnes": 46.55,
+    "wagon_type_required": "SLG"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_002",
+    "cmo_stockyard_id": "CMO_SY_002",
+    "product_id": "PROD_HRM_012",
+    "product_name": "Product 12",
+    "loading_cost": 1128,
+    "quantity_available_tonnes": 870,
+    "quantity_per_wagon_tonnes": 68.94,
+    "wagon_type_required": "SLG"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_002",
+    "cmo_stockyard_id": "CMO_SY_002",
+    "product_id": "PROD_GI2_007",
+    "product_name": "Product 7",
+    "loading_cost": 1092,
+    "quantity_available_tonnes": 2710,
+    "quantity_per_wagon_tonnes": 28.33,
+    "wagon_type_required": "BOY"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_002",
+    "cmo_stockyard_id": "CMO_SY_002",
+    "product_id": "PROD_HRP_001",
+    "product_name": "Product 1",
+    "loading_cost": 1275,
+    "quantity_available_tonnes": 2926,
+    "quantity_per_wagon_tonnes": 33.05,
+    "wagon_type_required": "SLG"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_003",
+    "cmo_stockyard_id": "CMO_SY_003",
+    "product_id": "PROD_GI2_007",
+    "product_name": "Product 7",
+    "loading_cost": 864,
+    "quantity_available_tonnes": 2993,
+    "quantity_per_wagon_tonnes": 28.33,
+    "wagon_type_required": "BOY"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_003",
+    "cmo_stockyard_id": "CMO_SY_003",
+    "product_id": "PROD_SLB_004",
+    "product_name": "Product 4",
+    "loading_cost": 1603,
+    "quantity_available_tonnes": 2816,
+    "quantity_per_wagon_tonnes": 67.9,
+    "wagon_type_required": "BOXN"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_003",
+    "cmo_stockyard_id": "CMO_SY_003",
+    "product_id": "PROD_HRP_001",
+    "product_name": "Product 1",
+    "loading_cost": 883,
+    "quantity_available_tonnes": 2177,
+    "quantity_per_wagon_tonnes": 33.05,
+    "wagon_type_required": "SLG"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_003",
+    "cmo_stockyard_id": "CMO_SY_003",
+    "product_id": "PROD_GI_003",
+    "product_name": "Product 3",
+    "loading_cost": 1004,
+    "quantity_available_tonnes": 4170,
+    "quantity_per_wagon_tonnes": 29.34,
+    "wagon_type_required": "SLG"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_003",
+    "cmo_stockyard_id": "CMO_SY_003",
+    "product_id": "PROD_HRC_002",
+    "product_name": "Product 2",
+    "loading_cost": 1104,
+    "quantity_available_tonnes": 4938,
+    "quantity_per_wagon_tonnes": 28.72,
+    "wagon_type_required": "WAP"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_003",
+    "cmo_stockyard_id": "CMO_SY_003",
+    "product_id": "PROD_CRS_005",
+    "product_name": "Product 5",
+    "loading_cost": 1222,
+    "quantity_available_tonnes": 2322,
+    "quantity_per_wagon_tonnes": 46.55,
+    "wagon_type_required": "SLG"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_004",
+    "cmo_stockyard_id": "CMO_SY_004",
+    "product_id": "PROD_FLAT_010",
+    "product_name": "Product 10",
+    "loading_cost": 987,
+    "quantity_available_tonnes": 969,
+    "quantity_per_wagon_tonnes": 21.18,
+    "wagon_type_required": "FC"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_004",
+    "cmo_stockyard_id": "CMO_SY_004",
+    "product_id": "PROD_COIL_009",
+    "product_name": "Product 9",
+    "loading_cost": 1880,
+    "quantity_available_tonnes": 1898,
+    "quantity_per_wagon_tonnes": 61.85,
+    "wagon_type_required": "FC"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_004",
+    "cmo_stockyard_id": "CMO_SY_004",
+    "product_id": "PROD_CRSB_006",
+    "product_name": "Product 6",
+    "loading_cost": 1925,
+    "quantity_available_tonnes": 4330,
+    "quantity_per_wagon_tonnes": 40.61,
+    "wagon_type_required": "WAP"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_004",
+    "cmo_stockyard_id": "CMO_SY_004",
+    "product_id": "PROD_GI_003",
+    "product_name": "Product 3",
+    "loading_cost": 2146,
+    "quantity_available_tonnes": 3559,
+    "quantity_per_wagon_tonnes": 29.34,
+    "wagon_type_required": "SLG"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_004",
+    "cmo_stockyard_id": "CMO_SY_004",
+    "product_id": "PROD_CRS_005",
+    "product_name": "Product 5",
+    "loading_cost": 1873,
+    "quantity_available_tonnes": 324,
+    "quantity_per_wagon_tonnes": 46.55,
+    "wagon_type_required": "SLG"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_004",
+    "cmo_stockyard_id": "CMO_SY_004",
+    "product_id": "PROD_HRP_001",
+    "product_name": "Product 1",
+    "loading_cost": 2392,
+    "quantity_available_tonnes": 4459,
+    "quantity_per_wagon_tonnes": 33.05,
+    "wagon_type_required": "SLG"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_005",
+    "cmo_stockyard_id": "CMO_SY_005",
+    "product_id": "PROD_GI_003",
+    "product_name": "Product 3",
+    "loading_cost": 1649,
+    "quantity_available_tonnes": 3801,
+    "quantity_per_wagon_tonnes": 29.34,
+    "wagon_type_required": "SLG"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_005",
+    "cmo_stockyard_id": "CMO_SY_005",
+    "product_id": "PROD_FLAT_010",
+    "product_name": "Product 10",
+    "loading_cost": 850,
+    "quantity_available_tonnes": 3245,
+    "quantity_per_wagon_tonnes": 21.18,
+    "wagon_type_required": "FC"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_005",
+    "cmo_stockyard_id": "CMO_SY_005",
+    "product_id": "PROD_COIL_009",
+    "product_name": "Product 9",
+    "loading_cost": 2156,
+    "quantity_available_tonnes": 424,
+    "quantity_per_wagon_tonnes": 61.85,
+    "wagon_type_required": "FC"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_005",
+    "cmo_stockyard_id": "CMO_SY_005",
+    "product_id": "PROD_CRSB_006",
+    "product_name": "Product 6",
+    "loading_cost": 1595,
+    "quantity_available_tonnes": 3096,
+    "quantity_per_wagon_tonnes": 40.61,
+    "wagon_type_required": "WAP"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_005",
+    "cmo_stockyard_id": "CMO_SY_005",
+    "product_id": "PROD_HRM_012",
+    "product_name": "Product 12",
+    "loading_cost": 2180,
+    "quantity_available_tonnes": 4631,
+    "quantity_per_wagon_tonnes": 68.94,
+    "wagon_type_required": "SLG"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_005",
+    "cmo_stockyard_id": "CMO_SY_005",
+    "product_id": "PROD_SLB_004",
+    "product_name": "Product 4",
+    "loading_cost": 2147,
+    "quantity_available_tonnes": 339,
+    "quantity_per_wagon_tonnes": 67.9,
+    "wagon_type_required": "BOXN"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_006",
+    "cmo_stockyard_id": "CMO_SY_006",
+    "product_id": "PROD_CRSB_006",
+    "product_name": "Product 6",
+    "loading_cost": 1597,
+    "quantity_available_tonnes": 2645,
+    "quantity_per_wagon_tonnes": 40.61,
+    "wagon_type_required": "WAP"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_006",
+    "cmo_stockyard_id": "CMO_SY_006",
+    "product_id": "PROD_SHP_008",
+    "product_name": "Product 8",
+    "loading_cost": 1056,
+    "quantity_available_tonnes": 3310,
+    "quantity_per_wagon_tonnes": 55.95,
+    "wagon_type_required": "BOY"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_006",
+    "cmo_stockyard_id": "CMO_SY_006",
+    "product_id": "PROD_SLAB_011",
+    "product_name": "Product 11",
+    "loading_cost": 1957,
+    "quantity_available_tonnes": 664,
+    "quantity_per_wagon_tonnes": 21.34,
+    "wagon_type_required": "WAP"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_006",
+    "cmo_stockyard_id": "CMO_SY_006",
+    "product_id": "PROD_HRP_001",
+    "product_name": "Product 1",
+    "loading_cost": 1967,
+    "quantity_available_tonnes": 1099,
+    "quantity_per_wagon_tonnes": 33.05,
+    "wagon_type_required": "SLG"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_006",
+    "cmo_stockyard_id": "CMO_SY_006",
+    "product_id": "PROD_HRM_012",
+    "product_name": "Product 12",
+    "loading_cost": 1795,
+    "quantity_available_tonnes": 1172,
+    "quantity_per_wagon_tonnes": 68.94,
+    "wagon_type_required": "SLG"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_006",
+    "cmo_stockyard_id": "CMO_SY_006",
+    "product_id": "PROD_GI_003",
+    "product_name": "Product 3",
+    "loading_cost": 997,
+    "quantity_available_tonnes": 1626,
+    "quantity_per_wagon_tonnes": 29.34,
+    "wagon_type_required": "SLG"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_007",
+    "cmo_stockyard_id": "CMO_SY_007",
+    "product_id": "PROD_HRP_001",
+    "product_name": "Product 1",
+    "loading_cost": 1822,
+    "quantity_available_tonnes": 4042,
+    "quantity_per_wagon_tonnes": 33.05,
+    "wagon_type_required": "SLG"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_007",
+    "cmo_stockyard_id": "CMO_SY_007",
+    "product_id": "PROD_HRM_012",
+    "product_name": "Product 12",
+    "loading_cost": 920,
+    "quantity_available_tonnes": 3668,
+    "quantity_per_wagon_tonnes": 68.94,
+    "wagon_type_required": "SLG"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_007",
+    "cmo_stockyard_id": "CMO_SY_007",
+    "product_id": "PROD_CRS_005",
+    "product_name": "Product 5",
+    "loading_cost": 1250,
+    "quantity_available_tonnes": 2019,
+    "quantity_per_wagon_tonnes": 46.55,
+    "wagon_type_required": "SLG"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_007",
+    "cmo_stockyard_id": "CMO_SY_007",
+    "product_id": "PROD_SLB_004",
+    "product_name": "Product 4",
+    "loading_cost": 1474,
+    "quantity_available_tonnes": 1528,
+    "quantity_per_wagon_tonnes": 67.9,
+    "wagon_type_required": "BOXN"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_007",
+    "cmo_stockyard_id": "CMO_SY_007",
+    "product_id": "PROD_HRC_002",
+    "product_name": "Product 2",
+    "loading_cost": 1584,
+    "quantity_available_tonnes": 4650,
+    "quantity_per_wagon_tonnes": 28.72,
+    "wagon_type_required": "WAP"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_007",
+    "cmo_stockyard_id": "CMO_SY_007",
+    "product_id": "PROD_COIL_009",
+    "product_name": "Product 9",
+    "loading_cost": 1294,
+    "quantity_available_tonnes": 4063,
+    "quantity_per_wagon_tonnes": 61.85,
+    "wagon_type_required": "FC"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_008",
+    "cmo_stockyard_id": "CMO_SY_008",
+    "product_id": "PROD_GI_003",
+    "product_name": "Product 3",
+    "loading_cost": 2177,
+    "quantity_available_tonnes": 3931,
+    "quantity_per_wagon_tonnes": 29.34,
+    "wagon_type_required": "SLG"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_008",
+    "cmo_stockyard_id": "CMO_SY_008",
+    "product_id": "PROD_SLB_004",
+    "product_name": "Product 4",
+    "loading_cost": 2354,
+    "quantity_available_tonnes": 318,
+    "quantity_per_wagon_tonnes": 67.9,
+    "wagon_type_required": "BOXN"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_008",
+    "cmo_stockyard_id": "CMO_SY_008",
+    "product_id": "PROD_COIL_009",
+    "product_name": "Product 9",
+    "loading_cost": 2132,
+    "quantity_available_tonnes": 1796,
+    "quantity_per_wagon_tonnes": 61.85,
+    "wagon_type_required": "FC"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_008",
+    "cmo_stockyard_id": "CMO_SY_008",
+    "product_id": "PROD_FLAT_010",
+    "product_name": "Product 10",
+    "loading_cost": 949,
+    "quantity_available_tonnes": 771,
+    "quantity_per_wagon_tonnes": 21.18,
+    "wagon_type_required": "FC"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_008",
+    "cmo_stockyard_id": "CMO_SY_008",
+    "product_id": "PROD_SLAB_011",
+    "product_name": "Product 11",
+    "loading_cost": 1948,
+    "quantity_available_tonnes": 1201,
+    "quantity_per_wagon_tonnes": 21.34,
+    "wagon_type_required": "WAP"
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_008",
+    "cmo_stockyard_id": "CMO_SY_008",
+    "product_id": "PROD_HRC_002",
+    "product_name": "Product 2",
+    "loading_cost": 993,
+    "quantity_available_tonnes": 2372,
+    "quantity_per_wagon_tonnes": 28.72,
+    "wagon_type_required": "WAP"
+  }
+]

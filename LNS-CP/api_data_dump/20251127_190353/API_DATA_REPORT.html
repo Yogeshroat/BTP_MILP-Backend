@@ -1,0 +1,187 @@
+
+        <!DOCTYPE html>
+        <html>
+        <head>
+            <title>API Data Download Report</title>
+            <style>
+                body { font-family: Arial, sans-serif; margin: 20px; }
+                .success { color: green; }
+                .failed { color: red; }
+                .endpoint { margin: 10px 0; padding: 10px; border-left: 4px solid #ccc; }
+                .success-endpoint { border-left-color: green; background: #f0fff0; }
+                .failed-endpoint { border-left-color: red; background: #fff0f0; }
+                table { border-collapse: collapse; width: 100%; }
+                th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+                th { background-color: #f2f2f2; }
+            </style>
+        </head>
+        <body>
+            <h1>API Data Download Report</h1>
+            <p><strong>Timestamp:</strong> 20251127_190353</p>
+            <p><strong>Base URL:</strong> http://10.10.21.213:8000</p>
+            <p><strong>Results:</strong> 
+                <span class="success">14 successful</span>, 
+                <span class="failed">0 failed</span>
+            </p>
+            
+            <h2>Endpoint Details</h2>
+            <table>
+                <tr>
+                    <th>Endpoint</th>
+                    <th>Status</th>
+                    <th>File</th>
+                    <th>Data Structure</th>
+                    <th>Error</th>
+                </tr>
+        
+                <tr>
+                    <td>baseline_plan</td>
+                    <td class="success">success</td>
+                    <td><a href='./baseline_plan.json'>baseline_plan.json</a></td>
+                    <td>list with 16 items</td>
+                    <td>None</td>
+                </tr>
+            
+                <tr>
+                    <td>summary</td>
+                    <td class="success">success</td>
+                    <td><a href='./summary.json'>summary.json</a></td>
+                    <td>['total_rakes_used', 'total_wagons_used', 'total_allocations', 'total_quantity_tonnes', 'total_transport_cost', 'total_loading_cost', 'total_cost', 'customers_served', 'products_delivered', 'stockyards_utilized', 'multi_stockyard_customers', 'average_rake_utilization', 'unplanned_orders', 'wagon_type_breakdown', 'priority_breakdown']</td>
+                    <td>None</td>
+                </tr>
+            
+                <tr>
+                    <td>rake_allocations</td>
+                    <td class="success">success</td>
+                    <td><a href='./rake_allocations.json'>rake_allocations.json</a></td>
+                    <td>list with 12 items</td>
+                    <td>None</td>
+                </tr>
+            
+                <tr>
+                    <td>unplanned_orders</td>
+                    <td class="success">success</td>
+                    <td><a href='./unplanned_orders.json'>unplanned_orders.json</a></td>
+                    <td>list with 17 items</td>
+                    <td>None</td>
+                </tr>
+            
+                <tr>
+                    <td>customers</td>
+                    <td class="success">success</td>
+                    <td><a href='./customers.json'>customers.json</a></td>
+                    <td>list with 2000 items</td>
+                    <td>None</td>
+                </tr>
+            
+                <tr>
+                    <td>customer_products</td>
+                    <td class="success">success</td>
+                    <td><a href='./customer_products.json'>customer_products.json</a></td>
+                    <td>list with 10000 items</td>
+                    <td>None</td>
+                </tr>
+            
+                <tr>
+                    <td>stockyard_products</td>
+                    <td class="success">success</td>
+                    <td><a href='./stockyard_products.json'>stockyard_products.json</a></td>
+                    <td>list with 48 items</td>
+                    <td>None</td>
+                </tr>
+            
+                <tr>
+                    <td>stockyard_locations</td>
+                    <td class="success">success</td>
+                    <td><a href='./stockyard_locations.json'>stockyard_locations.json</a></td>
+                    <td>list with 8 items</td>
+                    <td>None</td>
+                </tr>
+            
+                <tr>
+                    <td>stockyard_customer_distances</td>
+                    <td class="success">success</td>
+                    <td><a href='./stockyard_customer_distances.json'>stockyard_customer_distances.json</a></td>
+                    <td>list with 4000 items</td>
+                    <td>None</td>
+                </tr>
+            
+                <tr>
+                    <td>bokaro_stockyard_distances</td>
+                    <td class="success">success</td>
+                    <td><a href='./bokaro_stockyard_distances.json'>bokaro_stockyard_distances.json</a></td>
+                    <td>list with 8 items</td>
+                    <td>None</td>
+                </tr>
+            
+                <tr>
+                    <td>customer_priority</td>
+                    <td class="success">success</td>
+                    <td><a href='./customer_priority.json'>customer_priority.json</a></td>
+                    <td>list with 2000 items</td>
+                    <td>None</td>
+                </tr>
+            
+                <tr>
+                    <td>stockyard_replenishment</td>
+                    <td class="success">success</td>
+                    <td><a href='./stockyard_replenishment.json'>stockyard_replenishment.json</a></td>
+                    <td>list with 16 items</td>
+                    <td>None</td>
+                </tr>
+            
+                <tr>
+                    <td>product_wagon_compatibility</td>
+                    <td class="success">success</td>
+                    <td><a href='./product_wagon_compatibility.json'>product_wagon_compatibility.json</a></td>
+                    <td>list with 72 items</td>
+                    <td>None</td>
+                </tr>
+            
+                <tr>
+                    <td>system_status</td>
+                    <td class="success">success</td>
+                    <td><a href='./system_status.json'>system_status.json</a></td>
+                    <td>['backend', 'datasets_count', 'dataset_files']</td>
+                    <td>None</td>
+                </tr>
+            
+            </table>
+            
+            <h2>Data Quality Analysis</h2>
+            <h3>Baseline Schedule Analysis</h3>
+            <div id="baseline-analysis">
+                <!-- This would be populated by JavaScript analyzing the actual data -->
+                <p>Run the analysis script to see detailed data quality report.</p>
+            </div>
+            
+            <script>
+                // Simple analysis of the baseline data
+                fetch('baseline_plan.json')
+                    .then(response => response.json())
+                    .then(data => {{
+                        let analysis = document.getElementById('baseline-analysis');
+                        if (data && data.schedule) {{
+                            let tasks = data.schedule;
+                            let corrupted = tasks.filter(task => 
+                                task.quantity === 0 || 
+                                task.source_stockyard === 'UNKNOWN' ||
+                                task.start_time === 0
+                            ).length;
+                            
+                            analysis.innerHTML = `
+                                <p>Total Tasks: ${tasks.length}</p>
+                                <p>Corrupted Tasks: ${corrupted}</p>
+                                <p>Corruption Rate: ${(corrupted/tasks.length*100).toFixed(1)}%</p>
+                                <p>Sample Task: ${JSON.stringify(tasks[0] || 'No tasks')}</p>
+                            `;
+                        }}
+                    }})
+                    .catch(error => {{
+                        document.getElementById('baseline-analysis').innerHTML = 
+                            '<p>Could not analyze baseline data: ' + error + '</p>';
+                    }});
+            </script>
+        </body>
+        </html>
+        

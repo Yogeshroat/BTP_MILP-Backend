@@ -1,0 +1,54 @@
+{
+  "total_rakes_used": 16,
+  "total_wagons_used": 404,
+  "total_allocations": 16,
+  "total_quantity_tonnes": 23297.0,
+  "total_transport_cost": 1810150.11,
+  "total_loading_cost": 569775.0,
+  "total_cost": 2379925.1,
+  "customers_served": 9,
+  "products_delivered": 5,
+  "stockyards_utilized": 8,
+  "multi_stockyard_customers": 2,
+  "average_rake_utilization": 58.04583333333333,
+  "unplanned_orders": 17,
+  "wagon_type_breakdown": {
+    "BOXN": 156,
+    "BOY": 111,
+    "BRH": 94,
+    "BOST": 35,
+    "BCN": 8
+  },
+  "priority_breakdown": {
+    "priority_1": {
+      "total_customers": 4,
+      "served": 2,
+      "unplanned": 2,
+      "service_rate": 0.5
+    },
+    "priority_2": {
+      "total_customers": 2,
+      "served": 1,
+      "unplanned": 1,
+      "service_rate": 0.5
+    },
+    "priority_3": {
+      "total_customers": 9,
+      "served": 4,
+      "unplanned": 5,
+      "service_rate": 0.4444444444444444
+    },
+    "priority_4": {
+      "total_customers": 6,
+      "served": 0,
+      "unplanned": 6,
+      "service_rate": 0.0
+    },
+    "priority_5": {
+      "total_customers": 5,
+      "served": 2,
+      "unplanned": 3,
+      "service_rate": 0.4
+    }
+  }
+}

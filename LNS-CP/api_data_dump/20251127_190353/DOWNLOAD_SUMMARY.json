@@ -1,0 +1,460 @@
+{
+  "download_info": {
+    "timestamp": "20251127_190353",
+    "base_url": "http://10.10.21.213:8000",
+    "total_endpoints": 14,
+    "successful_downloads": 14,
+    "failed_downloads": 0
+  },
+  "endpoints": {
+    "baseline_plan": {
+      "endpoint_name": "baseline_plan",
+      "endpoint_path": "/get-optimized-plan",
+      "url": "http://10.10.21.213:8000/get-optimized-plan",
+      "status": "success",
+      "timestamp": "2025-11-27T19:03:53.274682",
+      "file_path": "api_data_dump\\20251127_190353\\baseline_plan.json",
+      "error": null,
+      "http_status": 200,
+      "content_type": "application/json",
+      "data_structure": {
+        "data_type": "list",
+        "size": 16,
+        "keys_or_length": "list with 16 items",
+        "sample_structure": {
+          "data_type": "dict",
+          "size": 12,
+          "keys_or_length": [
+            "cmo_stockyard_location_id",
+            "product_id",
+            "customer_id",
+            "quantity_tonnes",
+            "wagons_by_type",
+            "total_wagons",
+            "distance_km",
+            "transport_cost",
+            "loading_cost",
+            "total_cost",
+            "rakes_used",
+            "customer_priority"
+          ],
+          "sample_structure": {
+            "first_key": "cmo_stockyard_location_id",
+            "first_value_type": "str"
+          }
+        }
+      }
+    },
+    "summary": {
+      "endpoint_name": "summary",
+      "endpoint_path": "/get-summary",
+      "url": "http://10.10.21.213:8000/get-summary",
+      "status": "success",
+      "timestamp": "2025-11-27T19:03:53.354644",
+      "file_path": "api_data_dump\\20251127_190353\\summary.json",
+      "error": null,
+      "http_status": 200,
+      "content_type": "application/json",
+      "data_structure": {
+        "data_type": "dict",
+        "size": 15,
+        "keys_or_length": [
+          "total_rakes_used",
+          "total_wagons_used",
+          "total_allocations",
+          "total_quantity_tonnes",
+          "total_transport_cost",
+          "total_loading_cost",
+          "total_cost",
+          "customers_served",
+          "products_delivered",
+          "stockyards_utilized",
+          "multi_stockyard_customers",
+          "average_rake_utilization",
+          "unplanned_orders",
+          "wagon_type_breakdown",
+          "priority_breakdown"
+        ],
+        "sample_structure": {
+          "first_key": "total_rakes_used",
+          "first_value_type": "int"
+        }
+      }
+    },
+    "rake_allocations": {
+      "endpoint_name": "rake_allocations",
+      "endpoint_path": "/get-rake-allocations",
+      "url": "http://10.10.21.213:8000/get-rake-allocations",
+      "status": "success",
+      "timestamp": "2025-11-27T19:03:53.445612",
+      "file_path": "api_data_dump\\20251127_190353\\rake_allocations.json",
+      "error": null,
+      "http_status": 200,
+      "content_type": "application/json",
+      "data_structure": {
+        "data_type": "list",
+        "size": 12,
+        "keys_or_length": "list with 12 items",
+        "sample_structure": {
+          "data_type": "dict",
+          "size": 8,
+          "keys_or_length": [
+            "stockyard_id",
+            "customer_id",
+            "rakes_allocated",
+            "total_wagons",
+            "wagon_breakdown",
+            "rake_utilization_percent",
+            "products_delivered",
+            "customer_priority"
+          ],
+          "sample_structure": {
+            "first_key": "stockyard_id",
+            "first_value_type": "str"
+          }
+        }
+      }
+    },
+    "unplanned_orders": {
+      "endpoint_name": "unplanned_orders",
+      "endpoint_path": "/get-unplanned-orders",
+      "url": "http://10.10.21.213:8000/get-unplanned-orders",
+      "status": "success",
+      "timestamp": "2025-11-27T19:03:53.460623",
+      "file_path": "api_data_dump\\20251127_190353\\unplanned_orders.json",
+      "error": null,
+      "http_status": 200,
+      "content_type": "application/json",
+      "data_structure": {
+        "data_type": "list",
+        "size": 17,
+        "keys_or_length": "list with 17 items",
+        "sample_structure": {
+          "data_type": "dict",
+          "size": 6,
+          "keys_or_length": [
+            "customer_id",
+            "priority",
+            "total_demand",
+            "fulfilled",
+            "unfulfilled",
+            "reason"
+          ],
+          "sample_structure": {
+            "first_key": "customer_id",
+            "first_value_type": "str"
+          }
+        }
+      }
+    },
+    "customers": {
+      "endpoint_name": "customers",
+      "endpoint_path": "/customers",
+      "url": "http://10.10.21.213:8000/customers",
+      "status": "success",
+      "timestamp": "2025-11-27T19:03:53.476399",
+      "file_path": "api_data_dump\\20251127_190353\\customers.json",
+      "error": null,
+      "http_status": 200,
+      "content_type": "application/json",
+      "data_structure": {
+        "data_type": "list",
+        "size": 2000,
+        "keys_or_length": "list with 2000 items",
+        "sample_structure": {
+          "data_type": "dict",
+          "size": 7,
+          "keys_or_length": [
+            "customer_id",
+            "customer_location_id",
+            "customer_name",
+            "city",
+            "state",
+            "pincode",
+            "priority_weight"
+          ],
+          "sample_structure": {
+            "first_key": "customer_id",
+            "first_value_type": "str"
+          }
+        }
+      }
+    },
+    "customer_products": {
+      "endpoint_name": "customer_products",
+      "endpoint_path": "/customer_products",
+      "url": "http://10.10.21.213:8000/customer_products",
+      "status": "success",
+      "timestamp": "2025-11-27T19:03:53.710605",
+      "file_path": "api_data_dump\\20251127_190353\\customer_products.json",
+      "error": null,
+      "http_status": 200,
+      "content_type": "application/json",
+      "data_structure": {
+        "data_type": "list",
+        "size": 10000,
+        "keys_or_length": "list with 10000 items",
+        "sample_structure": {
+          "data_type": "dict",
+          "size": 5,
+          "keys_or_length": [
+            "customer_id",
+            "customer_location_id",
+            "product_list",
+            "quantity_list",
+            "priority_weight"
+          ],
+          "sample_structure": {
+            "first_key": "customer_id",
+            "first_value_type": "str"
+          }
+        }
+      }
+    },
+    "stockyard_products": {
+      "endpoint_name": "stockyard_products",
+      "endpoint_path": "/stockyard_products",
+      "url": "http://10.10.21.213:8000/stockyard_products",
+      "status": "success",
+      "timestamp": "2025-11-27T19:03:55.208844",
+      "file_path": "api_data_dump\\20251127_190353\\stockyard_products.json",
+      "error": null,
+      "http_status": 200,
+      "content_type": "application/json",
+      "data_structure": {
+        "data_type": "list",
+        "size": 48,
+        "keys_or_length": "list with 48 items",
+        "sample_structure": {
+          "data_type": "dict",
+          "size": 8,
+          "keys_or_length": [
+            "cmo_stockyard_location_id",
+            "cmo_stockyard_id",
+            "product_id",
+            "product_name",
+            "loading_cost",
+            "quantity_available_tonnes",
+            "quantity_per_wagon_tonnes",
+            "wagon_type_required"
+          ],
+          "sample_structure": {
+            "first_key": "cmo_stockyard_location_id",
+            "first_value_type": "str"
+          }
+        }
+      }
+    },
+    "stockyard_locations": {
+      "endpoint_name": "stockyard_locations",
+      "endpoint_path": "/stockyard_locations",
+      "url": "http://10.10.21.213:8000/stockyard_locations",
+      "status": "success",
+      "timestamp": "2025-11-27T19:03:55.333777",
+      "file_path": "api_data_dump\\20251127_190353\\stockyard_locations.json",
+      "error": null,
+      "http_status": 200,
+      "content_type": "application/json",
+      "data_structure": {
+        "data_type": "list",
+        "size": 8,
+        "keys_or_length": "list with 8 items",
+        "sample_structure": {
+          "data_type": "dict",
+          "size": 6,
+          "keys_or_length": [
+            "cmo_stockyard_location_id",
+            "cmo_stockyard_id",
+            "location_name",
+            "city",
+            "state",
+            "pincode"
+          ],
+          "sample_structure": {
+            "first_key": "cmo_stockyard_location_id",
+            "first_value_type": "str"
+          }
+        }
+      }
+    },
+    "stockyard_customer_distances": {
+      "endpoint_name": "stockyard_customer_distances",
+      "endpoint_path": "/stockyard_customer_distances",
+      "url": "http://10.10.21.213:8000/stockyard_customer_distances",
+      "status": "success",
+      "timestamp": "2025-11-27T19:03:55.661680",
+      "file_path": "api_data_dump\\20251127_190353\\stockyard_customer_distances.json",
+      "error": null,
+      "http_status": 200,
+      "content_type": "application/json",
+      "data_structure": {
+        "data_type": "list",
+        "size": 4000,
+        "keys_or_length": "list with 4000 items",
+        "sample_structure": {
+          "data_type": "dict",
+          "size": 5,
+          "keys_or_length": [
+            "cmo_stockyard_location_id",
+            "cmo_stockyard_id",
+            "customer_location_id",
+            "customer_id",
+            "distance_km"
+          ],
+          "sample_structure": {
+            "first_key": "cmo_stockyard_location_id",
+            "first_value_type": "str"
+          }
+        }
+      }
+    },
+    "bokaro_stockyard_distances": {
+      "endpoint_name": "bokaro_stockyard_distances",
+      "endpoint_path": "/bokaro_stockyard_distances",
+      "url": "http://10.10.21.213:8000/bokaro_stockyard_distances",
+      "status": "success",
+      "timestamp": "2025-11-27T19:03:56.378144",
+      "file_path": "api_data_dump\\20251127_190353\\bokaro_stockyard_distances.json",
+      "error": null,
+      "http_status": 200,
+      "content_type": "application/json",
+      "data_structure": {
+        "data_type": "list",
+        "size": 8,
+        "keys_or_length": "list with 8 items",
+        "sample_structure": {
+          "data_type": "dict",
+          "size": 5,
+          "keys_or_length": [
+            "bokaro_plant_id",
+            "bokaro_plant_name",
+            "cmo_stockyard_location_id",
+            "cmo_stockyard_id",
+            "distance_km"
+          ],
+          "sample_structure": {
+            "first_key": "bokaro_plant_id",
+            "first_value_type": "str"
+          }
+        }
+      }
+    },
+    "customer_priority": {
+      "endpoint_name": "customer_priority",
+      "endpoint_path": "/customer_priority",
+      "url": "http://10.10.21.213:8000/customer_priority",
+      "status": "success",
+      "timestamp": "2025-11-27T19:03:56.553348",
+      "file_path": "api_data_dump\\20251127_190353\\customer_priority.json",
+      "error": null,
+      "http_status": 200,
+      "content_type": "application/json",
+      "data_structure": {
+        "data_type": "list",
+        "size": 2000,
+        "keys_or_length": "list with 2000 items",
+        "sample_structure": {
+          "data_type": "dict",
+          "size": 5,
+          "keys_or_length": [
+            "customer_id",
+            "priority_weight",
+            "special_requirements",
+            "max_accepted_distance_km",
+            "preferred_stockyards"
+          ],
+          "sample_structure": {
+            "first_key": "customer_id",
+            "first_value_type": "str"
+          }
+        }
+      }
+    },
+    "stockyard_replenishment": {
+      "endpoint_name": "stockyard_replenishment",
+      "endpoint_path": "/stockyard_replenishment",
+      "url": "http://10.10.21.213:8000/stockyard_replenishment",
+      "status": "success",
+      "timestamp": "2025-11-27T19:03:56.655836",
+      "file_path": "api_data_dump\\20251127_190353\\stockyard_replenishment.json",
+      "error": null,
+      "http_status": 200,
+      "content_type": "application/json",
+      "data_structure": {
+        "data_type": "list",
+        "size": 16,
+        "keys_or_length": "list with 16 items",
+        "sample_structure": {
+          "data_type": "dict",
+          "size": 6,
+          "keys_or_length": [
+            "cmo_stockyard_location_id",
+            "product_id",
+            "time_index",
+            "quantity_tonnes",
+            "source",
+            "expected_arrival_days"
+          ],
+          "sample_structure": {
+            "first_key": "cmo_stockyard_location_id",
+            "first_value_type": "str"
+          }
+        }
+      }
+    },
+    "product_wagon_compatibility": {
+      "endpoint_name": "product_wagon_compatibility",
+      "endpoint_path": "/product_wagon_compatibility",
+      "url": "http://10.10.21.213:8000/product_wagon_compatibility",
+      "status": "success",
+      "timestamp": "2025-11-27T19:03:56.674409",
+      "file_path": "api_data_dump\\20251127_190353\\product_wagon_compatibility.json",
+      "error": null,
+      "http_status": 200,
+      "content_type": "application/json",
+      "data_structure": {
+        "data_type": "list",
+        "size": 72,
+        "keys_or_length": "list with 72 items",
+        "sample_structure": {
+          "data_type": "dict",
+          "size": 4,
+          "keys_or_length": [
+            "product_id",
+            "wagon_type",
+            "is_compatible",
+            "preference_score"
+          ],
+          "sample_structure": {
+            "first_key": "product_id",
+            "first_value_type": "str"
+          }
+        }
+      }
+    },
+    "system_status": {
+      "endpoint_name": "system_status",
+      "endpoint_path": "/system-status",
+      "url": "http://10.10.21.213:8000/system-status",
+      "status": "success",
+      "timestamp": "2025-11-27T19:03:56.693294",
+      "file_path": "api_data_dump\\20251127_190353\\system_status.json",
+      "error": null,
+      "http_status": 200,
+      "content_type": "application/json",
+      "data_structure": {
+        "data_type": "dict",
+        "size": 3,
+        "keys_or_length": [
+          "backend",
+          "datasets_count",
+          "dataset_files"
+        ],
+        "sample_structure": {
+          "first_key": "backend",
+          "first_value_type": "str"
+        }
+      }
+    }
+  }
+}

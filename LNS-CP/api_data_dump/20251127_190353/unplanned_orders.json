@@ -1,0 +1,138 @@
+[
+  {
+    "customer_id": "CUST_0001",
+    "priority": 5,
+    "total_demand": 2317.0,
+    "fulfilled": 1385.0,
+    "unfulfilled": 932.0,
+    "reason": "Insufficient stockyard availability or distance constraints"
+  },
+  {
+    "customer_id": "CUST_0002",
+    "priority": 3,
+    "total_demand": 5879.0,
+    "fulfilled": 0.0,
+    "unfulfilled": 5879.0,
+    "reason": "Insufficient stockyard availability or distance constraints"
+  },
+  {
+    "customer_id": "CUST_0003",
+    "priority": 1,
+    "total_demand": 3394.0,
+    "fulfilled": 2595.0,
+    "unfulfilled": 799.0,
+    "reason": "Insufficient stockyard availability or distance constraints"
+  },
+  {
+    "customer_id": "CUST_0004",
+    "priority": 4,
+    "total_demand": 3359.0,
+    "fulfilled": 0.0,
+    "unfulfilled": 3359.0,
+    "reason": "Insufficient stockyard availability or distance constraints"
+  },
+  {
+    "customer_id": "CUST_0005",
+    "priority": 3,
+    "total_demand": 2266.0,
+    "fulfilled": 0.0,
+    "unfulfilled": 2266.0,
+    "reason": "Insufficient stockyard availability or distance constraints"
+  },
+  {
+    "customer_id": "CUST_0007",
+    "priority": 4,
+    "total_demand": 1407.0,
+    "fulfilled": 0.0,
+    "unfulfilled": 1407.0,
+    "reason": "Insufficient stockyard availability or distance constraints"
+  },
+  {
+    "customer_id": "CUST_0008",
+    "priority": 3,
+    "total_demand": 1585.0,
+    "fulfilled": 531.0,
+    "unfulfilled": 1054.0,
+    "reason": "Insufficient stockyard availability or distance constraints"
+  },
+  {
+    "customer_id": "CUST_0009",
+    "priority": 3,
+    "total_demand": 6430.0,
+    "fulfilled": 2999.0,
+    "unfulfilled": 3431.0,
+    "reason": "Insufficient stockyard availability or distance constraints"
+  },
+  {
+    "customer_id": "CUST_0012",
+    "priority": 1,
+    "total_demand": 8151.0,
+    "fulfilled": 7292.0,
+    "unfulfilled": 859.0,
+    "reason": "Insufficient stockyard availability or distance constraints"
+  },
+  {
+    "customer_id": "CUST_0013",
+    "priority": 5,
+    "total_demand": 1891.0,
+    "fulfilled": 0.0,
+    "unfulfilled": 1891.0,
+    "reason": "Insufficient stockyard availability or distance constraints"
+  },
+  {
+    "customer_id": "CUST_0014",
+    "priority": 4,
+    "total_demand": 568.0,
+    "fulfilled": 0.0,
+    "unfulfilled": 568.0,
+    "reason": "Insufficient stockyard availability or distance constraints"
+  },
+  {
+    "customer_id": "CUST_0015",
+    "priority": 4,
+    "total_demand": 3710.0,
+    "fulfilled": 0.0,
+    "unfulfilled": 3710.0,
+    "reason": "Insufficient stockyard availability or distance constraints"
+  },
+  {
+    "customer_id": "CUST_0016",
+    "priority": 4,
+    "total_demand": 3078.0,
+    "fulfilled": 0.0,
+    "unfulfilled": 3078.0,
+    "reason": "Insufficient stockyard availability or distance constraints"
+  },
+  {
+    "customer_id": "CUST_0017",
+    "priority": 2,
+    "total_demand": 8632.0,
+    "fulfilled": 3959.0,
+    "unfulfilled": 4673.0,
+    "reason": "Insufficient stockyard availability or distance constraints"
+  },
+  {
+    "customer_id": "CUST_0018",
+    "priority": 5,
+    "total_demand": 2860.0,
+    "fulfilled": 0.0,
+    "unfulfilled": 2860.0,
+    "reason": "Insufficient stockyard availability or distance constraints"
+  },
+  {
+    "customer_id": "CUST_0019",
+    "priority": 4,
+    "total_demand": 744.0,
+    "fulfilled": 0.0,
+    "unfulfilled": 744.0,
+    "reason": "Insufficient stockyard availability or distance constraints"
+  },
+  {
+    "customer_id": "CUST_0020",
+    "priority": 3,
+    "total_demand": 2193.0,
+    "fulfilled": 0.0,
+    "unfulfilled": 2193.0,
+    "reason": "Insufficient stockyard availability or distance constraints"
+  }
+]

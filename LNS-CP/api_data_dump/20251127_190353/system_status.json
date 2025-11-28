@@ -1,0 +1,19 @@
+{
+  "backend": "running",
+  "datasets_count": 13,
+  "dataset_files": [
+    "customers.csv",
+    "stockyard_rakes.csv",
+    "stockyards.csv",
+    "product_wagon_compatibility.csv",
+    "customer_locations.csv",
+    "customer_priority.csv",
+    "stockyard_products.csv",
+    "customer_products.csv",
+    "stockyard_replenishment.csv",
+    "stockyard_wagons.csv",
+    "stockyard_customer_distances.csv",
+    "stockyard_locations.csv",
+    "bokaro_stockyard_distances.csv"
+  ]
+}

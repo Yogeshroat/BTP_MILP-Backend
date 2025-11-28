@@ -1,0 +1,58 @@
+[
+  {
+    "bokaro_plant_id": "BOKARO_PLANT_001",
+    "bokaro_plant_name": "SAIL Bokaro Steel Plant",
+    "cmo_stockyard_location_id": "CMO_LOC_001",
+    "cmo_stockyard_id": "CMO_SY_001",
+    "distance_km": 1106.96
+  },
+  {
+    "bokaro_plant_id": "BOKARO_PLANT_001",
+    "bokaro_plant_name": "SAIL Bokaro Steel Plant",
+    "cmo_stockyard_location_id": "CMO_LOC_002",
+    "cmo_stockyard_id": "CMO_SY_002",
+    "distance_km": 541.74
+  },
+  {
+    "bokaro_plant_id": "BOKARO_PLANT_001",
+    "bokaro_plant_name": "SAIL Bokaro Steel Plant",
+    "cmo_stockyard_location_id": "CMO_LOC_003",
+    "cmo_stockyard_id": "CMO_SY_003",
+    "distance_km": 644.2
+  },
+  {
+    "bokaro_plant_id": "BOKARO_PLANT_001",
+    "bokaro_plant_name": "SAIL Bokaro Steel Plant",
+    "cmo_stockyard_location_id": "CMO_LOC_004",
+    "cmo_stockyard_id": "CMO_SY_004",
+    "distance_km": 996.27
+  },
+  {
+    "bokaro_plant_id": "BOKARO_PLANT_001",
+    "bokaro_plant_name": "SAIL Bokaro Steel Plant",
+    "cmo_stockyard_location_id": "CMO_LOC_005",
+    "cmo_stockyard_id": "CMO_SY_005",
+    "distance_km": 1374.71
+  },
+  {
+    "bokaro_plant_id": "BOKARO_PLANT_001",
+    "bokaro_plant_name": "SAIL Bokaro Steel Plant",
+    "cmo_stockyard_location_id": "CMO_LOC_006",
+    "cmo_stockyard_id": "CMO_SY_006",
+    "distance_km": 914.77
+  },
+  {
+    "bokaro_plant_id": "BOKARO_PLANT_001",
+    "bokaro_plant_name": "SAIL Bokaro Steel Plant",
+    "cmo_stockyard_location_id": "CMO_LOC_007",
+    "cmo_stockyard_id": "CMO_SY_007",
+    "distance_km": 845.67
+  },
+  {
+    "bokaro_plant_id": "BOKARO_PLANT_001",
+    "bokaro_plant_name": "SAIL Bokaro Steel Plant",
+    "cmo_stockyard_location_id": "CMO_LOC_008",
+    "cmo_stockyard_id": "CMO_SY_008",
+    "distance_km": 598.61
+  }
+]
