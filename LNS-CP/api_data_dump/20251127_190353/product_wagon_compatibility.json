@@ -1,0 +1,434 @@
+[
+  {
+    "product_id": "PROD_HRP_001",
+    "wagon_type": "BOXN",
+    "is_compatible": 0,
+    "preference_score": 1
+  },
+  {
+    "product_id": "PROD_HRP_001",
+    "wagon_type": "BOY",
+    "is_compatible": 0,
+    "preference_score": 2
+  },
+  {
+    "product_id": "PROD_HRP_001",
+    "wagon_type": "FC",
+    "is_compatible": 0,
+    "preference_score": 2
+  },
+  {
+    "product_id": "PROD_HRP_001",
+    "wagon_type": "BC",
+    "is_compatible": 0,
+    "preference_score": 4
+  },
+  {
+    "product_id": "PROD_HRP_001",
+    "wagon_type": "WAP",
+    "is_compatible": 1,
+    "preference_score": 5
+  },
+  {
+    "product_id": "PROD_HRP_001",
+    "wagon_type": "SLG",
+    "is_compatible": 1,
+    "preference_score": 2
+  },
+  {
+    "product_id": "PROD_HRC_002",
+    "wagon_type": "BOXN",
+    "is_compatible": 0,
+    "preference_score": 2
+  },
+  {
+    "product_id": "PROD_HRC_002",
+    "wagon_type": "BOY",
+    "is_compatible": 0,
+    "preference_score": 5
+  },
+  {
+    "product_id": "PROD_HRC_002",
+    "wagon_type": "FC",
+    "is_compatible": 0,
+    "preference_score": 3
+  },
+  {
+    "product_id": "PROD_HRC_002",
+    "wagon_type": "BC",
+    "is_compatible": 0,
+    "preference_score": 2
+  },
+  {
+    "product_id": "PROD_HRC_002",
+    "wagon_type": "WAP",
+    "is_compatible": 1,
+    "preference_score": 1
+  },
+  {
+    "product_id": "PROD_HRC_002",
+    "wagon_type": "SLG",
+    "is_compatible": 0,
+    "preference_score": 2
+  },
+  {
+    "product_id": "PROD_GI_003",
+    "wagon_type": "BOXN",
+    "is_compatible": 0,
+    "preference_score": 5
+  },
+  {
+    "product_id": "PROD_GI_003",
+    "wagon_type": "BOY",
+    "is_compatible": 0,
+    "preference_score": 3
+  },
+  {
+    "product_id": "PROD_GI_003",
+    "wagon_type": "FC",
+    "is_compatible": 0,
+    "preference_score": 5
+  },
+  {
+    "product_id": "PROD_GI_003",
+    "wagon_type": "BC",
+    "is_compatible": 0,
+    "preference_score": 2
+  },
+  {
+    "product_id": "PROD_GI_003",
+    "wagon_type": "WAP",
+    "is_compatible": 1,
+    "preference_score": 2
+  },
+  {
+    "product_id": "PROD_GI_003",
+    "wagon_type": "SLG",
+    "is_compatible": 1,
+    "preference_score": 3
+  },
+  {
+    "product_id": "PROD_SLB_004",
+    "wagon_type": "BOXN",
+    "is_compatible": 1,
+    "preference_score": 1
+  },
+  {
+    "product_id": "PROD_SLB_004",
+    "wagon_type": "BOY",
+    "is_compatible": 1,
+    "preference_score": 2
+  },
+  {
+    "product_id": "PROD_SLB_004",
+    "wagon_type": "FC",
+    "is_compatible": 0,
+    "preference_score": 3
+  },
+  {
+    "product_id": "PROD_SLB_004",
+    "wagon_type": "BC",
+    "is_compatible": 1,
+    "preference_score": 3
+  },
+  {
+    "product_id": "PROD_SLB_004",
+    "wagon_type": "WAP",
+    "is_compatible": 1,
+    "preference_score": 1
+  },
+  {
+    "product_id": "PROD_SLB_004",
+    "wagon_type": "SLG",
+    "is_compatible": 0,
+    "preference_score": 1
+  },
+  {
+    "product_id": "PROD_CRS_005",
+    "wagon_type": "BOXN",
+    "is_compatible": 0,
+    "preference_score": 2
+  },
+  {
+    "product_id": "PROD_CRS_005",
+    "wagon_type": "BOY",
+    "is_compatible": 0,
+    "preference_score": 3
+  },
+  {
+    "product_id": "PROD_CRS_005",
+    "wagon_type": "FC",
+    "is_compatible": 1,
+    "preference_score": 5
+  },
+  {
+    "product_id": "PROD_CRS_005",
+    "wagon_type": "BC",
+    "is_compatible": 0,
+    "preference_score": 4
+  },
+  {
+    "product_id": "PROD_CRS_005",
+    "wagon_type": "WAP",
+    "is_compatible": 0,
+    "preference_score": 1
+  },
+  {
+    "product_id": "PROD_CRS_005",
+    "wagon_type": "SLG",
+    "is_compatible": 1,
+    "preference_score": 4
+  },
+  {
+    "product_id": "PROD_CRSB_006",
+    "wagon_type": "BOXN",
+    "is_compatible": 0,
+    "preference_score": 5
+  },
+  {
+    "product_id": "PROD_CRSB_006",
+    "wagon_type": "BOY",
+    "is_compatible": 0,
+    "preference_score": 5
+  },
+  {
+    "product_id": "PROD_CRSB_006",
+    "wagon_type": "FC",
+    "is_compatible": 1,
+    "preference_score": 1
+  },
+  {
+    "product_id": "PROD_CRSB_006",
+    "wagon_type": "BC",
+    "is_compatible": 0,
+    "preference_score": 1
+  },
+  {
+    "product_id": "PROD_CRSB_006",
+    "wagon_type": "WAP",
+    "is_compatible": 1,
+    "preference_score": 4
+  },
+  {
+    "product_id": "PROD_CRSB_006",
+    "wagon_type": "SLG",
+    "is_compatible": 1,
+    "preference_score": 3
+  },
+  {
+    "product_id": "PROD_GI2_007",
+    "wagon_type": "BOXN",
+    "is_compatible": 1,
+    "preference_score": 2
+  },
+  {
+    "product_id": "PROD_GI2_007",
+    "wagon_type": "BOY",
+    "is_compatible": 1,
+    "preference_score": 2
+  },
+  {
+    "product_id": "PROD_GI2_007",
+    "wagon_type": "FC",
+    "is_compatible": 0,
+    "preference_score": 5
+  },
+  {
+    "product_id": "PROD_GI2_007",
+    "wagon_type": "BC",
+    "is_compatible": 1,
+    "preference_score": 1
+  },
+  {
+    "product_id": "PROD_GI2_007",
+    "wagon_type": "WAP",
+    "is_compatible": 1,
+    "preference_score": 4
+  },
+  {
+    "product_id": "PROD_GI2_007",
+    "wagon_type": "SLG",
+    "is_compatible": 0,
+    "preference_score": 5
+  },
+  {
+    "product_id": "PROD_SHP_008",
+    "wagon_type": "BOXN",
+    "is_compatible": 0,
+    "preference_score": 1
+  },
+  {
+    "product_id": "PROD_SHP_008",
+    "wagon_type": "BOY",
+    "is_compatible": 1,
+    "preference_score": 3
+  },
+  {
+    "product_id": "PROD_SHP_008",
+    "wagon_type": "FC",
+    "is_compatible": 0,
+    "preference_score": 4
+  },
+  {
+    "product_id": "PROD_SHP_008",
+    "wagon_type": "BC",
+    "is_compatible": 1,
+    "preference_score": 4
+  },
+  {
+    "product_id": "PROD_SHP_008",
+    "wagon_type": "WAP",
+    "is_compatible": 0,
+    "preference_score": 2
+  },
+  {
+    "product_id": "PROD_SHP_008",
+    "wagon_type": "SLG",
+    "is_compatible": 0,
+    "preference_score": 2
+  },
+  {
+    "product_id": "PROD_COIL_009",
+    "wagon_type": "BOXN",
+    "is_compatible": 1,
+    "preference_score": 3
+  },
+  {
+    "product_id": "PROD_COIL_009",
+    "wagon_type": "BOY",
+    "is_compatible": 1,
+    "preference_score": 2
+  },
+  {
+    "product_id": "PROD_COIL_009",
+    "wagon_type": "FC",
+    "is_compatible": 1,
+    "preference_score": 2
+  },
+  {
+    "product_id": "PROD_COIL_009",
+    "wagon_type": "BC",
+    "is_compatible": 0,
+    "preference_score": 5
+  },
+  {
+    "product_id": "PROD_COIL_009",
+    "wagon_type": "WAP",
+    "is_compatible": 0,
+    "preference_score": 4
+  },
+  {
+    "product_id": "PROD_COIL_009",
+    "wagon_type": "SLG",
+    "is_compatible": 0,
+    "preference_score": 4
+  },
+  {
+    "product_id": "PROD_FLAT_010",
+    "wagon_type": "BOXN",
+    "is_compatible": 0,
+    "preference_score": 1
+  },
+  {
+    "product_id": "PROD_FLAT_010",
+    "wagon_type": "BOY",
+    "is_compatible": 0,
+    "preference_score": 2
+  },
+  {
+    "product_id": "PROD_FLAT_010",
+    "wagon_type": "FC",
+    "is_compatible": 1,
+    "preference_score": 5
+  },
+  {
+    "product_id": "PROD_FLAT_010",
+    "wagon_type": "BC",
+    "is_compatible": 0,
+    "preference_score": 2
+  },
+  {
+    "product_id": "PROD_FLAT_010",
+    "wagon_type": "WAP",
+    "is_compatible": 0,
+    "preference_score": 2
+  },
+  {
+    "product_id": "PROD_FLAT_010",
+    "wagon_type": "SLG",
+    "is_compatible": 0,
+    "preference_score": 3
+  },
+  {
+    "product_id": "PROD_SLAB_011",
+    "wagon_type": "BOXN",
+    "is_compatible": 1,
+    "preference_score": 5
+  },
+  {
+    "product_id": "PROD_SLAB_011",
+    "wagon_type": "BOY",
+    "is_compatible": 0,
+    "preference_score": 1
+  },
+  {
+    "product_id": "PROD_SLAB_011",
+    "wagon_type": "FC",
+    "is_compatible": 0,
+    "preference_score": 4
+  },
+  {
+    "product_id": "PROD_SLAB_011",
+    "wagon_type": "BC",
+    "is_compatible": 1,
+    "preference_score": 5
+  },
+  {
+    "product_id": "PROD_SLAB_011",
+    "wagon_type": "WAP",
+    "is_compatible": 1,
+    "preference_score": 5
+  },
+  {
+    "product_id": "PROD_SLAB_011",
+    "wagon_type": "SLG",
+    "is_compatible": 0,
+    "preference_score": 1
+  },
+  {
+    "product_id": "PROD_HRM_012",
+    "wagon_type": "BOXN",
+    "is_compatible": 1,
+    "preference_score": 1
+  },
+  {
+    "product_id": "PROD_HRM_012",
+    "wagon_type": "BOY",
+    "is_compatible": 0,
+    "preference_score": 4
+  },
+  {
+    "product_id": "PROD_HRM_012",
+    "wagon_type": "FC",
+    "is_compatible": 0,
+    "preference_score": 4
+  },
+  {
+    "product_id": "PROD_HRM_012",
+    "wagon_type": "BC",
+    "is_compatible": 0,
+    "preference_score": 5
+  },
+  {
+    "product_id": "PROD_HRM_012",
+    "wagon_type": "WAP",
+    "is_compatible": 0,
+    "preference_score": 4
+  },
+  {
+    "product_id": "PROD_HRM_012",
+    "wagon_type": "SLG",
+    "is_compatible": 1,
+    "preference_score": 4
+  }
+]

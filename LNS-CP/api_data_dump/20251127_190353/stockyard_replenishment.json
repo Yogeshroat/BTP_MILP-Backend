@@ -1,0 +1,130 @@
+[
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_001",
+    "product_id": "PROD_FLAT_010",
+    "time_index": 3,
+    "quantity_tonnes": 510,
+    "source": "LOCAL_PRODUCER",
+    "expected_arrival_days": 9
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_001",
+    "product_id": "PROD_HRP_001",
+    "time_index": 1,
+    "quantity_tonnes": 1848,
+    "source": "LOCAL_PRODUCER",
+    "expected_arrival_days": 13
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_002",
+    "product_id": "PROD_COIL_009",
+    "time_index": 4,
+    "quantity_tonnes": 2857,
+    "source": "OTHER_PLANT",
+    "expected_arrival_days": 10
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_002",
+    "product_id": "PROD_HRM_012",
+    "time_index": 3,
+    "quantity_tonnes": 1951,
+    "source": "OTHER_PLANT",
+    "expected_arrival_days": 7
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_003",
+    "product_id": "PROD_HRC_002",
+    "time_index": 2,
+    "quantity_tonnes": 1762,
+    "source": "OTHER_PLANT",
+    "expected_arrival_days": 6
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_003",
+    "product_id": "PROD_SLB_004",
+    "time_index": 6,
+    "quantity_tonnes": 1870,
+    "source": "LOCAL_PRODUCER",
+    "expected_arrival_days": 3
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_004",
+    "product_id": "PROD_SLB_004",
+    "time_index": 5,
+    "quantity_tonnes": 2030,
+    "source": "IMPORT",
+    "expected_arrival_days": 19
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_004",
+    "product_id": "PROD_CRSB_006",
+    "time_index": 5,
+    "quantity_tonnes": 1796,
+    "source": "IMPORT",
+    "expected_arrival_days": 11
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_005",
+    "product_id": "PROD_GI2_007",
+    "time_index": 1,
+    "quantity_tonnes": 956,
+    "source": "LOCAL_PRODUCER",
+    "expected_arrival_days": 25
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_005",
+    "product_id": "PROD_HRM_012",
+    "time_index": 1,
+    "quantity_tonnes": 1700,
+    "source": "IMPORT",
+    "expected_arrival_days": 3
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_006",
+    "product_id": "PROD_CRS_005",
+    "time_index": 1,
+    "quantity_tonnes": 2090,
+    "source": "LOCAL_PRODUCER",
+    "expected_arrival_days": 20
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_006",
+    "product_id": "PROD_SLAB_011",
+    "time_index": 1,
+    "quantity_tonnes": 2321,
+    "source": "IMPORT",
+    "expected_arrival_days": 16
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_007",
+    "product_id": "PROD_GI_003",
+    "time_index": 1,
+    "quantity_tonnes": 550,
+    "source": "OTHER_PLANT",
+    "expected_arrival_days": 28
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_007",
+    "product_id": "PROD_GI_003",
+    "time_index": 4,
+    "quantity_tonnes": 2521,
+    "source": "IMPORT",
+    "expected_arrival_days": 3
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_008",
+    "product_id": "PROD_CRSB_006",
+    "time_index": 4,
+    "quantity_tonnes": 1538,
+    "source": "IMPORT",
+    "expected_arrival_days": 16
+  },
+  {
+    "cmo_stockyard_location_id": "CMO_LOC_008",
+    "product_id": "PROD_COIL_009",
+    "time_index": 5,
+    "quantity_tonnes": 2201,
+    "source": "IMPORT",
+    "expected_arrival_days": 23
+  }
+]
